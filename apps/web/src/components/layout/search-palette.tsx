@@ -12,6 +12,7 @@ import {
   CommandItem,
   CommandList,
 } from "@/components/ui/command";
+import { matchesWordPrefix } from "@/lib/search/match";
 
 export interface SearchCatalogItem {
   id: string;
@@ -52,14 +53,16 @@ function scoreSearchItem(
 ): number {
   const name = item.name.toLowerCase();
   const id = item.id.toLowerCase();
-  const repo = item.repo?.toLowerCase() ?? "";
-  const summary = item.summary.toLowerCase();
   if (name === query || id === query) return 100;
   if (name.startsWith(query) || id.startsWith(query)) return 75;
-  if (name.includes(query) || id.includes(query) || repo.includes(query)) {
+  if (
+    matchesWordPrefix(item.name, query) ||
+    matchesWordPrefix(item.id, query) ||
+    matchesWordPrefix(item.repo ?? "", query)
+  ) {
     return 50;
   }
-  if (summary.includes(query)) return 15;
+  if (matchesWordPrefix(item.summary, query)) return 15;
   return 0;
 }
 

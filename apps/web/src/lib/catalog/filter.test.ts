@@ -62,6 +62,22 @@ describe("filterCatalogApps & search ranking", () => {
     expect(res[res.length - 1]?.id).toBe("arc");
   });
 
+  it("does not match mid-word substrings in summaries", () => {
+    const res = filterCatalogApps(
+      apps,
+      parseCatalogFilterParams({ q: "arke" }),
+    );
+    expect(res).toHaveLength(0);
+  });
+
+  it("still matches words inside multi-word names", () => {
+    const res = filterCatalogApps(
+      apps,
+      parseCatalogFilterParams({ q: "code" }),
+    );
+    expect(res.map((a) => a.id)).toContain("vscode");
+  });
+
   it("returns empty array when no app matches query", () => {
     const res = filterCatalogApps(
       apps,

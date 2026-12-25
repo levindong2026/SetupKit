@@ -28,6 +28,16 @@ describe("unified search across catalog and Tier C discovery", () => {
     expect(result.catalog[0]?.tier).toBe("A");
   });
 
+  it("does not match canva for arke and finds arke in discovery", () => {
+    const result = searchUnified(
+      catalog,
+      discovery,
+      parseCatalogFilterParams({ q: "arke" }),
+    );
+    expect(result.catalog).toHaveLength(0);
+    expect(result.discovery.map((app) => app.id)).toContain("arke");
+  });
+
   it("finds nothing for nonsense across both sources", () => {
     const result = searchUnified(
       catalog,

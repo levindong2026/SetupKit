@@ -5,6 +5,7 @@ import type {
   Preset,
   Tier,
 } from "@setupkit/catalog-schema";
+import { matchesWordPrefix } from "../search/match";
 
 export type PlatformFilter = Platform | "all";
 export type SortOption = "name" | "managers" | "verified";
@@ -81,16 +82,20 @@ export function parseCatalogFilterParams(
 function scoreMatch(app: CatalogApp, queryLower: string): number {
   const id = app.id.toLowerCase();
   const name = app.name.toLowerCase();
-  const summary = app.summary.toLowerCase();
   const tags = app.tags.map((t) => t.toLowerCase());
 
   if (id === queryLower || name === queryLower) return 100;
   if (tags.includes(queryLower)) return 90;
   if (name.startsWith(queryLower) || id.startsWith(queryLower)) return 75;
   if (tags.some((t) => t.startsWith(queryLower))) return 60;
-  if (name.includes(queryLower) || id.includes(queryLower)) return 45;
-  if (tags.some((t) => t.includes(queryLower))) return 30;
-  if (summary.includes(queryLower)) return 15;
+  if (
+    matchesWordPrefix(app.name, queryLower) ||
+    matchesWordPrefix(app.id, queryLower)
+  ) {
+    return 45;
+  }
+  if (app.tags.some((t) => matchesWordPrefix(t, queryLower))) return 30;
+  if (matchesWordPrefix(app.summary, queryLower)) return 15;
   return 0;
 }
 

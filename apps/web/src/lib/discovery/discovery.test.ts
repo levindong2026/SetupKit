@@ -149,4 +149,33 @@ describe("filterDiscoveryApps", () => {
     );
     expect(filterDiscoveryApps(apps, { category: "media" })).toHaveLength(0);
   });
+
+  it("rejects mid-word matches in repo, summary and note", () => {
+    const apps = [
+      {
+        id: "localsend",
+        tier: "C" as const,
+        repo: "localsend/localsend",
+        name: "LocalSend",
+        summary: "Local network file sharing",
+        repo_url: "https://github.com/localsend/localsend",
+        category: "utilities" as const,
+        note: "Share files on LAN",
+        stars: 50000,
+        archived: false,
+        release_tag: "v1.17.0",
+        release_url: "https://github.com/localsend/localsend/releases/tag/v1",
+        last_release: "2025-01-01",
+        platforms: ["windows" as const, "linux" as const],
+        assets: [],
+        checksum_assets: [],
+        fetched_at: "2026-12-25",
+      },
+    ];
+    expect(filterDiscoveryApps(apps, { q: "alsend" })).toHaveLength(0);
+    expect(filterDiscoveryApps(apps, { q: "work" })).toHaveLength(0);
+    expect(filterDiscoveryApps(apps, { q: "are files" })).toHaveLength(0);
+    expect(filterDiscoveryApps(apps, { q: "send" })).toHaveLength(1);
+    expect(filterDiscoveryApps(apps, { q: "network" })).toHaveLength(1);
+  });
 });

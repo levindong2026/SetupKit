@@ -3,6 +3,7 @@ import type {
   DiscoveryApp,
   Platform,
 } from "@setupkit/catalog-schema";
+import { matchesWordPrefix } from "../search/match";
 
 export interface DiscoveryFilterParams {
   q?: string;
@@ -13,12 +14,18 @@ export interface DiscoveryFilterParams {
 function matchScore(app: DiscoveryApp, q: string): number {
   const id = app.id.toLowerCase();
   const name = app.name.toLowerCase();
-  const repo = app.repo.toLowerCase();
-  const summary = app.summary.toLowerCase();
   if (id === q || name === q) return 100;
   if (name.startsWith(q) || id.startsWith(q)) return 80;
-  if (name.includes(q) || id.includes(q) || repo.includes(q)) return 60;
-  if (summary.includes(q) || app.note.toLowerCase().includes(q)) return 30;
+  if (
+    matchesWordPrefix(app.name, q) ||
+    matchesWordPrefix(app.id, q) ||
+    matchesWordPrefix(app.repo, q)
+  ) {
+    return 60;
+  }
+  if (matchesWordPrefix(app.summary, q) || matchesWordPrefix(app.note, q)) {
+    return 30;
+  }
   return 0;
 }
 
