@@ -1,6 +1,6 @@
 "use client";
 
-import { Code2, Menu, Search, Terminal } from "lucide-react";
+import { Menu, Search } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { KitHeaderButton } from "@/components/kit/kit-header-button";
@@ -14,6 +14,8 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import { BrandMark } from "./brand-mark";
+import { GitHubIcon } from "./github-icon";
 import { type SearchCatalogItem, SearchPalette } from "./search-palette";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -40,7 +42,7 @@ export function Header({
             href="/"
             className="inline-flex items-center gap-2 rounded-sm text-base font-semibold tracking-tight text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
-            <Terminal className="h-4 w-4 text-primary" aria-hidden="true" />
+            <BrandMark className="h-5 w-5 text-primary" />
             <span>SetupKit</span>
           </Link>
 
@@ -86,7 +88,7 @@ export function Header({
               rel="noopener noreferrer"
               aria-label="SetupKit on GitHub"
             >
-              <Code2 className="h-4 w-4" aria-hidden="true" />
+              <GitHubIcon className="h-4 w-4" />
             </a>
           </Button>
 

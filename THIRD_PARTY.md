@@ -17,6 +17,10 @@ Items not yet copied or installed into the app are marked **planned, not yet inc
 | **clsx** | MIT | Luke Edwards | Class concatenation (`cn()`) |
 | **tailwind-merge** | MIT | Dany Castillo | Tailwind class conflict resolution (`cn()`) |
 | **App icons (`apps/web/public/icons/`)** | Vendor / CC0 | Official product homepages/CDNs & [Simple Icons](https://simpleicons.org/) (CC0) | Copied from `refrence/SetupKit/apps/web/public/icons/` (176 files); trademarks belong to respective owners; initial-tile fallback used if missing. |
+| **motion** (`motion/react`) | MIT | Matt Perry / Motion | Reduced-motion-safe subtle UI transitions (`apps/web`). |
+| **Geist & Geist Mono** | OFL-1.1 | Vercel (`next/font/google`) | Self-hosted at build time for UI headings/body and monospace commands/IDs. |
+| **GitHub mark SVG** | CC0 (icon) / Nominative | [Simple Icons](https://simpleicons.org/) | Header GitHub link icon only, paired with accessible label. |
+| **Spotlight / grid / ticker patterns** | In-house (MIT-inspired) | Inspired by Aceternity UI & Magic UI patterns | Written cleanly in-house against SetupKit OKLCH tokens; no external effect pack copied raw. |
 
 ## Planned, Not Yet Included
 

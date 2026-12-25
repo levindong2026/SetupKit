@@ -80,6 +80,9 @@
   --danger: var(--red-600);
   --danger-bg: var(--red-50);
   --danger-foreground: var(--neutral-0);
+  --icon-tile-bg: var(--neutral-0);
+  --icon-tile-fg: var(--neutral-950);
+  --skeleton: var(--neutral-200);
 
   /* Radius scale */
   --radius-sm: 0.375rem;
@@ -119,6 +122,9 @@
   --danger: var(--red-300);
   --danger-bg: var(--red-950);
   --danger-foreground: var(--neutral-950);
+  --icon-tile-bg: oklch(0.96 0.004 260);
+  --icon-tile-fg: var(--neutral-950);
+  --skeleton: oklch(0.32 0.012 260);
 
   --shadow-l1: 0 1px 2px oklch(0 0 0 / 0.25);
   --shadow-l2: 0 2px 8px oklch(0 0 0 / 0.35);

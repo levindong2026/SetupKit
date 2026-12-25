@@ -17,6 +17,7 @@ import { AppIcon } from "@/components/catalog/app-icon";
 import { TierBadge } from "@/components/catalog/tier-badge";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { CommandBlock } from "@/components/ui/command-block";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useToast } from "@/components/ui/use-toast";
 import {
@@ -421,9 +422,10 @@ export function KitBuilder({
                 </TabsList>
 
                 <TabsContent value="command" className="flex flex-col gap-3">
-                  <pre className="overflow-x-auto rounded-md border border-border bg-surface-muted p-3 font-mono text-xs whitespace-pre-wrap break-all text-foreground">
-                    <code>{result.command}</code>
-                  </pre>
+                  <CommandBlock
+                    title={`${state.manager} · ${state.mode}`}
+                    code={result.command}
+                  />
                   <div className="flex flex-wrap items-center gap-2">
                     <Button
                       disabled={actionsDisabled}
@@ -444,9 +446,12 @@ export function KitBuilder({
                 <TabsContent value="script" className="flex flex-col gap-3">
                   {result.script && (
                     <>
-                      <pre className="max-h-96 overflow-auto rounded-md border border-border bg-surface-muted p-3 font-mono text-xs text-foreground">
-                        <code>{result.script.content}</code>
-                      </pre>
+                      <CommandBlock
+                        title={result.script.filename}
+                        code={result.script.content}
+                        wrap={false}
+                        maxHeight
+                      />
                       <div className="flex flex-wrap items-center gap-2">
                         <Button
                           disabled={actionsDisabled}
@@ -483,9 +488,12 @@ export function KitBuilder({
 
                 {result.manifest && (
                   <TabsContent value="manifest" className="flex flex-col gap-3">
-                    <pre className="max-h-96 overflow-auto rounded-md border border-border bg-surface-muted p-3 font-mono text-xs text-foreground">
-                      <code>{result.manifest.content}</code>
-                    </pre>
+                    <CommandBlock
+                      title={result.manifest.filename}
+                      code={result.manifest.content}
+                      wrap={false}
+                      maxHeight
+                    />
                     <div className="flex flex-wrap items-center gap-2">
                       <Button
                         disabled={actionsDisabled}

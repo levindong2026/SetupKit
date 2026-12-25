@@ -26,6 +26,9 @@
   --color-danger: var(--danger);
   --color-danger-bg: var(--danger-bg);
   --color-danger-foreground: var(--danger-foreground);
+  --color-icon-tile-bg: var(--icon-tile-bg);
+  --color-icon-tile-fg: var(--icon-tile-fg);
+  --color-skeleton: var(--skeleton);
 
   --radius-sm: var(--radius-sm);
   --radius-md: var(--radius-md);
@@ -37,11 +40,11 @@
   --shadow-l3: var(--shadow-l3);
 
   --font-sans:
-    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-    Roboto, "Helvetica Neue", Arial, sans-serif;
+    var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono:
-    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
-    "Courier New", monospace;
+    var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
 }
 
 @layer base {
@@ -82,4 +85,12 @@
     transition-duration: 0.01ms;
     scroll-behavior: auto;
   }
+}
+
+.bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: linear-gradient(to bottom, black 25%, transparent 100%);
 }

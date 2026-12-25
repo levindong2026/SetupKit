@@ -9,6 +9,11 @@ function getInitials(name: string): string {
   return `${parts[0]?.[0] ?? ""}${parts[1]?.[0] ?? ""}`.toUpperCase();
 }
 
+/**
+ * Uniform fixed-size app icon tile.
+ * Uses --icon-tile-bg (light surface even in dark mode) with subtle ring so dark
+ * monochrome vendor marks (e.g. GitHub/AeroSpace) remain crisp and legible.
+ */
 export function AppIcon({ name, src }: { name: string; src?: string }) {
   const [failed, setFailed] = useState(false);
 
@@ -16,7 +21,7 @@ export function AppIcon({ name, src }: { name: string; src?: string }) {
     return (
       <span
         aria-hidden="true"
-        className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-border bg-surface-muted font-mono text-xs font-semibold text-foreground"
+        className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-icon-tile-bg font-mono text-xs font-semibold text-icon-tile-fg ring-1 ring-border"
       >
         {getInitials(name)}
       </span>
@@ -24,7 +29,7 @@ export function AppIcon({ name, src }: { name: string; src?: string }) {
   }
 
   return (
-    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-md border border-border bg-surface p-1.5">
+    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-md bg-icon-tile-bg p-1.5 ring-1 ring-border">
       {/* biome-ignore lint/performance/noImgElement: fixed-size local icon with onError fallback */}
       <img
         src={src}
