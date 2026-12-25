@@ -8,21 +8,12 @@ import {
   isChecksumAsset,
   parseGitHubRepoInput,
 } from "@/lib/submit";
+import { BoundedRateLimiter } from "@/lib/submit/ratelimit";
 
-const RATE_WINDOW_MS = 60_000;
-const RATE_MAX = 20;
-const buckets = new Map<string, { count: number; resetAt: number }>();
+const rateLimiter = new BoundedRateLimiter(20, 60_000, 5000);
 
 function checkRateLimit(key: string): boolean {
-  const now = Date.now();
-  const entry = buckets.get(key);
-  if (!entry || entry.resetAt <= now) {
-    buckets.set(key, { count: 1, resetAt: now + RATE_WINDOW_MS });
-    return true;
-  }
-  if (entry.count >= RATE_MAX) return false;
-  entry.count += 1;
-  return true;
+  return rateLimiter.allow(key);
 }
 
 async function fetchGitHub(endpoint: string, token?: string) {

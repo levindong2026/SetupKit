@@ -21,9 +21,10 @@ Items not yet copied or installed into the app are marked **planned, not yet inc
 | **Geist & Geist Mono** | OFL-1.1 | Vercel (`next/font/google`) | Self-hosted at build time for UI headings/body and monospace commands/IDs. |
 | **GitHub mark SVG** | CC0 (icon) / Nominative | [Simple Icons](https://simpleicons.org/) | Header GitHub link icon only, paired with accessible label. |
 | **Spotlight / grid / ticker patterns** | In-house (MIT-inspired) | Inspired by Aceternity UI & Magic UI patterns | Written cleanly in-house against SetupKit OKLCH tokens; no external effect pack copied raw. |
+| **GetFoss** (`llms.ts`, `ratelimit.ts`) | MIT | Copyright (c) 2026 Nitheesh Rajendran and Setups Works | Adapted `/llms.txt`, `/llms-full.txt` index format and bounded sliding-window rate-limit pruning (`apps/web/src/lib/submit/ratelimit.ts`). |
 
 ## Planned, Not Yet Included
 
 | Project | Licence | Copyright / Notice | Notes |
 | :--- | :--- | :--- | :--- |
-| **GetFoss** | MIT | Copyright (c) 2026 Nitheesh Rajendran and Setups Works | Planned, not yet included. Keep full MIT copyright & permission notice if any ingest/icon/release-picker code is reused. |
+| **GetFoss** (ingest / icons / GraphQL) | MIT | Copyright (c) 2026 Nitheesh Rajendran and Setups Works | Other modules (e.g., GraphQL batch ingest) remain planned, not yet included. |

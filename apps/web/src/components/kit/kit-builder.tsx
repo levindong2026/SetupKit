@@ -31,6 +31,7 @@ import {
   encodeKitToUrl,
   PLATFORM_TO_MANAGERS,
 } from "@/lib/kit";
+import { ImportKitDialog } from "./import-kit-dialog";
 import { useKit } from "./kit-provider";
 
 const SELECT_CLS =
@@ -208,6 +209,7 @@ export function KitBuilder({
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
+          <ImportKitDialog catalog={catalog} onAddMatched={mergeAppIds} />
           <Button variant="outline" size="sm" onClick={copyShareLink}>
             {copiedKey === "share" ? (
               <Check className="h-3.5 w-3.5" aria-hidden="true" />

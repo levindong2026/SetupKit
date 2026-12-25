@@ -40,6 +40,9 @@ export function Footer({ counts }: { counts: CatalogCounts }) {
           <Link href="/request" className="hover:text-foreground">
             Request an app
           </Link>
+          <a href="/feed.xml" className="hover:text-foreground">
+            RSS Feed
+          </a>
         </nav>
       </div>
     </footer>

@@ -10,3 +10,10 @@ export {
   normalizeManager,
   PLATFORM_TO_MANAGERS,
 } from "./codec";
+export {
+  detectImportFormat,
+  type ImportFormat,
+  type ImportMatch,
+  type ImportResult,
+  importKitFromText,
+} from "./importers";

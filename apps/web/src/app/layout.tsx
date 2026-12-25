@@ -30,6 +30,11 @@ export const metadata: Metadata = {
   title: "SetupKit — Every app. Official source. One setup.",
   description:
     "Discover official and open-source apps, build a kit, and generate one transparent install command for Windows, macOS, or Linux.",
+  alternates: {
+    types: {
+      "application/rss+xml": "/feed.xml",
+    },
+  },
 };
 
 const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('setupkit-theme');var d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(t==='dark'||((!t||t==='system')&&d)){document.documentElement.classList.add('dark');}}catch(e){}})();`;
