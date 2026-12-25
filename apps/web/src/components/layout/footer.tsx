@@ -19,23 +19,27 @@ export function Footer({ counts }: { counts: CatalogCounts }) {
           aria-label="Footer navigation"
           className="flex flex-wrap items-center gap-4"
         >
-          <Link href="/#platforms" className="hover:text-foreground">
-            Platforms
+          <Link href="/apps" className="hover:text-foreground">
+            Catalog
           </Link>
-          <Link href="/#presets" className="hover:text-foreground">
-            Presets
+          <Link href="/kit" className="hover:text-foreground">
+            My Kit
           </Link>
-          <Link href="/#trust" className="hover:text-foreground">
+          <Link href="/trust" className="hover:text-foreground">
             Trust
           </Link>
-          <a
-            href="https://github.com/PriyanshuVault/SetupKit"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-foreground"
-          >
-            GitHub
-          </a>
+          <Link href="/about" className="hover:text-foreground">
+            About
+          </Link>
+          <Link href="/privacy" className="hover:text-foreground">
+            Privacy
+          </Link>
+          <Link href="/changelog" className="hover:text-foreground">
+            Changelog
+          </Link>
+          <Link href="/request" className="hover:text-foreground">
+            Request an app
+          </Link>
         </nav>
       </div>
     </footer>

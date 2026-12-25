@@ -12,14 +12,15 @@ export function KitHeaderButton() {
 
   return (
     <Button asChild variant="outline" size="sm" className="h-9 gap-1.5 px-3">
-      <Link href="/kit" aria-label={`My Kit (${count} selected)`}>
+      <Link href="/kit">
         <Package className="h-4 w-4" aria-hidden="true" />
-        <span className="hidden sm:inline">Kit</span>
+        <span className="sr-only sm:not-sr-only">Kit</span>
         <Badge
           variant={count > 0 ? "default" : "secondary"}
           className="px-1.5 py-0 text-xs tabular-nums"
         >
           {count}
+          <span className="sr-only"> selected</span>
         </Badge>
       </Link>
     </Button>

@@ -23,6 +23,9 @@ import { deriveCatalogCounts, loadCatalog } from "@/lib/catalog";
 import "../styles/globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://setupkit.app",
+  ),
   title: "SetupKit — Every app. Official source. One setup.",
   description:
     "Discover official and open-source apps, build a kit, and generate one transparent install command for Windows, macOS, or Linux.",

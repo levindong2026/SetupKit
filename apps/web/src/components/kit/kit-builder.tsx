@@ -20,6 +20,7 @@ import { Button } from "@/components/ui/button";
 import { CommandBlock } from "@/components/ui/command-block";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useToast } from "@/components/ui/use-toast";
+import { formatPresetLabel } from "@/lib/format";
 import {
   type GeneratorManager,
   type GeneratorMode,
@@ -251,8 +252,8 @@ export function KitBuilder({
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-border bg-surface p-4 shadow-l1">
           <div className="flex flex-col gap-0.5">
             <p className="text-sm font-semibold">
-              Load preset &ldquo;{pendingPreset}&rdquo; ({presetAppIds.length}{" "}
-              apps)?
+              Load preset &ldquo;{formatPresetLabel(pendingPreset)}&rdquo; (
+              {presetAppIds.length} apps)?
             </p>
             <p className="text-xs text-muted-foreground">
               Your kit currently has {state.appIds.length} apps. Choose whether
@@ -338,18 +339,31 @@ export function KitBuilder({
             </div>
 
             <div className="flex flex-col gap-1.5">
-              <span className="text-xs font-medium">Mode</span>
-              <Tabs
-                value={state.mode}
-                onValueChange={(v) => setMode(v as GeneratorMode)}
+              <span className="text-xs font-medium" id="kit-mode-label">
+                Mode
+              </span>
+              <fieldset
+                aria-labelledby="kit-mode-label"
+                className="grid grid-cols-4 gap-1 rounded-md border border-border bg-surface-muted p-1"
               >
-                <TabsList className="w-full justify-start">
-                  <TabsTrigger value="install">Install</TabsTrigger>
-                  <TabsTrigger value="update">Update</TabsTrigger>
-                  <TabsTrigger value="uninstall">Uninstall</TabsTrigger>
-                  <TabsTrigger value="check">Check</TabsTrigger>
-                </TabsList>
-              </Tabs>
+                {(
+                  ["install", "update", "uninstall", "check"] as GeneratorMode[]
+                ).map((m) => (
+                  <button
+                    key={m}
+                    type="button"
+                    onClick={() => setMode(m)}
+                    aria-pressed={state.mode === m}
+                    className={`rounded-sm px-2 py-1.5 text-xs font-medium capitalize transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${
+                      state.mode === m
+                        ? "bg-surface text-foreground shadow-l1"
+                        : "text-muted-foreground hover:text-foreground"
+                    }`}
+                  >
+                    {m}
+                  </button>
+                ))}
+              </fieldset>
             </div>
 
             {state.mode === "uninstall" && (

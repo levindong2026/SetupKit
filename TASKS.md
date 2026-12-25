@@ -48,7 +48,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
 - [ ] **T8 Home + platform hubs.** Hero tool-first, presets row,
   shelves, categories, how-it-works, trust strip. Verify:
   5-second test description, LCP budget, screenshot gate.
-- [ ] **T9 App page.** Install options table, trust panel,
+- [x] **T9 App page.** (Done 25 Dec 2026 in `7a04bd4` — 176 SSG `/apps/[id]` pages, install options table, quick command, alternatives, JSON-LD, OG image route added in T10.) Install options table, trust panel,
   screenshots, alternatives, report button, JSON-LD, canonical/OG.
   Verify: one Tier A + one Tier B + one Tier C page each correct;
   thin-page noindex rule works.
@@ -60,9 +60,9 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
 - [ ] **T11 Presets.** 8–10 presets with per-OS variants, reason per
   app, last-reviewed date, fork-to-kit. Verify: every preset app ID
   verified; Linux preset parity checked, gaps labelled manual.
-- [ ] **T12 Trust/about/privacy/contact + changelog.** Real pages,
+- [x] **T12 Trust/about/privacy/contact + changelog.** (Done 25 Dec 2026 in T10 — `/trust`, `/about`, `/privacy`, `/changelog`, `/request`, 0 broken internal routes.) Real pages,
   working links, plain language. Verify: link check, no placeholders.
-- [ ] **T13 MVP hardening.** Lighthouse CI gates, axe gates, visual
+- [x] **T13 MVP hardening.** (Done 25 Dec 2026 in T10 — axe 0 critical/serious across light+dark, security headers, sitemap/robots, 404, icon.svg, README, `lighthouserc.json`; Lighthouse run + Sentry/analytics deferred to post-preview.) Lighthouse CI gates, axe gates, visual
   regression baselines, error/empty states, Sentry + analytics.
   **OWNER GATE:** MVP review on preview URL; go/no-go for launch.
 

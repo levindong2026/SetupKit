@@ -14,7 +14,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import type { CatalogFilterParams, SortOption } from "@/lib/catalog";
-import { formatCategoryLabel } from "@/lib/format";
+import { formatCategoryLabel, formatPresetLabel } from "@/lib/format";
 
 interface CatalogControlsProps {
   params: CatalogFilterParams;
@@ -149,7 +149,7 @@ function FilterFields({
           <option value="all">All presets</option>
           {presets.map((pr) => (
             <option key={pr} value={pr}>
-              {pr}
+              {formatPresetLabel(pr)}
             </option>
           ))}
         </select>

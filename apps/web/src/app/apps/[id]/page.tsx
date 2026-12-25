@@ -28,7 +28,7 @@ import {
   getLocalIconMap,
   loadCatalog,
 } from "@/lib/catalog";
-import { formatCategoryLabel } from "@/lib/format";
+import { formatCategoryLabel, formatPresetLabel } from "@/lib/format";
 import { type GeneratorManager, generateKit } from "@/lib/generate";
 
 const PLATFORM_LABELS: Record<Platform, string> = {
@@ -260,7 +260,17 @@ export default async function AppDetailPage({
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <AddToKitButton appId={app.id} appName={app.name} />
+          <AddToKitButton
+            appId={app.id}
+            appName={app.name}
+            disabledReason={
+              app.status === "sunset"
+                ? `Sunset app${app.statusUntil ? ` (cutoff ${app.statusUntil})` : ""} — excluded from scripts`
+                : app.status === "discontinued"
+                  ? "Discontinued app — excluded from scripts"
+                  : undefined
+            }
+          />
           {app.homepage && (
             <Button asChild variant="outline" size="sm">
               <a href={app.homepage} target="_blank" rel="noopener noreferrer">
@@ -287,7 +297,68 @@ export default async function AppDetailPage({
                     <h3 className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                       {PLATFORM_LABELS[platform]}
                     </h3>
-                    <div className="overflow-x-auto rounded-md border border-border">
+                    {/* Mobile stacked cards (no cut columns, no mid-token wrap) */}
+                    <ul className="flex flex-col gap-2 md:hidden">
+                      {options.map((opt) => {
+                        const isCursorRename =
+                          app.id === "cursor" &&
+                          opt.manager === "brew-cask" &&
+                          opt.package_id === "grok-build-app";
+                        return (
+                          <li
+                            key={`${platform}-${opt.manager}-mob`}
+                            className="flex flex-col gap-2 rounded-md border border-border bg-surface-muted p-3 text-xs"
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="whitespace-nowrap font-mono font-semibold text-foreground">
+                                {opt.manager}
+                                {opt.bucket ? ` (${opt.bucket})` : ""}
+                              </span>
+                              <span className="whitespace-nowrap font-mono text-muted-foreground tabular-nums">
+                                {opt.verified_at ?? "Unverified"}
+                              </span>
+                            </div>
+                            <div className="flex items-center justify-between gap-2">
+                              <code className="overflow-x-auto whitespace-nowrap font-mono text-foreground">
+                                {opt.package_id}
+                              </code>
+                              <CopyInlineButton
+                                text={opt.package_id}
+                                label={`Copy ${opt.package_id}`}
+                                toastDescription={`Copied package ID ${opt.package_id}.`}
+                                size="icon"
+                                variant="ghost"
+                              />
+                            </div>
+                            {isCursorRename && (
+                              <p className="text-xs text-warning">
+                                Upstream Homebrew rename: old_tokens
+                                &ldquo;cursor&rdquo; →
+                                &ldquo;grok-build-app&rdquo; (official homepage
+                                cursor.com).
+                              </p>
+                            )}
+                            {opt.source?.startsWith("http") && (
+                              <a
+                                href={opt.source.split(" ")[0]}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex w-fit items-center gap-1 text-primary hover:underline"
+                              >
+                                Registry source
+                                <ExternalLink
+                                  className="h-3 w-3"
+                                  aria-hidden="true"
+                                />
+                              </a>
+                            )}
+                          </li>
+                        );
+                      })}
+                    </ul>
+
+                    {/* Desktop table */}
+                    <div className="hidden overflow-x-auto rounded-md border border-border md:block">
                       <table className="w-full text-left text-xs">
                         <thead className="border-b border-border bg-surface-muted text-muted-foreground">
                           <tr>
@@ -307,13 +378,13 @@ export default async function AppDetailPage({
                               opt.package_id === "grok-build-app";
                             return (
                               <tr key={`${platform}-${opt.manager}`}>
-                                <td className="px-3 py-2.5 font-mono font-medium">
+                                <td className="whitespace-nowrap px-3 py-2.5 font-mono font-medium">
                                   {opt.manager}
                                   {opt.bucket ? ` (${opt.bucket})` : ""}
                                 </td>
                                 <td className="px-3 py-2.5">
                                   <div className="flex items-center gap-2">
-                                    <code className="font-mono text-foreground">
+                                    <code className="whitespace-nowrap font-mono text-foreground">
                                       {opt.package_id}
                                     </code>
                                     <CopyInlineButton
@@ -333,10 +404,10 @@ export default async function AppDetailPage({
                                     </p>
                                   )}
                                 </td>
-                                <td className="px-3 py-2.5 font-mono text-muted-foreground tabular-nums">
+                                <td className="whitespace-nowrap px-3 py-2.5 font-mono text-muted-foreground tabular-nums">
                                   {opt.verified_at ?? "Unverified"}
                                 </td>
-                                <td className="px-3 py-2.5">
+                                <td className="whitespace-nowrap px-3 py-2.5">
                                   {opt.source?.startsWith("http") ? (
                                     <a
                                       href={opt.source.split(" ")[0]}
@@ -377,7 +448,7 @@ export default async function AppDetailPage({
                     aria-hidden="true"
                   />
                   <h2 className="text-base font-semibold text-foreground">
-                    Official direct download ({app.manual.type})
+                    Official direct download
                   </h2>
                 </div>
                 <TierBadge tier="B" />
@@ -452,7 +523,7 @@ export default async function AppDetailPage({
                 {app.presets.map((preset) => (
                   <Link key={preset} href={`/kit?preset=${preset}`}>
                     <Badge variant="secondary" className="hover:bg-border">
-                      {preset}
+                      {formatPresetLabel(preset)}
                     </Badge>
                   </Link>
                 ))}

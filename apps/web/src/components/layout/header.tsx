@@ -68,10 +68,9 @@ export function Header({
             size="sm"
             onClick={() => setSearchOpen(true)}
             className="h-9 gap-2 px-3 text-muted-foreground"
-            aria-label="Search catalog (Ctrl+K)"
           >
             <Search className="h-3.5 w-3.5" aria-hidden="true" />
-            <span className="hidden sm:inline">Search</span>
+            <span className="sr-only sm:not-sr-only">Search</span>
             <kbd className="hidden rounded-sm border border-border bg-surface-muted px-1.5 py-0.5 font-mono text-xs text-muted-foreground sm:inline">
               Ctrl+K
             </kbd>

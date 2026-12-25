@@ -51,7 +51,17 @@ export function AppCard({
               {primaryCategory}
             </p>
           </div>
-          <AddToKitButton appId={app.id} appName={app.name} />
+          <AddToKitButton
+            appId={app.id}
+            appName={app.name}
+            disabledReason={
+              app.status === "sunset"
+                ? `Sunset app${app.statusUntil ? ` (cutoff ${app.statusUntil})` : ""} — excluded from scripts`
+                : app.status === "discontinued"
+                  ? "Discontinued app — excluded from scripts"
+                  : undefined
+            }
+          />
         </div>
 
         <p className="line-clamp-2 text-xs leading-relaxed text-muted-foreground">
