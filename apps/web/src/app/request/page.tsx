@@ -29,6 +29,9 @@ export default function RequestAppPage() {
         </ul>
       </div>
       <div className="flex flex-wrap gap-2">
+        <Button asChild>
+          <Link href="/submit">Open submit checker</Link>
+        </Button>
         <Button asChild variant="outline">
           <Link href="/apps">Back to catalog</Link>
         </Button>

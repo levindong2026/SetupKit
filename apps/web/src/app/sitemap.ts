@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/apps",
     "/discover",
+    "/submit",
     "/kit",
     "/trust",
     "/privacy",

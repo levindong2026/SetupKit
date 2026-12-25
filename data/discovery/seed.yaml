@@ -119,3 +119,283 @@ entries:
     display_name: qBittorrent
     category: utilities
     note: Open-source BitTorrent desktop client.
+  - repo: pulsar-edit/pulsar
+    display_name: Pulsar
+    category: editors
+    note: Community-led hackable text editor.
+  - repo: cpeditor/cpeditor
+    display_name: CP Editor
+    category: editors
+    note: IDE tailored for competitive programming.
+  - repo: lite-xl/lite-xl
+    display_name: Lite XL
+    category: editors
+    note: Lightweight text editor written in Lua.
+  - repo: micro-editor/micro
+    display_name: micro
+    category: editors
+    note: Modern and intuitive terminal text editor.
+  - repo: geany/geany
+    display_name: Geany
+    category: editors
+    note: Fast and lightweight IDE.
+  - repo: git-ecosystem/git-credential-manager
+    display_name: Git Credential Manager
+    category: dev-tools
+    note: Cross-platform Git credential helper.
+  - repo: jesseduffield/lazydocker
+    display_name: lazydocker
+    category: dev-tools
+    note: Terminal UI for Docker and docker-compose.
+  - repo: derailed/k9s
+    display_name: k9s
+    category: dev-tools
+    note: Kubernetes CLI to manage clusters in style.
+  - repo: beekeeper-studio/beekeeper-studio
+    display_name: Beekeeper Studio
+    category: dev-tools
+    note: Modern SQL editor and database manager.
+  - repo: dbgate/dbgate
+    display_name: DbGate
+    category: dev-tools
+    note: Open-source SQL and NoSQL database client.
+  - repo: sqlitebrowser/sqlitebrowser
+    display_name: DB Browser for SQLite
+    category: dev-tools
+    note: Visual tool for SQLite databases.
+  - repo: mountain-loop/yaak
+    display_name: Yaak
+    category: dev-tools
+    note: Fast offline-first desktop API client.
+  - repo: httpie/desktop
+    display_name: HTTPie Desktop
+    category: dev-tools
+    note: API testing client for humans.
+  - repo: contour-terminal/contour
+    display_name: Contour
+    category: terminals
+    note: Modern C++ terminal emulator.
+  - repo: wavetermdev/waveterm
+    display_name: Wave Terminal
+    category: terminals
+    note: Open-source AI-native terminal with widgets.
+  - repo: raphamorim/rio
+    display_name: Rio
+    category: terminals
+    note: Hardware-accelerated GPU terminal.
+  - repo: electerm/electerm
+    display_name: electerm
+    category: terminals
+    note: Open-source terminal, SSH, and SFTP client.
+  - repo: kingToolbox/WindTerm
+    display_name: WindTerm
+    category: terminals
+    note: Fast SSH/Telnet/Serial/Shell client.
+  - repo: nushell/nushell
+    display_name: Nushell
+    category: terminals
+    note: Modern structured-data shell.
+  - repo: starship/starship
+    display_name: Starship
+    category: terminals
+    note: Cross-shell prompt for any terminal.
+  - repo: ajeetdsouza/zoxide
+    display_name: zoxide
+    category: terminals
+    note: Smarter cd command for your terminal.
+  - repo: sharkdp/bat
+    display_name: bat
+    category: terminals
+    note: Cat clone with syntax highlighting.
+  - repo: sharkdp/fd
+    display_name: fd
+    category: terminals
+    note: Simple, fast alternative to find.
+  - repo: junegunn/fzf
+    display_name: fzf
+    category: terminals
+    note: Command-line fuzzy finder.
+  - repo: eza-community/eza
+    display_name: eza
+    category: terminals
+    note: Modern maintained replacement for ls.
+  - repo: anyproto/anytype-ts
+    display_name: Anytype
+    category: notes
+    note: Local-first encrypted personal knowledge base.
+  - repo: Zettlr/Zettlr
+    display_name: Zettlr
+    category: notes
+    note: Markdown editor for researchers and writers.
+  - repo: marktext/marktext
+    display_name: MarkText
+    category: notes
+    note: Realtime preview Markdown editor.
+  - repo: vnotex/vnote
+    display_name: VNote
+    category: notes
+    note: Pleasant note-taking platform for Markdown.
+  - repo: subhra74/xdm
+    display_name: Xtreme Download Manager
+    category: utilities
+    note: Fast download manager with browser integration.
+  - repo: jely2002/youtube-dl-gui
+    display_name: Open Video Downloader
+    category: media
+    note: GUI for yt-dlp video downloads.
+  - repo: NickvisionApps/Parabolic
+    display_name: Parabolic
+    category: media
+    note: Modern GUI for yt-dlp downloads.
+  - repo: yt-dlp/yt-dlp
+    display_name: yt-dlp
+    category: media
+    note: Feature-rich command-line media downloader.
+  - repo: gyroflow/gyroflow
+    display_name: Gyroflow
+    category: media
+    note: Video stabilization using gyroscope data.
+  - repo: NatronGitHub/Natron
+    display_name: Natron
+    category: media
+    note: Open-source node-based compositing software.
+  - repo: LMMS/lmms
+    display_name: LMMS
+    category: media
+    note: Open-source digital audio workstation.
+  - repo: musescore/MuseScore
+    display_name: MuseScore
+    category: media
+    note: Open-source music notation software.
+  - repo: FreeCAD/FreeCAD
+    display_name: FreeCAD
+    category: design
+    note: Open-source parametric 3D CAD modeler.
+  - repo: prusa3d/PrusaSlicer
+    display_name: PrusaSlicer
+    category: design
+    note: 3D printing slicer based on Slic3r.
+  - repo: OrcaSlicer/OrcaSlicer
+    display_name: OrcaSlicer
+    category: design
+    note: Community 3D printing slicer.
+  - repo: openscad/openscad
+    display_name: OpenSCAD
+    category: design
+    note: Programmatic 3D CAD modeler.
+  - repo: darktable-org/darktable
+    display_name: darktable
+    category: design
+    note: Open-source photography workflow and RAW developer.
+  - repo: RawTherapee/RawTherapee
+    display_name: RawTherapee
+    category: design
+    note: Cross-platform RAW photo processing app.
+  - repo: nomacs/nomacs
+    display_name: nomacs
+    category: media
+    note: Fast open-source image viewer.
+  - repo: NickeManarin/ScreenToGif
+    display_name: ScreenToGif
+    category: media
+    note: Screen, webcam, and sketchboard recorder to GIF.
+  - repo: mifi/lossless-cut
+    display_name: LosslessCut
+    category: media
+    note: Lossless video and audio trimming tool.
+  - repo: nomic-ai/gpt4all
+    display_name: GPT4All
+    category: ai
+    note: Local privacy-first LLM desktop client.
+  - repo: Mintplex-Labs/anything-llm
+    display_name: AnythingLLM
+    category: ai
+    note: All-in-one local RAG desktop application.
+  - repo: CherryHQ/cherry-studio
+    display_name: Cherry Studio
+    category: ai
+    note: Desktop client for multiple LLM providers.
+  - repo: ente/ente
+    display_name: Ente Photos
+    category: security
+    note: End-to-end encrypted photo storage desktop app.
+  - repo: cryptomator/cryptomator
+    display_name: Cryptomator
+    category: security
+    note: Client-side encryption for cloud storage.
+  - repo: veracrypt/VeraCrypt
+    display_name: VeraCrypt
+    category: security
+    note: Open-source disk encryption software.
+  - repo: authpass/authpass
+    display_name: AuthPass
+    category: security
+    note: Cross-platform KeePass password manager.
+  - repo: standardnotes/app
+    display_name: Standard Notes
+    category: security
+    note: End-to-end encrypted note-taking app.
+  - repo: deltachat/deltachat-desktop
+    display_name: Delta Chat
+    category: communication
+    note: Email-based encrypted messaging desktop client.
+  - repo: Vencord/Vesktop
+    display_name: Vesktop
+    category: communication
+    note: Custom Discord desktop client with Vencord.
+  - repo: Foundry376/Mailspring
+    display_name: Mailspring
+    category: communication
+    note: Fast open-source desktop email client.
+  - repo: hluk/CopyQ
+    display_name: CopyQ
+    category: utilities
+    note: Clipboard manager with advanced scripting.
+  - repo: albertlauncher/albert
+    display_name: Albert
+    category: launchers
+    note: Fast keyboard launcher for Linux.
+  - repo: Ulauncher/Ulauncher
+    display_name: Ulauncher
+    category: launchers
+    note: Application launcher for Linux.
+  - repo: Stirling-Tools/Stirling-PDF
+    display_name: Stirling-PDF
+    category: utilities
+    note: Locally hosted PDF manipulation suite.
+  - repo: szTheory/exifcleaner
+    display_name: ExifCleaner
+    category: utilities
+    note: Remove metadata from images, videos, and PDFs.
+  - repo: qarmin/czkawka
+    display_name: Czkawka
+    category: utilities
+    note: Fast duplicate file, empty folder, and similar image finder.
+  - repo: bleachbit/bleachbit
+    display_name: BleachBit
+    category: utilities
+    note: System cleaner and privacy tool.
+  - repo: spacedriveapp/spacedrive
+    display_name: Spacedrive
+    category: utilities
+    note: Cross-platform distributed file explorer.
+  - repo: sxyazi/yazi
+    display_name: Yazi
+    category: utilities
+    note: Blazing fast terminal file manager.
+  - repo: gokcehan/lf
+    display_name: lf
+    category: utilities
+    note: Terminal file manager inspired by ranger.
+  - repo: aristocratos/btop
+    display_name: btop
+    category: utilities
+    note: Resource monitor showing CPU, memory, and network.
+  - repo: ClementTsang/bottom
+    display_name: bottom
+    category: utilities
+    note: Customizable cross-platform graphical process monitor.
+  - repo: lively-community/lively
+    display_name: Lively Wallpaper
+    category: utilities
+    note: Open-source animated desktop wallpapers for Windows.
