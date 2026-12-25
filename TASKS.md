@@ -52,7 +52,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
   screenshots, alternatives, report button, JSON-LD, canonical/OG.
   Verify: one Tier A + one Tier B + one Tier C page each correct;
   thin-page noindex rule works.
-- [ ] **T10 Kit builder.** Selection state, URL codec, localStorage,
+- [x] **T10 Kit builder.** (Done 25 Dec 2026 as T8 — KitProvider + localStorage, URL codec, AddToKit, header count, mobile sticky bar, `/kit` builder with uninstall gate + `/request` page.) Selection state, URL codec, localStorage,
   tray/sheet, grouping by tier, duplicate warnings, output tabs
   wired to T5 generator, copy/download/share. Verify: Playwright
   flow preset -> kit -> switch OS -> copy; Tier C excluded;

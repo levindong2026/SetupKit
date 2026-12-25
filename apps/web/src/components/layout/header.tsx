@@ -3,6 +3,7 @@
 import { Code2, Menu, Search, Terminal } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
+import { KitHeaderButton } from "@/components/kit/kit-header-button";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -73,6 +74,8 @@ export function Header({
               Ctrl+K
             </kbd>
           </Button>
+
+          <KitHeaderButton />
 
           <ThemeToggle />
 

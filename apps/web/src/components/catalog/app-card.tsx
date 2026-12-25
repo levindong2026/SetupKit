@@ -1,6 +1,7 @@
 import type { CatalogApp } from "@setupkit/catalog-schema";
 import { Laptop, Monitor, Terminal } from "lucide-react";
 import Link from "next/link";
+import { AddToKitButton } from "@/components/kit/add-to-kit-button";
 import { Badge } from "@/components/ui/badge";
 import type { PlatformFilter } from "@/lib/catalog";
 import { AppIcon } from "./app-icon";
@@ -47,6 +48,7 @@ export function AppCard({
             {primaryCategory}
           </p>
         </div>
+        <AddToKitButton appId={app.id} appName={app.name} />
       </div>
 
       <p className="line-clamp-2 flex-1 text-xs leading-relaxed text-muted-foreground">

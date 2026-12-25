@@ -212,7 +212,7 @@ export default function HomePage() {
             return (
               <Link
                 key={preset.id}
-                href={`/apps?preset=${preset.id}`}
+                href={`/kit?preset=${preset.id}`}
                 className="flex flex-col gap-2 rounded-lg border border-border bg-surface p-4 shadow-l1 transition-colors hover:bg-surface-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <div className="flex items-center justify-between gap-2">

@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { KitProvider } from "@/components/kit/kit-provider";
+import { MobileKitBar } from "@/components/kit/mobile-kit-bar";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
+import { Toaster } from "@/components/ui/toaster";
 import { deriveCatalogCounts, loadCatalog } from "@/lib/catalog";
 import "../styles/globals.css";
 
@@ -22,6 +25,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     summary: app.summary,
     tier: app.tier,
   }));
+  const validIds = apps.map((app) => app.id);
 
   return (
     <html lang="en" suppressHydrationWarning>
@@ -36,11 +40,15 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         >
           Skip to main content
         </a>
-        <Header searchItems={searchItems} />
-        <main id="main-content" className="flex-1">
-          {children}
-        </main>
-        <Footer counts={counts} />
+        <KitProvider validIds={validIds}>
+          <Header searchItems={searchItems} />
+          <main id="main-content" className="flex-1 pb-16 md:pb-0">
+            {children}
+          </main>
+          <Footer counts={counts} />
+          <MobileKitBar />
+          <Toaster />
+        </KitProvider>
       </body>
     </html>
   );

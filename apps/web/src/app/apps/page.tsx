@@ -79,13 +79,7 @@ export default async function AppsCatalogPage({
                   <Link href="/apps">Clear all filters</Link>
                 </Button>
                 <Button asChild>
-                  <a
-                    href="https://github.com/PriyanshuVault/SetupKit/issues/new?template=new-app.yml"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Request an app
-                  </a>
+                  <Link href="/request">Request an app</Link>
                 </Button>
               </div>
             </div>
