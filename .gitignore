@@ -2,8 +2,8 @@ refrence/
 node_modules/
 .next/
 .env*
+!.env.example
 *.tsbuildinfo
 
 .vercel
 scripts/ingest/.cache/
-.env*
