@@ -514,14 +514,15 @@ Android/iOS discovery hubs, PWA/offline kit, dev-layer exports (mise/chezmoi), t
 
 Everything above is the product spec. Everything below is how to
 build it without breaking it. `AGENTS.md` law applies to every task;
-`TASKS.md` orders the work; `DESIGN.md` governs every pixel.
+`docs/TASKS.md` orders the work; `docs/DESIGN.md` governs every pixel.
 
 ## 13. Repository structure (locked)
 
 ```text
 setupkit/
-  AGENTS.md  GEMINI.md  BLUEPRINT.md  DESIGN.md
-  ANTIGRAVITY.md  TASKS.md  PROMPTS.md  README.md
+  AGENTS.md  GEMINI.md  README.md
+  docs/
+    BLUEPRINT.md  DESIGN.md  ANTIGRAVITY.md  PROMPTS.md  TASKS.md
   .agents/
     rules/    catalog-safety.md  design-law.md  security.md
     skills/   setupkit-task/  catalog-verify/  design-review/  release-check/

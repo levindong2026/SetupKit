@@ -18,6 +18,6 @@ description: "Catalog and script-generator safety law for SetupKit"
 - Generator stays pure/deterministic; golden files updated only with
   owner-visible diff explanation.
 - Demote stale/broken entries with badges before hiding; keep the
-  app page with reason. Licence/attribution per BLUEPRINT §10.
+  app page with reason. Licence/attribution per docs/BLUEPRINT.md §10.
 - Run `pnpm check:catalog` + generator tests after last edit; show
   count diff per OS/tier in the report.

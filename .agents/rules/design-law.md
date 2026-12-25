@@ -6,7 +6,7 @@ description: "SetupKit design law, anti-slop and accessibility gates"
 
 # Design law rule
 
-Full law: DESIGN.md. Non-negotiables for any UI edit:
+Full law: docs/DESIGN.md. Non-negotiables for any UI edit:
 
 - Zero AI slop: no decorative gradients, glow, glassmorphism,
   mascot hero, bento/dashboard clutter, floating capsule nav,

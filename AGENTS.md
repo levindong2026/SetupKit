@@ -2,11 +2,11 @@
 
 Rules for any coding agent (Antigravity, Claude Code, Codex, Cursor,
 OpenCode) working in this repo. Read this file before your first edit.
-Product spec: `BLUEPRINT.md`. Design law: `DESIGN.md`.
-Host workflow: `ANTIGRAVITY.md`. Task list: `TASKS.md`.
-Copy-paste prompts: `PROMPTS.md`.
+Product spec: `docs/BLUEPRINT.md`. Design law: `docs/DESIGN.md`.
+Host workflow: `docs/ANTIGRAVITY.md`. Task list: `docs/TASKS.md`.
+Copy-paste prompts: `docs/PROMPTS.md`.
 
-If this file conflicts with `BLUEPRINT.md` or `DESIGN.md`, stop and ask
+If this file conflicts with `docs/BLUEPRINT.md` or `docs/DESIGN.md`, stop and ask
 the owner. Do not silently pick one.
 
 ## What SetupKit is
@@ -21,7 +21,7 @@ Tailwind + shadcn/ui copy-in components on Radix primitives,
 catalog-as-code (curated YAML -> generated `catalog.json`),
 Pagefind search first, Vitest + Playwright + axe + Lighthouse CI.
 Supabase only in Phase 4 (accounts/public kits/admin), never for the
-anonymous core. Full detail: `BLUEPRINT.md` §6.
+anonymous core. Full detail: `docs/BLUEPRINT.md` §6.
 
 Current live site (old Vite build) is reference only. Do not port its
 bugs: inconsistent counts, broken request-app link, thin Linux catalog,
@@ -56,7 +56,7 @@ the full ceremony; everything else does.
 ## The six invariants (Gravitas)
 
 Source: udaysharmadev/Gravitas (MIT), checked 25 Dec 2026. Enforced
-by the Gravitas skill/hooks where installed (see `ANTIGRAVITY.md`);
+by the Gravitas skill/hooks where installed (see `docs/ANTIGRAVITY.md`);
 where not installed, follow manually. Gravitas is a research preview:
 its workflow is adopted, its performance claims are not assumed.
 
@@ -81,7 +81,7 @@ its workflow is adopted, its performance claims are not assumed.
 ## Task contract (required before any edit)
 
 ```text
-TASK:         <one sentence, from TASKS.md>
+TASK:         <one sentence, from docs/TASKS.md>
 OBJECTIVE:    <user-visible outcome>
 WRITE SCOPE:  <exact files/dirs you may modify>
 READ FIRST:   <files you will inspect before editing>
@@ -119,7 +119,7 @@ owner names.
 2. **Tiers never mix silently.** A Verified Install (in command) ·
    B Official Direct (manual checklist) · C GitHub Discovery (badged,
    excluded from scripts until promoted) · D Dev Package (separate
-   section). See `BLUEPRINT.md` §4.2.
+   section). See `docs/BLUEPRINT.md` §4.2.
 3. **Official source or label it.** No re-hosted installers, no
    download portals, no bundled offers, no fake "official" links.
 4. **Counts derived, never typed.** Every number on the site comes
@@ -132,7 +132,7 @@ owner names.
 8. **Sponsors never buy rank.** Sponsored = labelled, excluded from
    "best" ordering. No paid ranking, ever.
 
-## Design law (summary — full law in DESIGN.md)
+## Design law (summary — full law in docs/DESIGN.md)
 
 Premium = clean, faithful, proper. **Zero AI slop.**
 

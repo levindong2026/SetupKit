@@ -93,9 +93,9 @@
 | `refrence/getfoss/apps/web/lib/ratelimit.ts` (`25` lines) | MIT | Yes (`THIRD_PARTY.md`) | **S** | Bounded sliding-window cleanup (`buckets.size > 5000` prune) |
 
 ### Ideas-only (do not port directly)
-- **GetFoss admin panel, Razorpay sponsorships, DynamoDB layer** (`apps/web/app/(admin)/`, `lib/razorpay.ts`): SetupKit explicitly defers accounts/admin to Phase 4 (`BLUEPRINT.md`), and sponsors never buy rank (`AGENTS.md` invariant 8).
+- **GetFoss admin panel, Razorpay sponsorships, DynamoDB layer** (`apps/web/app/(admin)/`, `lib/razorpay.ts`): SetupKit explicitly defers accounts/admin to Phase 4 (`docs/BLUEPRINT.md`), and sponsors never buy rank (`AGENTS.md` invariant 8).
 - **GetFoss `llms`/`catalog` unverified README command scraping**: violates SetupKit's "verified IDs only in scripts" invariant (`AGENTS.md`).
-- **GetFoss `Win11Debloat` / debloat listings**: explicitly parked/rejected in `TASKS.md`.
+- **GetFoss `Win11Debloat` / debloat listings**: explicitly parked/rejected in `docs/TASKS.md`.
 
 ---
 

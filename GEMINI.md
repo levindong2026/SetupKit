@@ -5,7 +5,7 @@ Antigravity/Gemini workflow rules. If they conflict, stop and ask.
 
 ## Before every task
 
-1. Read `AGENTS.md`, then the relevant `BLUEPRINT.md` / `DESIGN.md`
+1. Read `AGENTS.md`, then the relevant `docs/BLUEPRINT.md` / `docs/DESIGN.md`
    section, then every file in the task's READ FIRST list.
 2. Write the task contract (AGENTS.md format). For anything with
    many steps or wide changes, start with `/plan` and get the plan
@@ -24,9 +24,9 @@ Antigravity/Gemini workflow rules. If they conflict, stop and ask.
   matter saying what it does and when to use it. Loaded on demand —
   procedures go in skills, constraints go in rules.
 - Budgets: 24,000 bytes per rule file; ~20,000-token shared rules
-  budget. Keep always-on files lean; push detail into BLUEPRINT /
-  DESIGN / skills. This pack is sized for those budgets — do not
-  paste BLUEPRINT.md into AGENTS.md.
+  budget. Keep always-on files lean; push detail into docs/BLUEPRINT.md /
+  docs/DESIGN.md / skills. This pack is sized for those budgets — do not
+  paste docs/BLUEPRINT.md into AGENTS.md.
 - Legacy Markdown workflows are deprecated; use skills.
 - Model choice: strongest reasoning model for planning, architecture,
   code review and final verification; faster model only for executing
@@ -35,7 +35,7 @@ Antigravity/Gemini workflow rules. If they conflict, stop and ask.
 
 ## Gravitas in Antigravity
 
-Install (owner runs once, see ANTIGRAVITY.md):
+Install (owner runs once, see docs/ANTIGRAVITY.md):
 
 ```bash
 npx skills add udaysharmadev/Gravitas --skill gravitas --agent antigravity --yes

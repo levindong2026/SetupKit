@@ -5,8 +5,8 @@ description: Run any SetupKit build task with contract, scope, fresh evidence an
 
 # SetupKit task workflow
 
-1. Ground: read AGENTS.md, task section in BLUEPRINT/DESIGN,
-   READ FIRST files; `git status`, `git log -5`.
+1. Ground: read AGENTS.md, task section in docs/BLUEPRINT.md /
+   docs/DESIGN.md, READ FIRST files; `git status`, `git log -5`.
 2. Contract: TASK / OBJECTIVE / WRITE SCOPE / READ FIRST /
    CRITERIA / VALIDATORS / OUT OF SCOPE / ROLLBACK. Owner approves
    non-trivial contracts before edits.

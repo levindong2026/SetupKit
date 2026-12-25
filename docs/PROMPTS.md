@@ -2,13 +2,13 @@
 
 Use one prompt per task. Replace `<...>` before sending. Every prompt
 assumes AGENTS.md/GEMINI.md are loaded; if the agent cannot list the
-rules it sees, fix setup first (ANTIGRAVITY.md §1).
+rules it sees, fix setup first (docs/ANTIGRAVITY.md §1).
 
 ## Session start (every session)
 
 ```text
 Ground yourself before any edit. Read AGENTS.md, GEMINI.md, and the
-BLUEPRINT.md + DESIGN.md sections for task <T?> in TASKS.md.
+docs/BLUEPRINT.md + docs/DESIGN.md sections for task <T?> in docs/TASKS.md.
 Run git status and git log -5. Report: (1) current repo state from
 evidence, (2) the task contract for <T?> in AGENTS.md format,
 (3) assumptions and anything unclear. Do not edit files until I
@@ -18,7 +18,7 @@ approve the contract.
 ## Generic task prompt (T0–T24)
 
 ```text
-Task <T?> from TASKS.md: <task title>.
+Task <T?> from docs/TASKS.md: <task title>.
 Follow AGENTS.md law: Karpathy 4 principles, Gravitas 6 invariants,
 task contract first, one change, surgical scope.
 Write scope: <exact paths>. Out of scope: everything else.
@@ -26,7 +26,7 @@ Read first: <files>. Criteria: <numbered, checkable>.
 Validators: <exact commands/checks>.
 Implement the smallest slice that satisfies the criteria. No new
 dependency without justification in the contract. No AI slop
-(DESIGN.md bans). After your last edit, run validators fresh and
+(docs/DESIGN.md bans). After your last edit, run validators fresh and
 report in AGENTS.md format: Verdict / Evidence / Changed /
 Unverified / Next. Stop at the OWNER GATE if this task has one.
 ```
@@ -34,12 +34,12 @@ Unverified / Next. Stop at the OWNER GATE if this task has one.
 ## UI task add-on (paste with any UI task)
 
 ```text
-Design law: DESIGN.md. Tokens only, no hardcoded hex/arbitrary
+Design law: docs/DESIGN.md. Tokens only, no hardcoded hex/arbitrary
 values, shadcn/Radix primitives, one primary CTA, 5 states per
 interactive component, WCAG 2.2 AA, reduced-motion respected.
 After implementation, screenshot desktop 1440 + mobile 390,
 light + dark, plus the changed interactive state. Keyboard-walk
-the flow. Compare against DESIGN.md and the approved prototype.
+the flow. Compare against docs/DESIGN.md and the approved prototype.
 If any banned slop pattern appears, remove it before reporting.
 ```
 
@@ -77,7 +77,7 @@ choice. Rollback option must be one git revert.
 ### Fix: design looks like AI slop
 
 ```text
-This UI violates DESIGN.md. List every banned pattern present
+This UI violates docs/DESIGN.md. List every banned pattern present
 (gradient/glow/glass/bento/arbitrary values/hardcoded hex/div-soup/
 emoji icons/fake counts). Remove them, rebuild with semantic tokens
 + Radix/shadcn primitives, one accent, real icons. Re-screenshot
@@ -117,7 +117,7 @@ UNVERIFIED. Self-review does not count as verification.
 ```text
 Review this change as a hostile reviewer. Check: contract scope
 (git diff --stat), Karpathy surgical rule, tier/catalog invariants,
-DESIGN.md bans, accessibility, security (XSS/SSRF/secrets/supply
+docs/DESIGN.md bans, accessibility, security (XSS/SSRF/secrets/supply
 chain), performance budgets, test quality (golden files meaningful,
 not snapshot-rubber-stamped). List findings by severity with
 file:line. Do not fix anything until I approve the fix list.

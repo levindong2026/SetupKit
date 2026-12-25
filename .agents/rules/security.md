@@ -5,7 +5,7 @@ description: Use for auth, API routes, ingest fetching, submit checker, admin, s
 
 # Security rule
 
-Full contract: BLUEPRINT §18 (OWASP-mapped).
+Full contract: docs/BLUEPRINT.md §18 (OWASP-mapped).
 
 - Zod-validate every external input (API, URL kit state, ingest,
   submit form). Fail closed; plain-language errors; no stack traces.

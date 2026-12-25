@@ -3,7 +3,7 @@
 **Date:** 25 December 2026  
 **Audit target:** `refrence/SetupKit/` (local read-only snapshot; no live-site/network checks performed in T0)  
 **Secondary reference inspected:** `refrence/getfoss/LICENSE` (attribution check only)  
-**Authority:** Root `AGENTS.md`, `BLUEPRINT.md`, `DESIGN.md`, `TASKS.md`
+**Authority:** `AGENTS.md`, `docs/BLUEPRINT.md`, `docs/DESIGN.md`, `docs/TASKS.md`
 
 Labels used throughout:
 - **Observed** — directly read or computed from files in this workspace during T0.
@@ -89,12 +89,12 @@ Labels used throughout:
 
 ---
 
-## 4. Schema Gaps vs Remake Spec (`BLUEPRINT.md` §6.3)
+## 4. Schema Gaps vs Remake Spec (`docs/BLUEPRINT.md` §6.3)
 
 **Observed** — union of all keys across all 176 entries in `catalog.json`:
 `categories`, `compareWith`, `description`, `homepage`, `id`, `manual`, `name`, `packages`, `presets`, `status`, `statusNote`, `statusUntil`, `successors`, `tags`.
 
-Missing relative to `BLUEPRINT.md` §6.3 (must be added or explicitly left empty/unverified during T3):
+Missing relative to `docs/BLUEPRINT.md` §6.3 (must be added or explicitly left empty/unverified during T3):
 - No `tier` (A / B / C / D)
 - No `verified_at` per package entry
 - No `arch` (e.g. x64 / arm64)
@@ -107,17 +107,17 @@ Missing relative to `BLUEPRINT.md` §6.3 (must be added or explicitly left empty
 
 ---
 
-## 5. Audit of Known Bugs & Gaps (`BLUEPRINT.md` §1)
+## 5. Audit of Known Bugs & Gaps (`docs/BLUEPRINT.md` §1)
 
 | Item | Status | Evidence |
 | :--- | :--- | :--- |
-| **Inconsistent counts** | **CONFIRMED** | `refrence/SetupKit/docs/DECISIONS.md` L3 & L22 state **162** apps; `refrence/SetupKit/README.md` L58 & L64 state **176** apps; `BLUEPRINT.md` §1 quotes **Mac 158, Windows 160, Linux 86** (3 Dec audit) while local `catalog.json` actually has **macOS 154, Windows 153, Linux 75** (176 total). Also `docs/DECISIONS.md` has two separate ADRs both numbered `ADR-012`. |
+| **Inconsistent counts** | **CONFIRMED** | `refrence/SetupKit/docs/DECISIONS.md` L3 & L22 state **162** apps; `refrence/SetupKit/README.md` L58 & L64 state **176** apps; `docs/BLUEPRINT.md` §1 quotes **Mac 158, Windows 160, Linux 86** (3 Dec audit) while local `catalog.json` actually has **macOS 154, Windows 153, Linux 75** (176 total). Also `docs/DECISIONS.md` has two separate ADRs both numbered `ADR-012`. |
 | **Thin Linux catalog** | **CONFIRMED** | Only **75 / 176** (42.6%) apps have any Linux package (`apt`: 27, `dnf`: 24, `pacman`: 26, `flatpak`: 53), vs 154 macOS and 153 Windows. Linux parity drops sharply in `devops` (6/15), `java` (6/12), `designer` (8/17). |
 | **Sunset app past cutoff** | **CONFIRMED** | `arc` has `status: "sunset"` and `statusUntil: "2026-12-22"` (3 days before today, 25 Dec 2026). |
 | **Broken "Request an app" link** | **UNVERIFIED** (wired locally) | `Sidebar.tsx` L415 calls `buildSubmitAppUrl()` (`apps/web/src/data/catalog.ts` L118–126) pointing to `${GITHUB_REPO_URL}/issues/new?template=new-app.yml...`. `.github/ISSUE_TEMPLATE/new-app.yml` exists locally. Whether the live link 404s (e.g. env override, repo visibility, or URL issue) was not checked without network access. |
 | **Blank icons** | **INFERRED** (partial risk) | All 176 apps have a local file in `apps/web/public/icons/`, and `Icon.tsx` has a `LetterAvatar` fallback. However, `Icon.tsx` renders `<img>` with lazy fallback chaining (PNG → WebP → SVG → ICO → Simple Icons CDN → Google s2 → DuckDuckGo). Runtime visual appearance / broken SVG rendering was not checked in a browser (**Unverified**). |
 | **Badge/mode/export state leaks** | **UNVERIFIED** | Static inspection saw `SelectionContext.tsx` and `CommandPanel.tsx` managing `mode`, `autoUpdate`, `silent`, and `setupkit-advanced-modes` via URL hash/query + `localStorage`. No runtime UI interaction or test suite was executed in T0. |
-| **Hardcoded hex & glass/gradient CSS in old UI** | **CONFIRMED** | `apps/web/src/styles.css` contains `--glass: rgba(247, 248, 250, 0.86)`, hardcoded `#b86120`, and `linear-gradient(...)` rules. Do not port into the remake (`DESIGN.md` §1). |
+| **Hardcoded hex & glass/gradient CSS in old UI** | **CONFIRMED** | `apps/web/src/styles.css` contains `--glass: rgba(247, 248, 250, 0.86)`, hardcoded `#b86120`, and `linear-gradient(...)` rules. Do not port into the remake (`docs/DESIGN.md` §1). |
 | **GitHub Actions not SHA-pinned** | **CONFIRMED** | Both `.github/workflows/ci.yml` and `verify-catalog.yml` use floating major tags (`@v4`, `@v7`), conflicting with remake `AGENTS.md` / `.agents/rules/security.md`. |
 | **No GitHub/FOSS discovery layer, rich app pages, ratings, favourites, named kits** | **CONFIRMED** | Absent from `packages/core/src/schema.ts` and `apps/web/src/pages/`. |
 | **Package ID allow-list regex exists** | **CONFIRMED (strength to keep)** | `packages/core/src/schema.ts` L26 defines `PACKAGE_ID_REGEX = /^[a-zA-Z0-9][a-zA-Z0-9._/@+-]*$/` and Zod validation. |
@@ -135,7 +135,7 @@ Missing relative to `BLUEPRINT.md` §6.3 (must be added or explicitly left empty
   - `THIRD_PARTY.md`: documents verification-only registries (Homebrew API BSD 2-Clause, `winget-pkgs` CLA / `winget-cli` MIT, Scoop Unlicense/MIT, Chocolatey community feed, Flathub AppStream API) and Simple Icons CDN (**CC0**).
 - **`refrence/getfoss/`**:
   - `LICENSE`: **MIT License**, `Copyright (c) 2026 Nitheesh Rajendran and Setups Works`.
-  - Any code reused from GetFoss in future tasks must preserve the copyright and MIT permission notice (`BLUEPRINT.md` §10).
+  - Any code reused from GetFoss in future tasks must preserve the copyright and MIT permission notice (`docs/BLUEPRINT.md` §10).
 
 **Inferred**
 - Because the old SetupKit repo is owned by Priyanshu Agarwal (`Copyright (c) 2026 Priyanshu Agarwal`), the owner can choose whether the new remake repo stays `GPL-3.0-or-later` or adopts a different licence (confirm before T1 public release). Note: do not mix external GPL-3.0 code (e.g. Obtainium) without preserving GPL obligations.

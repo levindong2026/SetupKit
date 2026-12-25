@@ -43,7 +43,7 @@ this file gets updated in the same task.
 |---|---|---|---|
 | Rule | Constraint that must always hold ("verified IDs only") | `AGENTS.md`, `GEMINI.md`, `.agents/rules/*.md` | Always on / trigger |
 | Skill | Procedure for one kind of task ("verify a catalog app") | `.agents/skills/<name>/SKILL.md` | On demand by description |
-| Spec | Product/design truth | `BLUEPRINT.md`, `DESIGN.md`, `TASKS.md` | Read when task names it |
+| Spec | Product/design truth | `docs/BLUEPRINT.md`, `docs/DESIGN.md`, `docs/TASKS.md` | Read when task names it |
 
 Budgets: 24,000 bytes per rule file, ~20,000-token shared rules
 budget, separate budget for skills/tools. Symptom of overflow:
@@ -60,8 +60,8 @@ Skills in this pack: `setupkit-task` (contract workflow),
 
 ## 3. Session workflow (every session)
 
-1. **Ground.** Agent reads AGENTS.md + task's BLUEPRINT/DESIGN
-   section + READ FIRST files. It reports current state from
+1. **Ground.** Agent reads AGENTS.md + task's docs/BLUEPRINT.md /
+   docs/DESIGN.md section + READ FIRST files. It reports current state from
    `git status` / `git log -5`, not from memory of last session.
 2. **Contract.** Agent writes the task contract. Owner approves
    contract for any non-trivial task. `/plan` first for wide changes.
@@ -70,7 +70,7 @@ Skills in this pack: `setupkit-task` (contract workflow),
 4. **Verify fresh.** Validators run after last edit. UI = screenshots
    desktop+mobile, light+dark, keyboard walk. Data = catalog check.
 5. **Report.** Verdict / Evidence / Changed / Unverified / Next.
-   Stop at OWNER GATEs in TASKS.md. Do not start the next task
+   Stop at OWNER GATEs in docs/TASKS.md. Do not start the next task
    unasked after a gate.
 6. **Commit** only when owner asks or task contract says so; one
    task = one commit, message names task ID + outcome.
@@ -89,7 +89,7 @@ escalates — it does not guess.
 | UI components | shadcn CLI copy-in, Radix, Lucide | Own the code; strip slop from any registry block |
 | Tests | Vitest, Playwright, axe, Lighthouse CI | Gates, not warnings |
 | Lint/format/types | Biome, `tsc --noEmit` strict | Zero new errors |
-| Security | Dependabot, CodeQL, gitleaks, Zod boundaries | See BLUEPRINT §18 |
+| Security | Dependabot, CodeQL, gitleaks, Zod boundaries | See docs/BLUEPRINT.md §18 |
 | Browser evidence | Antigravity browser/screenshots | Drive real flows, not just render |
 | Catalog ingest | GitHub Actions scripts in `scripts/` | Diff/PR output, never silent main push |
 
@@ -105,9 +105,9 @@ the owner's global config without owner approval.
   evidence + options. Owner decides.
 - Blocked by missing info/access: name exactly what is needed and
   what work can continue without it. Continue independent work.
-- Scope pressure ("also fix X"): park X as a new task in TASKS.md
+- Scope pressure ("also fix X"): park X as a new task in docs/TASKS.md
   notes; finish current contract first.
-- Context running long: write state into the task report / TASKS.md
+- Context running long: write state into the task report / docs/TASKS.md
   checkbox notes before compaction loses it. Next session grounds
   from repo + files, not chat memory.
 
