@@ -185,6 +185,20 @@ function safeCacheKey(prefix, repo) {
   return `${prefix}__${repo.replace(/[^a-zA-Z0-9._-]/g, "_")}`;
 }
 
+function sanitizeSummary(raw, fallback) {
+  const base =
+    typeof raw === "string" && raw.trim().length > 0 ? raw : fallback;
+  const cleaned = base
+    .replace(/:[a-z0-9_+-]+:/gi, "")
+    .replace(/\p{Extended_Pictographic}/gu, "")
+    .replace(/[\uFE0F\u200D]/g, "")
+    .replace(/^#\d+\s+/i, "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, 320);
+  return cleaned.length >= 4 ? cleaned : fallback;
+}
+
 export async function runIngest() {
   const token = process.env.GITHUB_TOKEN || undefined;
   const seedRaw = fs.readFileSync(SEED_PATH, "utf8");
@@ -328,11 +342,7 @@ export async function runIngest() {
       tier: "C",
       repo: repoData.full_name ?? repo,
       name: displayName ?? String(repoData.name ?? id),
-      summary:
-        typeof repoData.description === "string" &&
-        repoData.description.trim().length >= 4
-          ? repoData.description.trim().slice(0, 320)
-          : note,
+      summary: sanitizeSummary(repoData.description, note),
       ...(homepageCandidate ? { homepage: homepageCandidate } : {}),
       repo_url: repoData.html_url,
       category,
