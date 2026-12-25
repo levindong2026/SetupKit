@@ -193,6 +193,35 @@ export default function HomePage() {
       </section>
 
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-16 px-4 py-12 sm:px-6 sm:py-16">
+        <section
+          aria-label="Quick start"
+          className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-border bg-surface p-5 shadow-l1"
+        >
+          <div className="flex flex-col gap-0.5">
+            <h2 className="text-base font-semibold tracking-tight">
+              New here? Start in 60 seconds
+            </h2>
+            <p className="text-sm text-muted-foreground">
+              Follow the getting-started guide or jump straight into a verified
+              preset kit.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <Link
+              href="/guides/getting-started"
+              className="inline-flex h-9 items-center justify-center rounded-md border border-border bg-surface-muted px-4 text-sm font-medium text-foreground transition-colors hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              Read quick guide
+            </Link>
+            <Link
+              href="/kit?preset=minimal"
+              className="inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            >
+              Load Minimal preset
+            </Link>
+          </div>
+        </section>
+
         <section id="platforms" className="flex flex-col gap-4 scroll-mt-20">
           <div className="flex flex-col gap-1">
             <h2 className="text-2xl font-semibold tracking-tight">

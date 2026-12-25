@@ -25,6 +25,7 @@ const NAV_LINKS = [
   { href: "/#platforms", label: "Linux" },
   { href: "/#presets", label: "Presets" },
   { href: "/discover", label: "Discover" },
+  { href: "/guides", label: "Guides" },
   { href: "/submit", label: "Submit" },
   { href: "/#trust", label: "Trust" },
 ] as const;

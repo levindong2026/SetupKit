@@ -22,6 +22,9 @@ export function Footer({ counts }: { counts: CatalogCounts }) {
           <Link href="/apps" className="hover:text-foreground">
             Catalog
           </Link>
+          <Link href="/guides" className="hover:text-foreground">
+            Guides
+          </Link>
           <Link href="/kit" className="hover:text-foreground">
             My Kit
           </Link>

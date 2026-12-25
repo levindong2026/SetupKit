@@ -1,0 +1,31 @@
+pairs:
+  - a: vscode
+    b: cursor
+    summary: Classic extensible editor vs AI-first fork for everyday coding.
+  - a: vscode
+    b: zed
+    summary: Mature extension ecosystem vs fast native multiplayer editor.
+  - a: firefox
+    b: brave
+    summary: Independent Gecko browser vs Chromium browser with built-in ad blocking.
+  - a: warp
+    b: ghostty
+    summary: Feature-rich modern terminal vs lightweight native GPU terminal.
+  - a: notion
+    b: obsidian
+    summary: Cloud collaborative workspace vs local-first Markdown vault.
+  - a: discord
+    b: slack
+    summary: Community voice and chat vs team workplace messaging.
+  - a: vlc
+    b: mpv
+    summary: Classic GUI media player vs minimal scriptable video player.
+  - a: bitwarden
+    b: 1password
+    summary: Open-source password manager vs polished commercial vault.
+  - a: git
+    b: github-desktop
+    summary: Official Git CLI vs visual desktop client for repositories.
+  - a: sublime-text
+    b: vscode
+    summary: Ultra-fast native editor vs extensible IDE-like workspace.
