@@ -1,3 +1,4 @@
+export { getAlternativesForApp } from "./alternatives";
 export { type CatalogCounts, deriveCatalogCounts } from "./counts";
 export {
   ALL_CATEGORIES,

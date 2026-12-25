@@ -86,8 +86,8 @@ export function CommandBlock({
       </div>
       <pre
         className={cn(
-          "overflow-auto p-3 font-mono text-xs leading-relaxed text-foreground",
-          wrap && "whitespace-pre-wrap break-all",
+          "overflow-x-auto overflow-y-auto p-3 font-mono text-xs leading-relaxed text-foreground",
+          wrap ? "whitespace-pre-wrap break-normal" : "whitespace-pre",
           maxHeight && "max-h-96",
         )}
       >
