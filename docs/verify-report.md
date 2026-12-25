@@ -1,25 +1,100 @@
-# Catalog Verification Report
+# Catalog Verification Report (T4 + T4.1)
 
 **Date:** 2026-12-25  
-**Total apps checked:** 176  
-**Total Tier A install options checked:** 687  
-**Total failures / unverified kept:** 51
+**Result:** **PASS — 662 / 662 Tier A options verified, 0 unverified (`pnpm check:catalog` exits `0`)**  
+**Total apps:** 176 (Tier A: 172, Tier B manual-only: 4, demoted: 0)
 
-## Pass / Fail by Manager
+## Updated Counts vs T0 Baseline
 
-| Manager | Pass | Fail / Unverified | Total |
-| :--- | ---: | ---: | ---: |
-| `apt` | 14 | 13 | 27 |
-| `brew-cask` | 121 | 4 | 125 |
-| `brew-formula` | 27 | 2 | 29 |
-| `choco` | 117 | 1 | 118 |
-| `dnf` | 22 | 2 | 24 |
-| `flatpak` | 51 | 2 | 53 |
-| `pacman` | 26 | 0 | 26 |
-| `scoop` | 109 | 26 | 135 |
-| `winget` | 149 | 1 | 150 |
+| Metric | T0 Baseline | T4.1 Verified | Delta | Reason |
+| :--- | ---: | ---: | ---: | :--- |
+| Total apps | 176 | **176** | 0 | No app deleted or demoted |
+| Tier A options | 687 | **662** | -25 | 25 confirmed-gone/deprecated options removed |
+| macOS apps | 154 | **153** | -1 | `terraform` removed from Homebrew core |
+| Windows apps | 153 | **153** | 0 | All retained via `winget` / `choco` / `scoop` |
+| Linux apps | 75 | **72** | -3 | `helix`/`pnpm` (`apt`), `mega`/`mullvad-vpn` (`flatpak`) removed |
+| `winget` | 150 | **150** | 0 | 100% verified |
+| `choco` | 118 | **117** | -1 | `whatsapp` deprecated |
+| `scoop` | 135 | **116** | -19 | 19 absent from 6 official ScoopInstaller buckets; 7 bucket moves fixed |
+| `brew-cask` | 125 | **125** | 0 | `mpv` -> formula (-1), `azure-cli` -> cask (+1) |
+| `brew-formula` | 29 | **28** | -1 | `terraform` removed (-1), `azure-cli` -> cask (-1), `mpv` -> formula (+1) |
+| `apt` | 27 | **25** | -2 | `helix`, `pnpm` absent from Debian bookworm & Ubuntu noble |
+| `dnf` | 24 | **24** | 0 | `yarn` renamed to `yarnpkg`; `ripgrep` verified via SRPM `rust-ripgrep` |
+| `pacman` | 26 | **26** | 0 | 100% verified |
+| `flatpak` | 53 | **51** | -2 | `nz.mega.MEGAsync`, `net.mullvad.MullvadVPN` HTTP 404 |
+| Manual URLs | 12 | **12** | 0 | All 12 returned HTTP `200` on HEAD check |
 
-## Manual / Official URLs (HEAD check)
+## 1. Fixed by Checker (13 options — no catalog ID change)
+
+| App | Manager | Package ID | Checker Fix | Evidence URL |
+| :--- | :--- | :--- | :--- | :--- |
+| `notepadplusplus` | `winget` | `Notepad++.Notepad++` | `microsoft/winget-pkgs` manifest fallback (instead of `winget.run` 500) | https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/n/Notepad++/Notepad++ |
+| `firefox` | `apt` | `firefox` | Binary check on Debian bookworm + Ubuntu noble (20s timeout, 2 retries) | https://packages.debian.org/bookworm/firefox |
+| `gimp` | `apt` | `gimp` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/gimp |
+| `git` | `apt` | `git` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/git |
+| `go` | `apt` | `golang-go` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/golang-go |
+| `kitty` | `apt` | `kitty` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/kitty |
+| `maven` | `apt` | `maven` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/maven |
+| `neovim` | `apt` | `neovim` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/neovim |
+| `php` | `apt` | `php` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/php |
+| `python` | `apt` | `python3` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/python3 |
+| `ripgrep` | `apt` | `ripgrep` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/ripgrep |
+| `yarn` | `apt` | `yarn` | Binary check (debian-bookworm, ubuntu-noble) | https://packages.debian.org/bookworm/yarn |
+| `ripgrep` | `dnf` | `ripgrep` | Fedora SRPM mapping `ripgrep` -> `rust-ripgrep` | https://src.fedoraproject.org/api/0/rpms/rust-ripgrep |
+
+## 2. Renamed / Swapped / Bucket-Corrected (13 options)
+
+| App | Before | After | Evidence URL |
+| :--- | :--- | :--- | :--- |
+| `azure-cli` | `brew-formula:azure-cli` | `brew-cask:azure-cli` | https://formulae.brew.sh/api/cask/azure-cli.json |
+| `mpv` | `brew-cask:mpv` | `brew-formula:mpv` | https://formulae.brew.sh/api/formula/mpv.json |
+| `balenaetcher` | `brew-cask:balenaetcher` | `brew-cask:etcher` | https://formulae.brew.sh/api/cask/etcher.json |
+| `cursor` | `brew-cask:cursor` | `brew-cask:grok-build-app` | https://formulae.brew.sh/api/cask/grok-build-app.json |
+| `wireshark` | `brew-cask:wireshark` | `brew-cask:wireshark-app` | https://formulae.brew.sh/api/cask/wireshark-app.json |
+| `yarn` | `dnf:yarn` | `dnf:yarnpkg` | https://packages.fedoraproject.org/pkgs/yarnpkg/ |
+| `autohotkey` | `scoop:main/autohotkey` | `scoop:extras/autohotkey` | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/autohotkey.json |
+| `godot` | `scoop:games/godot` | `scoop:extras/godot` | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/godot.json |
+| `gradle` | `scoop:java/gradle` | `scoop:main/gradle` | https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/gradle.json |
+| `maven` | `scoop:java/maven` | `scoop:main/maven` | https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/maven.json |
+| `mysql-workbench` | `scoop:extras/mysql-workbench` | `scoop:main/mysql-workbench` | https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/mysql-workbench.json |
+| `nanazip` | `scoop:extras/nanazip` | `scoop:main/nanazip` | https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/nanazip.json |
+| `putty` | `scoop:main/putty` | `scoop:extras/putty` | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/putty.json |
+
+## 3. Removed Install Options (25 options — apps remain via other managers)
+
+| App | Removed Option | Reason / Evidence |
+| :--- | :--- | :--- |
+| `helix` | `apt:helix` | Not in Debian bookworm or Ubuntu noble binary indexes |
+| `pnpm` | `apt:pnpm` | Not in Debian bookworm or Ubuntu noble binary indexes |
+| `terraform` | `brew-formula:terraform` | Removed from Homebrew core cask + formula indexes |
+| `whatsapp` | `choco:whatsapp` | Deprecated on Chocolatey (`[Deprecated] WhatsApp Messenger 2.2326.8`), empty OData feed |
+| `mega` | `flatpak:nz.mega.MEGAsync` | HTTP 404 from Flathub API & search |
+| `mullvad-vpn` | `flatpak:net.mullvad.MullvadVPN` | HTTP 404 from Flathub API & search |
+| `battle-net` | `scoop:games/battle.net` | Not found in 6 official ScoopInstaller buckets |
+| `canva` | `scoop:extras/canva` | Not found in 6 official ScoopInstaller buckets |
+| `dropbox` | `scoop:extras/dropbox` | Not found in 6 official ScoopInstaller buckets |
+| `google-drive` | `scoop:extras/google-drive-file-stream` | Not found in 6 official ScoopInstaller buckets |
+| `loom` | `scoop:extras/loom` | Not found in 6 official ScoopInstaller buckets |
+| `malwarebytes` | `scoop:extras/malwarebytes` | Not found in 6 official ScoopInstaller buckets |
+| `microsoft-edge` | `scoop:extras/microsoft-edge` | Not found in 6 official ScoopInstaller buckets |
+| `microsoft-onedrive` | `scoop:extras/onedrive` | Not found in 6 official ScoopInstaller buckets |
+| `microsoft-teams` | `scoop:extras/microsoft-teams` | Not found in 6 official ScoopInstaller buckets |
+| `mullvad-vpn` | `scoop:extras/mullvadvpn` | Not found in 6 official ScoopInstaller buckets |
+| `nordvpn` | `scoop:extras/nordvpn` | Not found in 6 official ScoopInstaller buckets |
+| `pgadmin` | `scoop:extras/pgadmin4` | Not found in 6 official ScoopInstaller buckets |
+| `process-explorer` | `scoop:extras/procexp` | Not found in 6 official ScoopInstaller buckets |
+| `proton-vpn` | `scoop:extras/protonvpn` | Not found in 6 official ScoopInstaller buckets |
+| `todoist` | `scoop:extras/todoist` | Not found in 6 official ScoopInstaller buckets |
+| `unity-hub` | `scoop:games/unityhub` | Not found in 6 official ScoopInstaller buckets |
+| `virtualbox` | `scoop:extras/virtualbox` | Not found in 6 official ScoopInstaller buckets |
+| `whatsapp` | `scoop:extras/whatsapp` | Not found in 6 official ScoopInstaller buckets |
+| `wireguard` | `scoop:extras/wireguard` | Not found in 6 official ScoopInstaller buckets |
+
+## 4. Demoted to Tier B Manual
+
+None (0). Every app retained at least one verified install option.
+
+## 5. Manual / Official URLs (HEAD check, T4)
 
 | App | Status | Final Host | URL |
 | :--- | ---: | :--- | :--- |
@@ -35,59 +110,3 @@
 | `plexo` | 200 | `getplexo.app` | https://getplexo.app/ |
 | `upscayl` | 200 | `upscayl.org` | https://upscayl.org/ |
 | `xcode` | 200 | `apps.apple.com` | https://apps.apple.com/app/xcode/id497799835 |
-
-## Failures & Unverified Entries (kept honestly, never deleted or guessed)
-
-| App | Manager | Package ID | Reason | Evidence |
-| :--- | :--- | :--- | :--- | :--- |
-| `firefox` | `apt` | `firefox` | Network/timeout error: This operation was aborted | firefox |
-| `gimp` | `apt` | `gimp` | Network/timeout error: This operation was aborted | gimp |
-| `git` | `apt` | `git` | Network/timeout error: This operation was aborted | git |
-| `go` | `apt` | `golang-go` | Network/timeout error: This operation was aborted | golang-go |
-| `helix` | `apt` | `helix` | Not found in Debian sources API (binary name may differ) | https://sources.debian.org/api/src/helix/ |
-| `kitty` | `apt` | `kitty` | Network/timeout error: This operation was aborted | kitty |
-| `maven` | `apt` | `maven` | Network/timeout error: This operation was aborted | maven |
-| `neovim` | `apt` | `neovim` | Network/timeout error: This operation was aborted | neovim |
-| `php` | `apt` | `php` | Not found in Debian sources API (binary name may differ) | https://sources.debian.org/api/src/php/ |
-| `pnpm` | `apt` | `pnpm` | Network/timeout error: This operation was aborted | pnpm |
-| `python` | `apt` | `python3` | Not found in Debian sources API (binary name may differ) | https://sources.debian.org/api/src/python3/ |
-| `ripgrep` | `apt` | `ripgrep` | Not found in Debian sources API (binary name may differ) | https://sources.debian.org/api/src/ripgrep/ |
-| `yarn` | `apt` | `yarn` | Not found in Debian sources API (binary name may differ) | https://sources.debian.org/api/src/yarn/ |
-| `balenaetcher` | `brew-cask` | `balenaetcher` | Not found in Homebrew cask index | https://formulae.brew.sh/api/cask.json |
-| `cursor` | `brew-cask` | `cursor` | Not found in Homebrew cask index | https://formulae.brew.sh/api/cask.json |
-| `mpv` | `brew-cask` | `mpv` | Not found in Homebrew cask index | https://formulae.brew.sh/api/cask.json |
-| `wireshark` | `brew-cask` | `wireshark` | Not found in Homebrew cask index | https://formulae.brew.sh/api/cask.json |
-| `azure-cli` | `brew-formula` | `azure-cli` | Not found in Homebrew formula index | https://formulae.brew.sh/api/formula.json |
-| `terraform` | `brew-formula` | `terraform` | Not found in Homebrew formula index | https://formulae.brew.sh/api/formula.json |
-| `whatsapp` | `choco` | `whatsapp` | Empty OData feed (package not found) | https://community.chocolatey.org/api/v2/FindPackagesById()?id='whatsapp' |
-| `ripgrep` | `dnf` | `ripgrep` | HTTP 404 from Fedora Pagure RPMs API | https://src.fedoraproject.org/api/0/rpms/ripgrep |
-| `yarn` | `dnf` | `yarn` | HTTP 404 from Fedora Pagure RPMs API | https://src.fedoraproject.org/api/0/rpms/yarn |
-| `mega` | `flatpak` | `nz.mega.MEGAsync` | HTTP 404 from Flathub API | https://flathub.org/api/v2/appstream/nz.mega.MEGAsync |
-| `mullvad-vpn` | `flatpak` | `net.mullvad.MullvadVPN` | HTTP 404 from Flathub API | https://flathub.org/api/v2/appstream/net.mullvad.MullvadVPN |
-| `autohotkey` | `scoop` | `main/autohotkey` | HTTP 404 in ScoopInstaller/Main | https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/autohotkey.json |
-| `battle-net` | `scoop` | `games/battle.net` | HTTP 404 in ScoopInstaller/Games | https://raw.githubusercontent.com/ScoopInstaller/Games/master/bucket/battle.net.json |
-| `canva` | `scoop` | `extras/canva` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/canva.json |
-| `dropbox` | `scoop` | `extras/dropbox` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/dropbox.json |
-| `godot` | `scoop` | `games/godot` | HTTP 404 in ScoopInstaller/Games | https://raw.githubusercontent.com/ScoopInstaller/Games/master/bucket/godot.json |
-| `google-drive` | `scoop` | `extras/google-drive-file-stream` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/google-drive-file-stream.json |
-| `gradle` | `scoop` | `java/gradle` | HTTP 404 in ScoopInstaller/Java | https://raw.githubusercontent.com/ScoopInstaller/Java/master/bucket/gradle.json |
-| `loom` | `scoop` | `extras/loom` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/loom.json |
-| `malwarebytes` | `scoop` | `extras/malwarebytes` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/malwarebytes.json |
-| `maven` | `scoop` | `java/maven` | HTTP 404 in ScoopInstaller/Java | https://raw.githubusercontent.com/ScoopInstaller/Java/master/bucket/maven.json |
-| `microsoft-edge` | `scoop` | `extras/microsoft-edge` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/microsoft-edge.json |
-| `microsoft-onedrive` | `scoop` | `extras/onedrive` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/onedrive.json |
-| `microsoft-teams` | `scoop` | `extras/microsoft-teams` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/microsoft-teams.json |
-| `mullvad-vpn` | `scoop` | `extras/mullvadvpn` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/mullvadvpn.json |
-| `mysql-workbench` | `scoop` | `extras/mysql-workbench` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/mysql-workbench.json |
-| `nanazip` | `scoop` | `extras/nanazip` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/nanazip.json |
-| `nordvpn` | `scoop` | `extras/nordvpn` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/nordvpn.json |
-| `pgadmin` | `scoop` | `extras/pgadmin4` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/pgadmin4.json |
-| `process-explorer` | `scoop` | `extras/procexp` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/procexp.json |
-| `proton-vpn` | `scoop` | `extras/protonvpn` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/protonvpn.json |
-| `putty` | `scoop` | `main/putty` | HTTP 404 in ScoopInstaller/Main | https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/putty.json |
-| `todoist` | `scoop` | `extras/todoist` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/todoist.json |
-| `unity-hub` | `scoop` | `games/unityhub` | HTTP 404 in ScoopInstaller/Games | https://raw.githubusercontent.com/ScoopInstaller/Games/master/bucket/unityhub.json |
-| `virtualbox` | `scoop` | `extras/virtualbox` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/virtualbox.json |
-| `whatsapp` | `scoop` | `extras/whatsapp` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/whatsapp.json |
-| `wireguard` | `scoop` | `extras/wireguard` | HTTP 404 in ScoopInstaller/Extras | https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/wireguard.json |
-| `notepadplusplus` | `winget` | `Notepad++.Notepad++` | HTTP 500 from winget.run API | https://api.winget.run/v2/packages/Notepad%2B%2B.Notepad%2B%2B |

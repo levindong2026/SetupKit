@@ -31,9 +31,10 @@ install:
       source: https://community.chocolatey.org/packages/etcher
   macos:
     - manager: brew-cask
-      package_id: balenaetcher
+      package_id: etcher
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/etcher.json
 anti_features: []
 status: active
 successors: []

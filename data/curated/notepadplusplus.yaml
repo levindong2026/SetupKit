@@ -16,7 +16,8 @@ install:
     - manager: winget
       package_id: Notepad++.Notepad++
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/n/Notepad%2B%2B/Notepad%2B%2B
     - manager: scoop
       package_id: notepadplusplus
       bucket: extras

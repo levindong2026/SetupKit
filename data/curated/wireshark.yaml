@@ -32,9 +32,10 @@ install:
       source: https://community.chocolatey.org/packages/wireshark
   macos:
     - manager: brew-cask
-      package_id: wireshark
+      package_id: wireshark-app
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/wireshark-app.json
 anti_features: []
 status: active
 successors: []

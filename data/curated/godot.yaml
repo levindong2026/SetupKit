@@ -23,9 +23,10 @@ install:
       source: https://api.winget.run/v2/packages/GodotEngine.GodotEngine
     - manager: scoop
       package_id: godot
-      bucket: games
+      bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/godot.json
     - manager: choco
       package_id: godot
       tier: A

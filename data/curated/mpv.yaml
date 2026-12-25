@@ -31,10 +31,11 @@ install:
       verified_at: 2026-12-25
       source: https://community.chocolatey.org/packages/mpv
   macos:
-    - manager: brew-cask
+    - manager: brew-formula
       package_id: mpv
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/mpv.json
   linux:
     - manager: flatpak
       package_id: io.mpv.Mpv

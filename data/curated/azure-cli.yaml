@@ -31,10 +31,11 @@ install:
       verified_at: 2026-12-25
       source: https://community.chocolatey.org/packages/azure-cli
   macos:
-    - manager: brew-formula
+    - manager: brew-cask
       package_id: azure-cli
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/azure-cli.json
 anti_features: []
 status: active
 successors: []

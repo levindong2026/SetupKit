@@ -40,10 +40,6 @@ install:
       verified_at: 2026-12-25
       source: https://formulae.brew.sh/api/formula/helix.json
   linux:
-    - manager: apt
-      package_id: helix
-      tier: A
-      unverified: true
     - manager: pacman
       package_id: helix
       tier: A

@@ -12,7 +12,6 @@ tier: A
 platforms:
   - windows
   - macos
-  - linux
 install:
   windows:
     - manager: winget
@@ -20,22 +19,12 @@ install:
       tier: A
       verified_at: 2026-12-25
       source: https://api.winget.run/v2/packages/MullvadVPN.MullvadVPN
-    - manager: scoop
-      package_id: mullvadvpn
-      bucket: extras
-      tier: A
-      unverified: true
   macos:
     - manager: brew-cask
       package_id: mullvad-vpn
       tier: A
       verified_at: 2026-12-25
       source: https://formulae.brew.sh/api/cask/mullvad-vpn.json
-  linux:
-    - manager: flatpak
-      package_id: net.mullvad.MullvadVPN
-      tier: A
-      unverified: true
 anti_features: []
 status: active
 successors: []

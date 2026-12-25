@@ -12,7 +12,6 @@ tier: A
 platforms:
   - windows
   - macos
-  - linux
 install:
   windows:
     - manager: winget
@@ -32,11 +31,6 @@ install:
       tier: A
       verified_at: 2026-12-25
       source: https://formulae.brew.sh/api/cask/mega.json
-  linux:
-    - manager: flatpak
-      package_id: nz.mega.MEGAsync
-      tier: A
-      unverified: true
 anti_features: []
 status: active
 successors: []

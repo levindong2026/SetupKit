@@ -18,11 +18,6 @@ install:
       tier: A
       verified_at: 2026-12-25
       source: https://api.winget.run/v2/packages/Blizzard.BattleNet
-    - manager: scoop
-      package_id: battle.net
-      bucket: games
-      tier: A
-      unverified: true
   macos:
     - manager: brew-cask
       package_id: battle-net

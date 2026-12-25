@@ -41,7 +41,8 @@ install:
     - manager: apt
       package_id: firefox
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://packages.debian.org/bookworm/firefox (debian-bookworm, ubuntu-noble)
     - manager: dnf
       package_id: firefox
       tier: A

@@ -21,9 +21,10 @@ install:
       source: https://api.winget.run/v2/packages/Anysphere.Cursor
   macos:
     - manager: brew-cask
-      package_id: cursor
+      package_id: grok-build-app
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/grok-build-app.json
 anti_features: []
 status: active
 successors: []

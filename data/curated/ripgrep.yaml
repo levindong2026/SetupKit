@@ -42,11 +42,13 @@ install:
     - manager: apt
       package_id: ripgrep
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://packages.debian.org/bookworm/ripgrep (debian-bookworm, ubuntu-noble)
     - manager: dnf
       package_id: ripgrep
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/rust-ripgrep
     - manager: pacman
       package_id: ripgrep
       tier: A

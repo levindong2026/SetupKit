@@ -40,7 +40,8 @@ install:
     - manager: apt
       package_id: gimp
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://packages.debian.org/bookworm/gimp (debian-bookworm, ubuntu-noble)
     - manager: dnf
       package_id: gimp
       tier: A

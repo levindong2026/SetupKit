@@ -249,10 +249,12 @@ describe("data/curated seed migration", () => {
       }
     }
 
+    // Post-T4.1 verified counts: macOS 154->153 (terraform removed from Homebrew core),
+    // Linux 75->72 (helix/pnpm removed from apt, mega/mullvad-vpn removed from flatpak).
     expect(files.length).toBe(176);
-    expect(macos).toBe(154);
+    expect(macos).toBe(153);
     expect(windows).toBe(153);
-    expect(linux).toBe(75);
+    expect(linux).toBe(72);
     expect(manual).toBe(12);
     expect(tierA).toBe(172);
     expect(tierB).toBe(4);

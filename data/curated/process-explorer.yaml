@@ -17,11 +17,6 @@ install:
       tier: A
       verified_at: 2026-12-25
       source: https://api.winget.run/v2/packages/Microsoft.Sysinternals.ProcessExplorer
-    - manager: scoop
-      package_id: procexp
-      bucket: extras
-      tier: A
-      unverified: true
     - manager: choco
       package_id: procexp
       tier: A

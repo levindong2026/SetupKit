@@ -19,11 +19,6 @@ install:
       tier: A
       verified_at: 2026-12-25
       source: https://api.winget.run/v2/packages/Loom.Loom
-    - manager: scoop
-      package_id: loom
-      bucket: extras
-      tier: A
-      unverified: true
   macos:
     - manager: brew-cask
       package_id: loom

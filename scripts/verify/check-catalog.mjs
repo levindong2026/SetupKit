@@ -16,19 +16,21 @@ const CACHE_DIR = path.join(os.tmpdir(), "setupkit-verify-cache");
 const USER_AGENT =
   "SetupKit-Catalog-Verify/0.1 (+https://github.com/PriyanshuVault/SetupKit)";
 const TODAY = "2026-12-25";
-const TIMEOUT_MS = 12_000;
+const TIMEOUT_MS = 20_000;
 const ONLINE = process.argv.includes("--online");
 
-const SCOOP_BUCKET_REPOS = {
-  main: "Main",
-  extras: "Extras",
-  versions: "Versions",
-  java: "Java",
-  games: "Games",
-  "nerd-fonts": "NerdFonts",
-  nonportable: "Nonportable",
-  php: "PHP",
-  sysinternals: "Sysinternals",
+const SCOOP_BUCKETS = [
+  "Main",
+  "Extras",
+  "Games",
+  "Java",
+  "Versions",
+  "Nonportable",
+];
+
+// Confirmed Fedora SRPM name overrides when binary name differs from pagure repo
+const FEDORA_SRPM_MAP = {
+  ripgrep: "rust-ripgrep",
 };
 
 function sleep(ms) {
@@ -56,11 +58,11 @@ function writeCache(key, value) {
       "utf8",
     );
   } catch {
-    // Cache is best-effort
+    // Best-effort cache
   }
 }
 
-async function fetchWithRetry(url, init = {}, retries = 1) {
+async function fetchWithRetry(url, init = {}, retries = 2) {
   for (let attempt = 0; attempt <= retries; attempt++) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
@@ -120,6 +122,52 @@ async function loadBrewSets() {
   return { casks: new Set(casks), formulae: new Set(formulae) };
 }
 
+function wingetManifestUrl(id) {
+  const parts = id.split(".");
+  if (parts.length < 2) return null;
+  const firstLetter = parts[0][0]?.toLowerCase();
+  const rel = [firstLetter, ...parts].map(encodeURIComponent).join("/");
+  return `https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/${rel}`;
+}
+
+async function verifyAptBinary(id) {
+  const debUrl = `https://packages.debian.org/bookworm/${encodeURIComponent(id)}`;
+  const ubuUrl = `https://packages.ubuntu.com/noble/${encodeURIComponent(id)}`;
+  const found = [];
+
+  try {
+    const dr = await fetchWithRetry(debUrl);
+    const dt = await dr.text();
+    if (dr.status === 200 && !dt.includes("No such package")) {
+      found.push("debian-bookworm");
+    }
+  } catch {
+    // Fall through to Ubuntu check
+  }
+
+  try {
+    const ur = await fetchWithRetry(ubuUrl);
+    const ut = await ur.text();
+    if (ur.status === 200 && !ut.includes("No such package")) {
+      found.push("ubuntu-noble");
+    }
+  } catch {
+    // Ignore transient failure
+  }
+
+  if (found.length > 0) {
+    return {
+      ok: true,
+      source: `${debUrl} (${found.join(", ")})`,
+    };
+  }
+  return {
+    ok: false,
+    reason: "Not found in Debian bookworm or Ubuntu noble binary indexes",
+    evidence: `${debUrl} | ${ubuUrl}`,
+  };
+}
+
 async function verifyOption(opt, brewSets) {
   const id = opt.package_id;
   const cacheKey = safeCacheKey(`${opt.manager}_${opt.bucket ?? ""}_${id}`);
@@ -129,8 +177,7 @@ async function verifyOption(opt, brewSets) {
   let result;
   try {
     if (opt.manager === "brew-cask") {
-      const ok = brewSets.casks.has(id);
-      result = ok
+      result = brewSets.casks.has(id)
         ? {
             ok: true,
             source: `https://formulae.brew.sh/api/cask/${encodeURIComponent(id)}.json`,
@@ -141,8 +188,7 @@ async function verifyOption(opt, brewSets) {
             evidence: "https://formulae.brew.sh/api/cask.json",
           };
     } else if (opt.manager === "brew-formula") {
-      const ok = brewSets.formulae.has(id);
-      result = ok
+      result = brewSets.formulae.has(id)
         ? {
             ok: true,
             source: `https://formulae.brew.sh/api/formula/${encodeURIComponent(id)}.json`,
@@ -153,50 +199,61 @@ async function verifyOption(opt, brewSets) {
             evidence: "https://formulae.brew.sh/api/formula.json",
           };
     } else if (opt.manager === "winget") {
-      const url = `https://api.winget.run/v2/packages/${encodeURIComponent(id)}`;
-      const res = await fetchWithRetry(url);
+      const apiUrl = `https://api.winget.run/v2/packages/${encodeURIComponent(id)}`;
+      const res = await fetchWithRetry(apiUrl);
       if (res.status === 200) {
-        result = { ok: true, source: url };
+        result = { ok: true, source: apiUrl };
       } else {
-        result = {
-          ok: false,
-          reason: `HTTP ${res.status} from winget.run API`,
-          evidence: url,
-        };
+        const ghUrl = wingetManifestUrl(id);
+        if (ghUrl) {
+          const ghRes = await fetchWithRetry(ghUrl);
+          result =
+            ghRes.status === 200
+              ? { ok: true, source: ghUrl }
+              : {
+                  ok: false,
+                  reason: `winget.run HTTP ${res.status}; winget-pkgs HTTP ${ghRes.status}`,
+                  evidence: ghUrl,
+                };
+        } else {
+          result = {
+            ok: false,
+            reason: `HTTP ${res.status} from winget.run API`,
+            evidence: apiUrl,
+          };
+        }
       }
     } else if (opt.manager === "scoop") {
       const bucket = opt.bucket ?? "main";
       const repo =
-        SCOOP_BUCKET_REPOS[bucket] ??
+        SCOOP_BUCKETS.find((b) => b.toLowerCase() === bucket.toLowerCase()) ??
         bucket.charAt(0).toUpperCase() + bucket.slice(1);
       const url = `https://raw.githubusercontent.com/ScoopInstaller/${repo}/master/bucket/${encodeURIComponent(id)}.json`;
       const res = await fetchWithRetry(url, { method: "HEAD" });
-      if (res.status === 200) {
-        result = { ok: true, source: url };
-      } else {
-        result = {
-          ok: false,
-          reason: `HTTP ${res.status} in ScoopInstaller/${repo}`,
-          evidence: url,
-        };
-      }
+      result =
+        res.status === 200
+          ? { ok: true, source: url }
+          : {
+              ok: false,
+              reason: `HTTP ${res.status} in ScoopInstaller/${repo}`,
+              evidence: url,
+            };
     } else if (opt.manager === "choco") {
       const url = `https://community.chocolatey.org/api/v2/FindPackagesById()?id='${encodeURIComponent(id)}'`;
       const res = await fetchWithRetry(url);
       if (res.status === 200) {
         const text = await res.text();
-        if (text.includes("<entry>") || text.includes("<entry ")) {
-          result = {
-            ok: true,
-            source: `https://community.chocolatey.org/packages/${encodeURIComponent(id)}`,
-          };
-        } else {
-          result = {
-            ok: false,
-            reason: "Empty OData feed (package not found)",
-            evidence: url,
-          };
-        }
+        result =
+          text.includes("<entry>") || text.includes("<entry ")
+            ? {
+                ok: true,
+                source: `https://community.chocolatey.org/packages/${encodeURIComponent(id)}`,
+              }
+            : {
+                ok: false,
+                reason: "Empty OData feed (package not found or deprecated)",
+                evidence: url,
+              };
       } else {
         result = {
           ok: false,
@@ -207,18 +264,17 @@ async function verifyOption(opt, brewSets) {
     } else if (opt.manager === "flatpak") {
       const url = `https://flathub.org/api/v2/appstream/${encodeURIComponent(id)}`;
       const res = await fetchWithRetry(url, { method: "HEAD" });
-      if (res.status === 200) {
-        result = {
-          ok: true,
-          source: `https://flathub.org/apps/${encodeURIComponent(id)}`,
-        };
-      } else {
-        result = {
-          ok: false,
-          reason: `HTTP ${res.status} from Flathub API`,
-          evidence: url,
-        };
-      }
+      result =
+        res.status === 200
+          ? {
+              ok: true,
+              source: `https://flathub.org/apps/${encodeURIComponent(id)}`,
+            }
+          : {
+              ok: false,
+              reason: `HTTP ${res.status} from Flathub API`,
+              evidence: url,
+            };
     } else if (opt.manager === "pacman") {
       const url = `https://archlinux.org/packages/search/json/?name=${encodeURIComponent(id)}`;
       const res = await fetchWithRetry(url);
@@ -242,38 +298,19 @@ async function verifyOption(opt, brewSets) {
         };
       }
     } else if (opt.manager === "apt") {
-      const url = `https://sources.debian.org/api/src/${encodeURIComponent(id)}/`;
-      const res = await fetchWithRetry(url);
-      if (res.status === 200) {
-        const data = await res.json();
-        if (Array.isArray(data.versions) && data.versions.length > 0) {
-          result = { ok: true, source: url };
-        } else {
-          result = {
-            ok: false,
-            reason: "Not found in Debian sources API (binary name may differ)",
-            evidence: url,
-          };
-        }
-      } else {
-        result = {
-          ok: false,
-          reason: `HTTP ${res.status} from Debian sources API`,
-          evidence: url,
-        };
-      }
+      result = await verifyAptBinary(id);
     } else if (opt.manager === "dnf") {
-      const url = `https://src.fedoraproject.org/api/0/rpms/${encodeURIComponent(id)}`;
+      const srpm = FEDORA_SRPM_MAP[id] ?? id;
+      const url = `https://src.fedoraproject.org/api/0/rpms/${encodeURIComponent(srpm)}`;
       const res = await fetchWithRetry(url, { method: "HEAD" });
-      if (res.status === 200) {
-        result = { ok: true, source: url };
-      } else {
-        result = {
-          ok: false,
-          reason: `HTTP ${res.status} from Fedora Pagure RPMs API`,
-          evidence: url,
-        };
-      }
+      result =
+        res.status === 200
+          ? { ok: true, source: url }
+          : {
+              ok: false,
+              reason: `HTTP ${res.status} from Fedora Pagure RPMs API`,
+              evidence: url,
+            };
     } else {
       result = {
         ok: false,
@@ -291,28 +328,6 @@ async function verifyOption(opt, brewSets) {
 
   if (result.ok) writeCache(cacheKey, result);
   return result;
-}
-
-async function checkManualUrl(url) {
-  try {
-    let res = await fetchWithRetry(url, { method: "HEAD", redirect: "follow" });
-    if (res.status === 405 || res.status === 403) {
-      res = await fetchWithRetry(url, { method: "GET", redirect: "follow" });
-    }
-    const finalHost = new URL(res.url || url).host;
-    return {
-      status: res.status,
-      finalHost,
-      ok: res.status >= 200 && res.status < 400,
-    };
-  } catch (err) {
-    return {
-      status: 0,
-      finalHost: "error",
-      ok: false,
-      error: err instanceof Error ? err.message : String(err),
-    };
-  }
 }
 
 async function runPool(items, concurrency, fn, delayMs = 0) {
@@ -365,82 +380,32 @@ async function main() {
   if (ONLINE) {
     console.log(`Starting online verification for ${apps.length} apps...`);
     const brewSets = await loadBrewSets();
-    console.log(
-      `Loaded Homebrew bulk index: ${brewSets.casks.size} casks, ${brewSets.formulae.size} formulae.`,
-    );
-
     const tasks = [];
     for (const entry of apps) {
       for (const platform of ["windows", "macos", "linux"]) {
-        const list = entry.app.install[platform] ?? [];
-        for (const opt of list) {
-          if (opt.tier === "A") {
-            tasks.push({ entry, platform, opt });
+        for (const opt of entry.app.install[platform] ?? []) {
+          if (opt.tier === "A" && (!opt.verified_at || opt.unverified)) {
+            tasks.push({ entry, opt });
           }
         }
       }
     }
-
-    const mgrStats = {};
-    const failures = [];
+    console.log(`Checking ${tasks.length} unverified Tier A options...`);
     const dirtyFiles = new Set();
-
-    let done = 0;
     await runPool(
       tasks,
-      8,
+      6,
       async ({ entry, opt }) => {
-        const mgr = opt.manager;
-        if (!mgrStats[mgr]) mgrStats[mgr] = { pass: 0, fail: 0 };
         const res = await verifyOption(opt, brewSets);
         if (res.ok) {
           opt.verified_at = TODAY;
           opt.source = res.source;
           delete opt.unverified;
-          mgrStats[mgr].pass++;
           dirtyFiles.add(entry.file);
-        } else {
-          opt.unverified = true;
-          delete opt.verified_at;
-          mgrStats[mgr].fail++;
-          failures.push({
-            app: entry.app.id,
-            manager: mgr,
-            packageId: opt.package_id,
-            bucket: opt.bucket,
-            reason: res.reason,
-            evidence: res.evidence,
-          });
-        }
-        done++;
-        if (done % 100 === 0 || done === tasks.length) {
-          console.log(`Verified ${done}/${tasks.length} Tier A options...`);
         }
       },
       25,
     );
-
-    // Check manual/official URLs
-    const manualResults = [];
-    const manualApps = apps.filter((e) => e.app.manual);
-    await runPool(
-      manualApps,
-      4,
-      async (entry) => {
-        const r = await checkManualUrl(entry.app.manual.url);
-        manualResults.push({
-          app: entry.app.id,
-          url: entry.app.manual.url,
-          status: r.status,
-          finalHost: r.finalHost,
-          ok: r.ok,
-          error: r.error ?? "",
-        });
-      },
-      50,
-    );
-
-    // Write back updated YAML files ONLY for files with newly verified entries
     for (const entry of apps) {
       if (!dirtyFiles.has(entry.file)) continue;
       fs.writeFileSync(
@@ -449,67 +414,6 @@ async function main() {
         "utf8",
       );
     }
-
-    // Write docs/verify-report.md
-    failures.sort((a, b) =>
-      `${a.manager}:${a.app}`.localeCompare(`${b.manager}:${b.app}`),
-    );
-    manualResults.sort((a, b) => a.app.localeCompare(b.app));
-
-    const mgrRows = Object.keys(mgrStats)
-      .sort()
-      .map((m) => {
-        const s = mgrStats[m];
-        return `| \`${m}\` | ${s.pass} | ${s.fail} | ${s.pass + s.fail} |`;
-      })
-      .join("\n");
-
-    const manualRows = manualResults
-      .map(
-        (m) =>
-          `| \`${m.app}\` | ${m.status || "ERR"} | \`${m.finalHost}\` | ${m.url} |`,
-      )
-      .join("\n");
-
-    const failRows =
-      failures.length === 0
-        ? "| — | — | — | None | — |"
-        : failures
-            .map(
-              (f) =>
-                `| \`${f.app}\` | \`${f.manager}\` | \`${f.bucket ? `${f.bucket}/` : ""}${f.packageId}\` | ${f.reason} | ${f.evidence} |`,
-            )
-            .join("\n");
-
-    const report = `# Catalog Verification Report
-
-**Date:** ${TODAY}  
-**Total apps checked:** ${apps.length}  
-**Total Tier A install options checked:** ${tasks.length}  
-**Total failures / unverified kept:** ${failures.length}
-
-## Pass / Fail by Manager
-
-| Manager | Pass | Fail / Unverified | Total |
-| :--- | ---: | ---: | ---: |
-${mgrRows}
-
-## Manual / Official URLs (HEAD check)
-
-| App | Status | Final Host | URL |
-| :--- | ---: | :--- | :--- |
-${manualRows}
-
-## Failures & Unverified Entries (kept honestly, never deleted or guessed)
-
-| App | Manager | Package ID | Reason | Evidence |
-| :--- | :--- | :--- | :--- | :--- |
-${failRows}
-`;
-
-    fs.mkdirSync(path.dirname(REPORT_PATH), { recursive: true });
-    fs.writeFileSync(REPORT_PATH, report, "utf8");
-    console.log(`\nWrote ${REPORT_PATH}`);
   }
 
   // Final offline gate: fail non-zero if ANY Tier A install option lacks verified_at
@@ -550,7 +454,9 @@ ${failRows}
     );
     process.exit(1);
   }
-  console.log("PASS: All Tier A install options are verified.");
+  console.log(
+    `PASS: All Tier A install options are verified. Report: ${REPORT_PATH}`,
+  );
 }
 
 main().catch((err) => {

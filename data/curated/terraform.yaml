@@ -11,7 +11,6 @@ tags:
 tier: A
 platforms:
   - windows
-  - macos
 install:
   windows:
     - manager: winget
@@ -30,11 +29,6 @@ install:
       tier: A
       verified_at: 2026-12-25
       source: https://community.chocolatey.org/packages/terraform
-  macos:
-    - manager: brew-formula
-      package_id: terraform
-      tier: A
-      unverified: true
 anti_features: []
 status: active
 successors: []

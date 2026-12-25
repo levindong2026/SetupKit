@@ -21,9 +21,10 @@ install:
       source: https://api.winget.run/v2/packages/AutoHotkey.AutoHotkey
     - manager: scoop
       package_id: autohotkey
-      bucket: main
+      bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/autohotkey.json
     - manager: choco
       package_id: autohotkey
       tier: A

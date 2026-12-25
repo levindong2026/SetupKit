@@ -12,25 +12,30 @@ describe("lib/catalog", () => {
   const apps = loadCatalog();
   const counts = deriveCatalogCounts(apps);
 
-  it("derives exact baseline counts from data/curated", () => {
+  it("derives exact verified post-T4.1 counts from data/curated", () => {
+    // T4.1 cleanup removed 25 confirmed-gone/deprecated install options (0 apps deleted/demoted).
+    // Deltas vs T0 baseline: macOS 154->153 (terraform), Linux 75->72, Tier A options 687->662.
     expect(counts.total).toBe(176);
     expect(counts.byPlatform).toEqual({
-      macos: 154,
+      macos: 153,
       windows: 153,
-      linux: 75,
+      linux: 72,
     });
     expect(counts.byManager).toEqual({
       winget: 150,
-      scoop: 135,
-      choco: 118,
+      scoop: 116,
+      choco: 117,
       "brew-cask": 125,
-      "brew-formula": 29,
-      apt: 27,
+      "brew-formula": 28,
+      apt: 25,
       dnf: 24,
       pacman: 26,
-      flatpak: 53,
+      flatpak: 51,
     });
     expect(counts.byTier).toEqual({ A: 172, B: 4, C: 0, D: 0 });
+    expect(counts.tierAInstallOptions).toBe(662);
+    expect(counts.verifiedInstallOptions).toBe(662);
+    expect(counts.unverifiedInstallOptions).toBe(0);
     expect(counts.manual).toBe(12);
     expect(counts.manualOnly).toBe(4);
     expect(counts.sunset).toBe(1);
@@ -40,7 +45,7 @@ describe("lib/catalog", () => {
   it("provides typed accessors by id, platform, category, and preset", () => {
     expect(getAppById("vscode")?.name).toBe("Visual Studio Code");
     expect(getAppById("does-not-exist")).toBeUndefined();
-    expect(getAppsByPlatform("linux")).toHaveLength(75);
+    expect(getAppsByPlatform("linux")).toHaveLength(72);
     expect(getAppsByCategory("browsers").length).toBeGreaterThan(0);
     expect(getAppsByPreset("minimal")).toHaveLength(10);
   });

@@ -41,7 +41,8 @@ install:
     - manager: apt
       package_id: python3
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://packages.debian.org/bookworm/python3 (debian-bookworm, ubuntu-noble)
     - manager: dnf
       package_id: python3
       tier: A
