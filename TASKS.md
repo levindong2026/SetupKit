@@ -16,7 +16,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
   Biome + Vitest + Playwright skeleton, CI (typecheck/lint/test/
   build), README with exact versions. Scope: repo root config,
   `apps/web` skeleton. Verify: all CI commands pass locally.
-- [ ] **T2 Tokens + primitives.** tokens.css (OKLCH semantic,
+- [x] **T2 Tokens + primitives.** (Done 25 Dec 2026 — OKLCH light/dark tokens verified WCAG 2.2 AA, 10 owned Radix primitives, /dev/primitives screenshots + keyboard walk passed.) tokens.css (OKLCH semantic,
   light/dark), shadcn copy-in: Button, Badge, Input, Dialog, Tabs,
   Tooltip, Sheet, Command, Toast, Skeleton. Scope:
   `apps/web/src/styles`, `components/ui`. Verify: screenshot sheet

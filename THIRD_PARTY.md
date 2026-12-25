@@ -9,10 +9,16 @@ Items not yet copied or installed into the app are marked **planned, not yet inc
 | :--- | :--- | :--- | :--- |
 | **Gravitas** | MIT | `udaysharmadev/Gravitas` | Installed in `.agents/skills/gravitas` (see `skills-lock.json`) |
 | **Karpathy guidelines** | MIT | `multica-ai/andrej-karpathy-skills` | Principles adopted in `AGENTS.md` |
+| **shadcn/ui** | MIT | shadcn/ui contributors (`ui.shadcn.com`) | Copy-in UI primitives owned in `apps/web/src/components/ui/` |
+| **Radix UI Primitives** | MIT | WorkOS / Radix UI contributors | `@radix-ui/react-{slot,dialog,tabs,tooltip,toast}` |
+| **Lucide React** | ISC | Lucide Contributors | UI icons only (`lucide-react`) |
+| **cmdk** | MIT | Paco Coursey | Command palette primitive (`cmdk`) |
+| **class-variance-authority** | Apache-2.0 | Joe Bell | Variant helper (`cva`) |
+| **clsx** | MIT | Luke Edwards | Class concatenation (`cn()`) |
+| **tailwind-merge** | MIT | Dany Castillo | Tailwind class conflict resolution (`cn()`) |
 
 ## Planned, Not Yet Included
 
 | Project | Licence | Copyright / Notice | Notes |
 | :--- | :--- | :--- | :--- |
 | **GetFoss** | MIT | Copyright (c) 2026 Nitheesh Rajendran and Setups Works | Planned, not yet included. Keep full MIT copyright & permission notice if any ingest/icon/release-picker code is reused. |
-| **shadcn/ui + Radix UI** | MIT | shadcn/ui & WorkOS / Radix UI contributors | Planned, not yet included (scheduled for T2). |
