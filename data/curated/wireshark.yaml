@@ -17,21 +17,27 @@ install:
     - manager: winget
       package_id: WiresharkFoundation.Wireshark
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/WiresharkFoundation.Wireshark
     - manager: scoop
       package_id: wireshark
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/wireshark.json
     - manager: choco
       package_id: wireshark
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/wireshark
   macos:
     - manager: brew-cask
       package_id: wireshark
       tier: A
       unverified: true
+anti_features: []
 status: active
+successors: []
+compareWith: []
 presets:
   - devops

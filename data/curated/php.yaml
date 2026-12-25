@@ -17,21 +17,25 @@ install:
     - manager: winget
       package_id: PHP.PHP.8.4
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/PHP.PHP.8.4
     - manager: scoop
       package_id: php
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/php.json
     - manager: choco
       package_id: php
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/php
   macos:
     - manager: brew-formula
       package_id: php
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/php.json
   linux:
     - manager: apt
       package_id: php
@@ -40,12 +44,17 @@ install:
     - manager: dnf
       package_id: php
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/php
     - manager: pacman
       package_id: php
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=php
+anti_features: []
 status: active
+successors: []
 compareWith:
   - node
   - ruby
+presets: []

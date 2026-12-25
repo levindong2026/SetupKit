@@ -17,27 +17,34 @@ install:
     - manager: winget
       package_id: Google.Chrome
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Google.Chrome
     - manager: scoop
       package_id: googlechrome
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/googlechrome.json
     - manager: choco
       package_id: googlechrome
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/googlechrome
   macos:
     - manager: brew-cask
       package_id: google-chrome
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/google-chrome.json
   linux:
     - manager: flatpak
       package_id: com.google.Chrome
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/com.google.Chrome
+anti_features: []
 status: active
+successors: []
 compareWith:
   - arc
   - brave

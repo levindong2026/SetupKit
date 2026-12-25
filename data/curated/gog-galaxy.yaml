@@ -16,23 +16,30 @@ install:
     - manager: winget
       package_id: GOG.Galaxy
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/GOG.Galaxy
     - manager: scoop
       package_id: goggalaxy
       bucket: games
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Games/master/bucket/goggalaxy.json
     - manager: choco
       package_id: goggalaxy
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/goggalaxy
   macos:
     - manager: brew-cask
       package_id: gog-galaxy
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/gog-galaxy.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - battle-net
   - epic-games-launcher
   - steam
+presets: []

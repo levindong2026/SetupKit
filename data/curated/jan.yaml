@@ -16,5 +16,10 @@ install:
     - manager: brew-cask
       package_id: jan
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/jan.json
+anti_features: []
 status: active
+successors: []
+compareWith: []
+presets: []

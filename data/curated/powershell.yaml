@@ -18,25 +18,32 @@ install:
     - manager: winget
       package_id: Microsoft.PowerShell
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Microsoft.PowerShell
     - manager: scoop
       package_id: pwsh
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/pwsh.json
     - manager: choco
       package_id: powershell-core
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/powershell-core
   macos:
     - manager: brew-formula
       package_id: powershell
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/powershell.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alacritty
   - putty
   - tabby
   - warp
   - windows-terminal
+presets: []

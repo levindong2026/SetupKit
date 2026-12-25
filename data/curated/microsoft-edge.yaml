@@ -16,7 +16,8 @@ install:
     - manager: winget
       package_id: Microsoft.Edge
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Microsoft.Edge
     - manager: scoop
       package_id: microsoft-edge
       bucket: extras
@@ -25,13 +26,17 @@ install:
     - manager: choco
       package_id: microsoft-edge
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/microsoft-edge
   macos:
     - manager: brew-cask
       package_id: microsoft-edge
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/microsoft-edge.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - arc
   - brave
@@ -40,3 +45,4 @@ compareWith:
   - floorp
   - google-chrome
   - zen-browser
+presets: []

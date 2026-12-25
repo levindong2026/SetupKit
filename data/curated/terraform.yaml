@@ -17,22 +17,27 @@ install:
     - manager: winget
       package_id: Hashicorp.Terraform
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Hashicorp.Terraform
     - manager: scoop
       package_id: terraform
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/terraform.json
     - manager: choco
       package_id: terraform
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/terraform
   macos:
     - manager: brew-formula
       package_id: terraform
       tier: A
       unverified: true
+anti_features: []
 status: active
+successors: []
 compareWith:
   - kubectl
 presets:

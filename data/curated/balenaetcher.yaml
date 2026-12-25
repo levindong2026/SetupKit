@@ -16,21 +16,27 @@ install:
     - manager: winget
       package_id: Balena.Etcher
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Balena.Etcher
     - manager: scoop
       package_id: etcher
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/etcher.json
     - manager: choco
       package_id: etcher
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/etcher
   macos:
     - manager: brew-cask
       package_id: balenaetcher
       tier: A
       unverified: true
+anti_features: []
 status: active
+successors: []
 compareWith:
   - rufus
+presets: []

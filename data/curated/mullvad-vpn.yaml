@@ -18,7 +18,8 @@ install:
     - manager: winget
       package_id: MullvadVPN.MullvadVPN
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/MullvadVPN.MullvadVPN
     - manager: scoop
       package_id: mullvadvpn
       bucket: extras
@@ -28,13 +29,17 @@ install:
     - manager: brew-cask
       package_id: mullvad-vpn
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/mullvad-vpn.json
   linux:
     - manager: flatpak
       package_id: net.mullvad.MullvadVPN
       tier: A
       unverified: true
+anti_features: []
 status: active
+successors: []
 compareWith:
   - nordvpn
   - proton-vpn
+presets: []

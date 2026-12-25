@@ -18,27 +18,33 @@ install:
     - manager: winget
       package_id: pnpm.pnpm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/pnpm.pnpm
     - manager: scoop
       package_id: pnpm
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/pnpm.json
     - manager: choco
       package_id: pnpm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/pnpm
   macos:
     - manager: brew-formula
       package_id: pnpm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/pnpm.json
   linux:
     - manager: apt
       package_id: pnpm
       tier: A
       unverified: true
+anti_features: []
 status: active
+successors: []
 compareWith:
   - bun
   - node

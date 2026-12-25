@@ -17,12 +17,15 @@ install:
     - manager: brew-cask
       package_id: hoppscotch
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/hoppscotch.json
 manual:
   type: web-app
   url: https://hoppscotch.io/
   reason: Desktop cask on macOS; use the web/PWA client elsewhere at hoppscotch.io.
+anti_features: []
 status: active
+successors: []
 compareWith:
   - bruno
   - insomnia

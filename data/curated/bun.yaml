@@ -17,18 +17,23 @@ install:
     - manager: winget
       package_id: Oven-sh.Bun
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Oven-sh.Bun
     - manager: scoop
       package_id: bun
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/bun.json
   macos:
     - manager: brew-formula
       package_id: bun
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/bun.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - deno
   - node

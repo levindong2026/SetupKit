@@ -18,22 +18,28 @@ install:
     - manager: winget
       package_id: Eugeny.Tabby
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Eugeny.Tabby
     - manager: scoop
       package_id: tabby
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/tabby.json
     - manager: choco
       package_id: tabby
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/tabby
   macos:
     - manager: brew-cask
       package_id: tabby
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/tabby.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alacritty
   - ghostty
@@ -44,3 +50,4 @@ compareWith:
   - warp
   - wezterm
   - windows-terminal
+presets: []

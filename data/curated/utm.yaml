@@ -18,8 +18,12 @@ install:
     - manager: brew-cask
       package_id: utm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/utm.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - docker-desktop
   - virtualbox
+presets: []

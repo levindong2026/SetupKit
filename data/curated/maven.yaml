@@ -18,7 +18,8 @@ install:
     - manager: winget
       package_id: Apache.Maven
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Apache.Maven
     - manager: scoop
       package_id: maven
       bucket: java
@@ -27,12 +28,14 @@ install:
     - manager: choco
       package_id: maven
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/maven
   macos:
     - manager: brew-formula
       package_id: maven
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/maven.json
   linux:
     - manager: apt
       package_id: maven
@@ -41,12 +44,16 @@ install:
     - manager: dnf
       package_id: maven
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/maven
     - manager: pacman
       package_id: maven
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=maven
+anti_features: []
 status: active
+successors: []
 compareWith:
   - gradle
   - intellij-idea

@@ -17,34 +17,44 @@ install:
     - manager: winget
       package_id: Rustlang.Rustup
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Rustlang.Rustup
     - manager: scoop
       package_id: rustup
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/rustup.json
     - manager: choco
       package_id: rustup.install
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/rustup.install
   macos:
     - manager: brew-formula
       package_id: rust
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/rust.json
   linux:
     - manager: apt
       package_id: rustc
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/rustc/
     - manager: dnf
       package_id: rust
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/rust
     - manager: pacman
       package_id: rust
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=rust
+anti_features: []
 status: active
+successors: []
 compareWith:
   - go
+presets: []

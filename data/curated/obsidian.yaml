@@ -18,27 +18,34 @@ install:
     - manager: winget
       package_id: Obsidian.Obsidian
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Obsidian.Obsidian
     - manager: scoop
       package_id: obsidian
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/obsidian.json
     - manager: choco
       package_id: obsidian
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/obsidian
   macos:
     - manager: brew-cask
       package_id: obsidian
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/obsidian.json
   linux:
     - manager: flatpak
       package_id: md.obsidian.Obsidian
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/md.obsidian.Obsidian
+anti_features: []
 status: active
+successors: []
 compareWith:
   - affine
   - appflowy

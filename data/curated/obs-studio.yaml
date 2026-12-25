@@ -18,39 +18,49 @@ install:
     - manager: winget
       package_id: OBSProject.OBSStudio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/OBSProject.OBSStudio
     - manager: scoop
       package_id: obs-studio
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/obs-studio.json
     - manager: choco
       package_id: obs-studio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/obs-studio
   macos:
     - manager: brew-cask
       package_id: obs
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/obs.json
   linux:
     - manager: apt
       package_id: obs-studio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/obs-studio/
     - manager: dnf
       package_id: obs-studio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/obs-studio
     - manager: pacman
       package_id: obs-studio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=obs-studio
     - manager: flatpak
       package_id: com.obsproject.Studio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/com.obsproject.Studio
+anti_features: []
 status: active
+successors: []
 compareWith:
   - audacity
   - cap

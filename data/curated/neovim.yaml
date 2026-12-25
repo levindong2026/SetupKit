@@ -19,21 +19,25 @@ install:
     - manager: winget
       package_id: Neovim.Neovim
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Neovim.Neovim
     - manager: scoop
       package_id: neovim
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/neovim.json
     - manager: choco
       package_id: neovim
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/neovim
   macos:
     - manager: brew-formula
       package_id: neovim
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/neovim.json
   linux:
     - manager: apt
       package_id: neovim
@@ -42,12 +46,16 @@ install:
     - manager: dnf
       package_id: neovim
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/neovim
     - manager: pacman
       package_id: neovim
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=neovim
+anti_features: []
 status: active
+successors: []
 compareWith:
   - cursor
   - helix
@@ -55,3 +63,4 @@ compareWith:
   - sublime-text
   - vscode
   - zed
+presets: []

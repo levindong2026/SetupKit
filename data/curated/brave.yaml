@@ -18,27 +18,34 @@ install:
     - manager: winget
       package_id: Brave.Brave
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Brave.Brave
     - manager: scoop
       package_id: brave
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/brave.json
     - manager: choco
       package_id: brave
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/brave
   macos:
     - manager: brew-cask
       package_id: brave-browser
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/brave-browser.json
   linux:
     - manager: flatpak
       package_id: com.brave.Browser
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/com.brave.Browser
+anti_features: []
 status: active
+successors: []
 compareWith:
   - arc
   - dia
@@ -50,3 +57,4 @@ compareWith:
   - tor-browser
   - vivaldi
   - zen-browser
+presets: []

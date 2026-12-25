@@ -18,17 +18,23 @@ install:
     - manager: winget
       package_id: Ollama.Ollama
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Ollama.Ollama
     - manager: scoop
       package_id: ollama
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/ollama.json
   macos:
     - manager: brew-formula
       package_id: ollama
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/ollama.json
+anti_features: []
 status: active
+successors: []
+compareWith: []
 presets:
   - developer

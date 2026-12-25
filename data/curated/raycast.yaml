@@ -17,8 +17,11 @@ install:
     - manager: brew-cask
       package_id: raycast
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/raycast.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alfred
   - flow-launcher

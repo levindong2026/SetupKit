@@ -16,8 +16,12 @@ install:
     - manager: brew-cask
       package_id: iina
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/iina.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - mpv
   - vlc
+presets: []

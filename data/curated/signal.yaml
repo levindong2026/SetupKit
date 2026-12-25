@@ -18,27 +18,35 @@ install:
     - manager: winget
       package_id: OpenWhisperSystems.Signal
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/OpenWhisperSystems.Signal
     - manager: scoop
       package_id: signal
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/signal.json
     - manager: choco
       package_id: signal
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/signal
   macos:
     - manager: brew-cask
       package_id: signal
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/signal.json
   linux:
     - manager: flatpak
       package_id: org.signal.Signal
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.signal.Signal
+anti_features: []
 status: active
+successors: []
 compareWith:
   - telegram
   - whatsapp
+presets: []

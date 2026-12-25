@@ -19,21 +19,26 @@ install:
       package_id: motrix
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/motrix.json
     - manager: choco
       package_id: motrix
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/motrix
   macos:
     - manager: brew-cask
       package_id: motrix
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/motrix.json
 manual:
   type: direct
   url: https://motrix.app/
   reason: Windows and Linux installers on the official site when winget is unavailable.
+anti_features: []
 status: active
+successors: []
 compareWith:
   - plexo
   - qbittorrent

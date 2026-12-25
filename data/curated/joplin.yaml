@@ -18,27 +18,34 @@ install:
     - manager: winget
       package_id: Joplin.Joplin
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Joplin.Joplin
     - manager: scoop
       package_id: joplin
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/joplin.json
     - manager: choco
       package_id: joplin
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/joplin
   macos:
     - manager: brew-cask
       package_id: joplin
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/joplin.json
   linux:
     - manager: flatpak
       package_id: net.cozic.joplin_desktop
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/net.cozic.joplin_desktop
+anti_features: []
 status: active
+successors: []
 compareWith:
   - affine
   - appflowy
@@ -46,3 +53,4 @@ compareWith:
   - logseq
   - notion
   - obsidian
+presets: []

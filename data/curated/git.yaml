@@ -18,21 +18,25 @@ install:
     - manager: winget
       package_id: Git.Git
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Git.Git
     - manager: scoop
       package_id: git
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/git.json
     - manager: choco
       package_id: git
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/git
   macos:
     - manager: brew-formula
       package_id: git
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/git.json
   linux:
     - manager: apt
       package_id: git
@@ -41,12 +45,16 @@ install:
     - manager: dnf
       package_id: git
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/git
     - manager: pacman
       package_id: git
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=git
+anti_features: []
 status: active
+successors: []
 compareWith:
   - github-cli
   - github-desktop

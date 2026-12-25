@@ -241,8 +241,10 @@ describe("data/curated seed migration", () => {
 
       for (const platform of ["windows", "macos", "linux"] as const) {
         for (const opt of app.install[platform] ?? []) {
-          expect(opt.verified_at).toBeUndefined();
-          expect(opt.unverified).toBe(true);
+          const isVerified = Boolean(opt.verified_at) && !opt.unverified;
+          const isExplicitlyUnverified =
+            opt.verified_at === undefined && opt.unverified === true;
+          expect(isVerified || isExplicitlyUnverified).toBe(true);
         }
       }
     }

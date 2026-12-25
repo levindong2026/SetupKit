@@ -17,31 +17,39 @@ install:
     - manager: winget
       package_id: Valve.Steam
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Valve.Steam
     - manager: scoop
       package_id: steam
       bucket: games
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Games/master/bucket/steam.json
     - manager: choco
       package_id: steam
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/steam
   macos:
     - manager: brew-cask
       package_id: steam
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/steam.json
   linux:
     - manager: apt
       package_id: steam-installer
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/steam-installer/
     - manager: flatpak
       package_id: com.valvesoftware.Steam
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/com.valvesoftware.Steam
+anti_features: []
 status: active
+successors: []
 compareWith:
   - battle-net
   - epic-games-launcher

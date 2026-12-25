@@ -17,27 +17,34 @@ install:
     - manager: winget
       package_id: Telegram.TelegramDesktop
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Telegram.TelegramDesktop
     - manager: scoop
       package_id: telegram
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/telegram.json
     - manager: choco
       package_id: telegram
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/telegram
   macos:
     - manager: brew-cask
       package_id: telegram
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/telegram.json
   linux:
     - manager: flatpak
       package_id: org.telegram.desktop
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.telegram.desktop
+anti_features: []
 status: active
+successors: []
 compareWith:
   - signal
   - whatsapp

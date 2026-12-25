@@ -19,21 +19,27 @@ install:
     - manager: winget
       package_id: Upscayl.Upscayl
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Upscayl.Upscayl
     - manager: scoop
       package_id: upscayl
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/upscayl.json
   macos:
     - manager: brew-cask
       package_id: upscayl
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/upscayl.json
 manual:
   type: direct
   url: https://upscayl.org/
   reason: Linux AppImage and desktop builds on the official site.
+anti_features: []
 status: active
+successors: []
+compareWith: []
 presets:
   - designer

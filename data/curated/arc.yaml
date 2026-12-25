@@ -16,12 +16,15 @@ install:
     - manager: winget
       package_id: TheBrowserCompany.Arc
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/TheBrowserCompany.Arc
   macos:
     - manager: brew-cask
       package_id: arc
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/arc.json
+anti_features: []
 status: sunset
 statusNote:
   The Browser Company is shutting Arc down on December 22, 2026. Prefer Dia or another
@@ -39,3 +42,4 @@ compareWith:
   - google-chrome
   - microsoft-edge
   - zen-browser
+presets: []

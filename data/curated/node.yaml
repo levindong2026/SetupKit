@@ -18,35 +18,44 @@ install:
     - manager: winget
       package_id: OpenJS.NodeJS.LTS
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/OpenJS.NodeJS.LTS
     - manager: scoop
       package_id: nodejs-lts
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/nodejs-lts.json
     - manager: choco
       package_id: nodejs-lts
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/nodejs-lts
   macos:
     - manager: brew-formula
       package_id: node
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/node.json
   linux:
     - manager: apt
       package_id: nodejs
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/nodejs/
     - manager: dnf
       package_id: nodejs
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/nodejs
     - manager: pacman
       package_id: nodejs
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=nodejs
+anti_features: []
 status: active
+successors: []
 compareWith:
   - bun
   - deno

@@ -17,7 +17,8 @@ install:
     - manager: winget
       package_id: Google.GoogleDrive
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Google.GoogleDrive
     - manager: scoop
       package_id: google-drive-file-stream
       bucket: extras
@@ -26,14 +27,19 @@ install:
     - manager: choco
       package_id: google-drive-file-stream
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/google-drive-file-stream
   macos:
     - manager: brew-cask
       package_id: google-drive
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/google-drive.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - dropbox
   - mega
   - microsoft-onedrive
+presets: []

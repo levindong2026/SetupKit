@@ -16,20 +16,26 @@ install:
     - manager: winget
       package_id: TablePlus.TablePlus
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/TablePlus.TablePlus
     - manager: scoop
       package_id: tableplus
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/tableplus.json
   macos:
     - manager: brew-cask
       package_id: tableplus
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/tableplus.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - dbeaver
   - mongodb-compass
   - mysql-workbench
   - pgadmin
+presets: []

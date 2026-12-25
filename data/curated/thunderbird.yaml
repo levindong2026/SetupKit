@@ -18,24 +18,33 @@ install:
     - manager: winget
       package_id: Mozilla.Thunderbird
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Mozilla.Thunderbird
     - manager: scoop
       package_id: thunderbird
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/thunderbird.json
     - manager: choco
       package_id: thunderbird
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/thunderbird
   macos:
     - manager: brew-cask
       package_id: thunderbird
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/thunderbird.json
   linux:
     - manager: flatpak
       package_id: org.mozilla.Thunderbird
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.mozilla.Thunderbird
+anti_features: []
 status: active
+successors: []
+compareWith: []
+presets: []

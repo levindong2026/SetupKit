@@ -18,18 +18,24 @@ install:
       package_id: rustdesk
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/rustdesk.json
   macos:
     - manager: brew-cask
       package_id: rustdesk
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/rustdesk.json
   linux:
     - manager: flatpak
       package_id: com.rustdesk.RustDesk
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/com.rustdesk.RustDesk
+anti_features: []
 status: active
+successors: []
 compareWith:
   - anydesk
   - teamviewer
+presets: []

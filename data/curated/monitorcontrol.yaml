@@ -18,8 +18,12 @@ install:
     - manager: brew-cask
       package_id: monitorcontrol
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/monitorcontrol.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - aerospace
   - rectangle
+presets: []

@@ -19,32 +19,43 @@ install:
     - manager: winget
       package_id: Gyan.FFmpeg
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Gyan.FFmpeg
     - manager: scoop
       package_id: ffmpeg
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/ffmpeg.json
     - manager: choco
       package_id: ffmpeg
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/ffmpeg
   macos:
     - manager: brew-formula
       package_id: ffmpeg
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/ffmpeg.json
   linux:
     - manager: apt
       package_id: ffmpeg
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/ffmpeg/
     - manager: dnf
       package_id: ffmpeg
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/ffmpeg
     - manager: pacman
       package_id: ffmpeg
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=ffmpeg
+anti_features: []
 status: active
+successors: []
+compareWith: []
+presets: []

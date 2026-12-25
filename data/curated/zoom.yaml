@@ -17,27 +17,34 @@ install:
     - manager: winget
       package_id: Zoom.Zoom
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Zoom.Zoom
     - manager: scoop
       package_id: zoom
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/zoom.json
     - manager: choco
       package_id: zoom
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/zoom
   macos:
     - manager: brew-cask
       package_id: zoom
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/zoom.json
   linux:
     - manager: flatpak
       package_id: us.zoom.Zoom
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/us.zoom.Zoom
+anti_features: []
 status: active
+successors: []
 compareWith:
   - microsoft-teams
   - slack

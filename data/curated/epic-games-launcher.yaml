@@ -16,22 +16,28 @@ install:
     - manager: winget
       package_id: EpicGames.EpicGamesLauncher
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/EpicGames.EpicGamesLauncher
     - manager: scoop
       package_id: epic-games-launcher
       bucket: games
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Games/master/bucket/epic-games-launcher.json
     - manager: choco
       package_id: epicgameslauncher
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/epicgameslauncher
   macos:
     - manager: brew-cask
       package_id: epic-games
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/epic-games.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - battle-net
   - gog-galaxy

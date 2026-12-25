@@ -16,5 +16,10 @@ install:
     - manager: flatpak
       package_id: net.davidotek.pupgui2
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/net.davidotek.pupgui2
+anti_features: []
 status: active
+successors: []
+compareWith: []
+presets: []

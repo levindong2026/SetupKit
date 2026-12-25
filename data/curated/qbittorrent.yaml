@@ -18,27 +18,34 @@ install:
     - manager: winget
       package_id: qBittorrent.qBittorrent
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/qBittorrent.qBittorrent
     - manager: scoop
       package_id: qbittorrent
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/qbittorrent.json
     - manager: choco
       package_id: qbittorrent
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/qbittorrent
   macos:
     - manager: brew-cask
       package_id: qbittorrent
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/qbittorrent.json
   linux:
     - manager: flatpak
       package_id: org.qbittorrent.qBittorrent
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.qbittorrent.qBittorrent
+anti_features: []
 status: active
+successors: []
 compareWith:
   - motrix
   - plexo

@@ -18,35 +18,44 @@ install:
     - manager: winget
       package_id: GitHub.cli
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/GitHub.cli
     - manager: scoop
       package_id: gh
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/gh.json
     - manager: choco
       package_id: gh
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/gh
   macos:
     - manager: brew-formula
       package_id: gh
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/gh.json
   linux:
     - manager: apt
       package_id: gh
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/gh/
     - manager: dnf
       package_id: gh
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/gh
     - manager: pacman
       package_id: github-cli
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=github-cli
+anti_features: []
 status: active
+successors: []
 compareWith:
   - git
   - github-desktop

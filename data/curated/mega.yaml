@@ -18,24 +18,30 @@ install:
     - manager: winget
       package_id: Mega.MEGASync
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Mega.MEGASync
     - manager: scoop
       package_id: megasync
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/megasync.json
   macos:
     - manager: brew-cask
       package_id: mega
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/mega.json
   linux:
     - manager: flatpak
       package_id: nz.mega.MEGAsync
       tier: A
       unverified: true
+anti_features: []
 status: active
+successors: []
 compareWith:
   - dropbox
   - google-drive
   - microsoft-onedrive
+presets: []

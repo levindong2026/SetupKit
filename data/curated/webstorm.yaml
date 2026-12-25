@@ -18,22 +18,28 @@ install:
     - manager: winget
       package_id: JetBrains.WebStorm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/JetBrains.WebStorm
     - manager: scoop
       package_id: webstorm
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/webstorm.json
     - manager: choco
       package_id: webstorm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/webstorm
   macos:
     - manager: brew-cask
       package_id: webstorm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/webstorm.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - android-studio
   - clion

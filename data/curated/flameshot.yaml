@@ -18,17 +18,23 @@ install:
       package_id: flameshot
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/flameshot.json
   macos:
     - manager: brew-cask
       package_id: flameshot
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/flameshot.json
   linux:
     - manager: flatpak
       package_id: org.flameshot.Flameshot
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.flameshot.Flameshot
+anti_features: []
 status: active
+successors: []
 compareWith:
   - sharex
+presets: []

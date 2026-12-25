@@ -18,26 +18,34 @@ install:
     - manager: winget
       package_id: Anki.Anki
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Anki.Anki
     - manager: scoop
       package_id: anki
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/anki.json
     - manager: choco
       package_id: anki
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/anki
   macos:
     - manager: brew-cask
       package_id: anki
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/anki.json
   linux:
     - manager: flatpak
       package_id: net.ankiweb.Anki
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/net.ankiweb.Anki
+anti_features: []
 status: active
+successors: []
+compareWith: []
 presets:
   - student

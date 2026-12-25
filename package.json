@@ -13,7 +13,8 @@
     "typecheck": "pnpm -r typecheck",
     "lint": "biome check .",
     "test": "pnpm -r test",
-    "test:e2e": "pnpm --filter @setupkit/web test:e2e"
+    "test:e2e": "pnpm --filter @setupkit/web test:e2e",
+    "check:catalog": "node scripts/verify/check-catalog.mjs"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",

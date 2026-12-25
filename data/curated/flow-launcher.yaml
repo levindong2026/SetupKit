@@ -17,17 +17,22 @@ install:
     - manager: winget
       package_id: Flow-Launcher.Flow-Launcher
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Flow-Launcher.Flow-Launcher
     - manager: scoop
       package_id: flow-launcher
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/flow-launcher.json
     - manager: choco
       package_id: flow-launcher
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/flow-launcher
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alfred
   - powertoys

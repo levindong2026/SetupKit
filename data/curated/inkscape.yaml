@@ -17,39 +17,49 @@ install:
     - manager: winget
       package_id: Inkscape.Inkscape
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Inkscape.Inkscape
     - manager: scoop
       package_id: inkscape
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/inkscape.json
     - manager: choco
       package_id: inkscape
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/inkscape
   macos:
     - manager: brew-cask
       package_id: inkscape
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/inkscape.json
   linux:
     - manager: apt
       package_id: inkscape
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/inkscape/
     - manager: dnf
       package_id: inkscape
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/inkscape
     - manager: pacman
       package_id: inkscape
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=inkscape
     - manager: flatpak
       package_id: org.inkscape.Inkscape
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.inkscape.Inkscape
+anti_features: []
 status: active
+successors: []
 compareWith:
   - blender
   - gimp

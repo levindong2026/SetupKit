@@ -16,7 +16,8 @@ install:
     - manager: winget
       package_id: Blizzard.BattleNet
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Blizzard.BattleNet
     - manager: scoop
       package_id: battle.net
       bucket: games
@@ -26,9 +27,13 @@ install:
     - manager: brew-cask
       package_id: battle-net
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/battle-net.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - epic-games-launcher
   - gog-galaxy
   - steam
+presets: []

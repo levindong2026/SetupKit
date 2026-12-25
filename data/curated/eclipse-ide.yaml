@@ -18,22 +18,28 @@ install:
     - manager: winget
       package_id: EclipseFoundation.EclipseIDE.Java
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/EclipseFoundation.EclipseIDE.Java
     - manager: scoop
       package_id: eclipse-java
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/eclipse-java.json
     - manager: choco
       package_id: eclipse
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/eclipse
   macos:
     - manager: brew-cask
       package_id: eclipse-java
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/eclipse-java.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - android-studio
   - clion
@@ -43,3 +49,4 @@ compareWith:
   - rider
   - visual-studio
   - webstorm
+presets: []

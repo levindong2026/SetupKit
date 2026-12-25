@@ -17,21 +17,25 @@ install:
     - manager: winget
       package_id: GoLang.Go
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/GoLang.Go
     - manager: scoop
       package_id: go
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/go.json
     - manager: choco
       package_id: golang
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/golang
   macos:
     - manager: brew-formula
       package_id: go
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/go.json
   linux:
     - manager: apt
       package_id: golang-go
@@ -40,11 +44,16 @@ install:
     - manager: dnf
       package_id: golang
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/golang
     - manager: pacman
       package_id: go
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=go
+anti_features: []
 status: active
+successors: []
 compareWith:
   - rust
+presets: []

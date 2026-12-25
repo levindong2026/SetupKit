@@ -17,22 +17,28 @@ install:
     - manager: winget
       package_id: JetBrains.Rider
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/JetBrains.Rider
     - manager: scoop
       package_id: rider
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/rider.json
     - manager: choco
       package_id: jetbrains-rider
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/jetbrains-rider
   macos:
     - manager: brew-cask
       package_id: rider
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/rider.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - android-studio
   - clion
@@ -43,3 +49,4 @@ compareWith:
   - pycharm
   - visual-studio
   - webstorm
+presets: []

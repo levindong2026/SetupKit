@@ -18,39 +18,49 @@ install:
     - manager: winget
       package_id: BlenderFoundation.Blender
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/BlenderFoundation.Blender
     - manager: scoop
       package_id: blender
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/blender.json
     - manager: choco
       package_id: blender
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/blender
   macos:
     - manager: brew-cask
       package_id: blender
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/blender.json
   linux:
     - manager: apt
       package_id: blender
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/blender/
     - manager: dnf
       package_id: blender
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/blender
     - manager: pacman
       package_id: blender
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=blender
     - manager: flatpak
       package_id: org.blender.Blender
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.blender.Blender
+anti_features: []
 status: active
+successors: []
 compareWith:
   - gimp
   - inkscape

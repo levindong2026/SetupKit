@@ -19,21 +19,25 @@ install:
     - manager: winget
       package_id: BurntSushi.ripgrep.MSVC
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/BurntSushi.ripgrep.MSVC
     - manager: scoop
       package_id: ripgrep
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/ripgrep.json
     - manager: choco
       package_id: ripgrep
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/ripgrep
   macos:
     - manager: brew-formula
       package_id: ripgrep
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/ripgrep.json
   linux:
     - manager: apt
       package_id: ripgrep
@@ -46,8 +50,12 @@ install:
     - manager: pacman
       package_id: ripgrep
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=ripgrep
+anti_features: []
 status: active
+successors: []
+compareWith: []
 presets:
   - developer
   - developer-no-ai

@@ -17,27 +17,34 @@ install:
     - manager: winget
       package_id: DBeaver.DBeaver.Community
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/DBeaver.DBeaver.Community
     - manager: scoop
       package_id: dbeaver
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/dbeaver.json
     - manager: choco
       package_id: dbeaver
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/dbeaver
   macos:
     - manager: brew-cask
       package_id: dbeaver-community
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/dbeaver-community.json
   linux:
     - manager: flatpak
       package_id: io.dbeaver.DBeaverCommunity
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/io.dbeaver.DBeaverCommunity
+anti_features: []
 status: active
+successors: []
 compareWith:
   - mongodb-compass
   - mysql-workbench

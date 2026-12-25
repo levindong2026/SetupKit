@@ -18,12 +18,15 @@ install:
     - manager: brew-cask
       package_id: cap
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/cap.json
 manual:
   type: direct
   url: https://cap.so/download
   reason: Desktop apps for macOS, Windows, and Linux.
+anti_features: []
 status: active
+successors: []
 compareWith:
   - loom
   - obs-studio

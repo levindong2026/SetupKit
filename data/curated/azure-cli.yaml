@@ -17,22 +17,27 @@ install:
     - manager: winget
       package_id: Microsoft.AzureCLI
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Microsoft.AzureCLI
     - manager: scoop
       package_id: azure-cli
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/azure-cli.json
     - manager: choco
       package_id: azure-cli
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/azure-cli
   macos:
     - manager: brew-formula
       package_id: azure-cli
       tier: A
       unverified: true
+anti_features: []
 status: active
+successors: []
 compareWith:
   - aws-cli
 presets:

@@ -16,9 +16,13 @@ install:
     - manager: brew-cask
       package_id: alfred
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/alfred.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - flow-launcher
   - powertoys
   - raycast
+presets: []

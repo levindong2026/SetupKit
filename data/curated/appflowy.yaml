@@ -18,17 +18,21 @@ install:
     - manager: winget
       package_id: AppFlowy.AppFlowy
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/AppFlowy.AppFlowy
   macos:
     - manager: brew-cask
       package_id: appflowy
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/appflowy.json
 manual:
   type: direct
   url: https://appflowy.io/download
   reason: Cross-platform desktop downloads on the official site.
+anti_features: []
 status: active
+successors: []
 compareWith:
   - affine
   - evernote

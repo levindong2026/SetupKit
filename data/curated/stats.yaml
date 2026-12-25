@@ -17,5 +17,10 @@ install:
     - manager: brew-cask
       package_id: stats
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/stats.json
+anti_features: []
 status: active
+successors: []
+compareWith: []
+presets: []

@@ -16,22 +16,28 @@ install:
     - manager: winget
       package_id: Alacritty.Alacritty
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Alacritty.Alacritty
     - manager: scoop
       package_id: alacritty
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/alacritty.json
     - manager: choco
       package_id: alacritty
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/alacritty
   macos:
     - manager: brew-cask
       package_id: alacritty
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/alacritty.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - ghostty
   - iterm2
@@ -42,3 +48,4 @@ compareWith:
   - warp
   - wezterm
   - windows-terminal
+presets: []

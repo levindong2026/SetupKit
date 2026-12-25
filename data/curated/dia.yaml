@@ -16,12 +16,15 @@ install:
     - manager: brew-cask
       package_id: thebrowsercompany-dia
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/thebrowsercompany-dia.json
 manual:
   type: direct
   url: https://www.diabrowser.com/download
   reason: Windows and macOS downloaders — winget package not merged yet.
+anti_features: []
 status: active
+successors: []
 compareWith:
   - arc
   - brave
@@ -30,3 +33,4 @@ compareWith:
   - google-chrome
   - microsoft-edge
   - zen-browser
+presets: []

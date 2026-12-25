@@ -15,11 +15,15 @@ install:
     - manager: brew-cask
       package_id: linear
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/linear.json
 manual:
   type: direct
   url: https://linear.app/download
   reason: Download the desktop app or use Linear in your browser.
+anti_features: []
 status: active
+successors: []
 compareWith:
   - notion
+presets: []

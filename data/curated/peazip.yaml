@@ -16,23 +16,30 @@ install:
     - manager: winget
       package_id: Giorgiotani.Peazip
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Giorgiotani.Peazip
     - manager: scoop
       package_id: peazip
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/peazip.json
     - manager: choco
       package_id: peazip
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/peazip
   linux:
     - manager: flatpak
       package_id: io.github.peazip.PeaZip
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/io.github.peazip.PeaZip
+anti_features: []
 status: active
+successors: []
 compareWith:
   - 7zip
   - keka
   - nanazip
+presets: []

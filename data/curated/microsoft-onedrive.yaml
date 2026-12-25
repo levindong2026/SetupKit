@@ -16,7 +16,8 @@ install:
     - manager: winget
       package_id: Microsoft.OneDrive
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Microsoft.OneDrive
     - manager: scoop
       package_id: onedrive
       bucket: extras
@@ -25,14 +26,19 @@ install:
     - manager: choco
       package_id: onedrive
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/onedrive
   macos:
     - manager: brew-cask
       package_id: onedrive
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/onedrive.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - dropbox
   - google-drive
   - mega
+presets: []

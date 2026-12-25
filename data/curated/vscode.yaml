@@ -19,27 +19,34 @@ install:
     - manager: winget
       package_id: Microsoft.VisualStudioCode
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Microsoft.VisualStudioCode
     - manager: scoop
       package_id: vscode
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/vscode.json
     - manager: choco
       package_id: vscode
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/vscode
   macos:
     - manager: brew-cask
       package_id: visual-studio-code
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/visual-studio-code.json
   linux:
     - manager: flatpak
       package_id: com.visualstudio.code
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/com.visualstudio.code
+anti_features: []
 status: active
+successors: []
 compareWith:
   - cursor
   - helix

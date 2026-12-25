@@ -18,7 +18,8 @@ install:
     - manager: winget
       package_id: Gradle.Gradle
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Gradle.Gradle
     - manager: scoop
       package_id: gradle
       bucket: java
@@ -27,26 +28,33 @@ install:
     - manager: choco
       package_id: gradle
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/gradle
   macos:
     - manager: brew-formula
       package_id: gradle
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/gradle.json
   linux:
     - manager: apt
       package_id: gradle
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/gradle/
     - manager: dnf
       package_id: gradle
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/gradle
     - manager: pacman
       package_id: gradle
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=gradle
+anti_features: []
 status: active
+successors: []
 compareWith:
   - intellij-idea
   - maven

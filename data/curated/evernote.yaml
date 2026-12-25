@@ -15,13 +15,17 @@ install:
     - manager: winget
       package_id: Evernote.Evernote
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Evernote.Evernote
   macos:
     - manager: brew-cask
       package_id: evernote
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/evernote.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - affine
   - appflowy
@@ -29,3 +33,4 @@ compareWith:
   - logseq
   - notion
   - obsidian
+presets: []

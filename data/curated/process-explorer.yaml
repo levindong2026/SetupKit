@@ -15,7 +15,8 @@ install:
     - manager: winget
       package_id: Microsoft.Sysinternals.ProcessExplorer
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Microsoft.Sysinternals.ProcessExplorer
     - manager: scoop
       package_id: procexp
       bucket: extras
@@ -24,5 +25,10 @@ install:
     - manager: choco
       package_id: procexp
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/procexp
+anti_features: []
 status: active
+successors: []
+compareWith: []
+presets: []

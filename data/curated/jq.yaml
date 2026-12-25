@@ -19,34 +19,44 @@ install:
     - manager: winget
       package_id: jqlang.jq
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/jqlang.jq
     - manager: scoop
       package_id: jq
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/jq.json
     - manager: choco
       package_id: jq
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/jq
   macos:
     - manager: brew-formula
       package_id: jq
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/jq.json
   linux:
     - manager: apt
       package_id: jq
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/jq/
     - manager: dnf
       package_id: jq
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/jq
     - manager: pacman
       package_id: jq
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=jq
+anti_features: []
 status: active
+successors: []
+compareWith: []
 presets:
   - devops

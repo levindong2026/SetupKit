@@ -17,27 +17,34 @@ install:
     - manager: winget
       package_id: Spotify.Spotify
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Spotify.Spotify
     - manager: scoop
       package_id: spotify
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/spotify.json
     - manager: choco
       package_id: spotify
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/spotify
   macos:
     - manager: brew-cask
       package_id: spotify
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/spotify.json
   linux:
     - manager: flatpak
       package_id: com.spotify.Client
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/com.spotify.Client
+anti_features: []
 status: active
+successors: []
 compareWith:
   - vlc
 presets:

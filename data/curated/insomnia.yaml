@@ -17,28 +17,36 @@ install:
     - manager: winget
       package_id: Insomnia.Insomnia
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Insomnia.Insomnia
     - manager: scoop
       package_id: insomnia
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/insomnia.json
     - manager: choco
       package_id: insomnia-rest-api-client
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/insomnia-rest-api-client
   macos:
     - manager: brew-cask
       package_id: insomnia
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/insomnia.json
   linux:
     - manager: flatpak
       package_id: rest.insomnia.Insomnia
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/rest.insomnia.Insomnia
+anti_features: []
 status: active
+successors: []
 compareWith:
   - bruno
   - hoppscotch
   - postman
+presets: []

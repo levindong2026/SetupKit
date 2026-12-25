@@ -16,17 +16,22 @@ install:
     - manager: winget
       package_id: Microsoft.WindowsTerminal
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Microsoft.WindowsTerminal
     - manager: scoop
       package_id: windows-terminal
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/windows-terminal.json
     - manager: choco
       package_id: microsoft-windows-terminal
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/microsoft-windows-terminal
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alacritty
   - powershell

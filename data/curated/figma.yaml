@@ -16,18 +16,23 @@ install:
     - manager: winget
       package_id: Figma.Figma
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Figma.Figma
     - manager: scoop
       package_id: figma
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/figma.json
   macos:
     - manager: brew-cask
       package_id: figma
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/figma.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - canva
   - drawio

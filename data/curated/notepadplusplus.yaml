@@ -21,12 +21,16 @@ install:
       package_id: notepadplusplus
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/notepadplusplus.json
     - manager: choco
       package_id: notepadplusplus
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/notepadplusplus
+anti_features: []
 status: active
+successors: []
 compareWith:
   - cursor
   - helix
@@ -34,3 +38,4 @@ compareWith:
   - sublime-text
   - vscode
   - zed
+presets: []

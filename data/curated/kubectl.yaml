@@ -17,22 +17,28 @@ install:
     - manager: winget
       package_id: Kubernetes.kubectl
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Kubernetes.kubectl
     - manager: scoop
       package_id: kubectl
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/kubectl.json
     - manager: choco
       package_id: kubernetes-cli
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/kubernetes-cli
   macos:
     - manager: brew-formula
       package_id: kubernetes-cli
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/kubernetes-cli.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - terraform
 presets:

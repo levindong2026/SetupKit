@@ -16,7 +16,8 @@ install:
     - manager: winget
       package_id: Dropbox.Dropbox
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Dropbox.Dropbox
     - manager: scoop
       package_id: dropbox
       bucket: extras
@@ -25,14 +26,19 @@ install:
     - manager: choco
       package_id: dropbox
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/dropbox
   macos:
     - manager: brew-cask
       package_id: dropbox
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/dropbox.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - google-drive
   - mega
   - microsoft-onedrive
+presets: []

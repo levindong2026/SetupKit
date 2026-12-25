@@ -36,5 +36,8 @@ jobs:
       - name: Test
         run: pnpm test
 
+      - name: Check catalog
+        run: pnpm check:catalog
+
       - name: Build
         run: pnpm build

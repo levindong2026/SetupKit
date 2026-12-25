@@ -17,22 +17,28 @@ install:
     - manager: winget
       package_id: JetBrains.PyCharm.Community
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/JetBrains.PyCharm.Community
     - manager: scoop
       package_id: pycharm
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/pycharm.json
     - manager: choco
       package_id: pycharm-community
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/pycharm-community
   macos:
     - manager: brew-cask
       package_id: pycharm-ce
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/pycharm-ce.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - android-studio
   - clion
@@ -46,3 +52,4 @@ compareWith:
   - visual-studio
   - vscode
   - webstorm
+presets: []

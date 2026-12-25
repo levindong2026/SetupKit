@@ -18,13 +18,17 @@ install:
     - manager: brew-cask
       package_id: ghostty
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/ghostty.json
   linux:
     - manager: pacman
       package_id: ghostty
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=ghostty
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alacritty
   - iterm2

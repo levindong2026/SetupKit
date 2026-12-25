@@ -16,24 +16,31 @@ install:
     - manager: winget
       package_id: MongoDB.Compass.Full
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/MongoDB.Compass.Full
     - manager: scoop
       package_id: mongodb-compass
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/mongodb-compass.json
     - manager: choco
       package_id: mongodb-compass
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/mongodb-compass
   macos:
     - manager: brew-cask
       package_id: mongodb-compass
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/mongodb-compass.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - dbeaver
   - mysql-workbench
   - pgadmin
   - tableplus
+presets: []

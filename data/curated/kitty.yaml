@@ -17,7 +17,8 @@ install:
     - manager: brew-cask
       package_id: kitty
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/kitty.json
   linux:
     - manager: apt
       package_id: kitty
@@ -26,12 +27,16 @@ install:
     - manager: dnf
       package_id: kitty
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/kitty
     - manager: pacman
       package_id: kitty
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=kitty
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alacritty
   - ghostty
@@ -39,3 +44,4 @@ compareWith:
   - tabby
   - warp
   - wezterm
+presets: []

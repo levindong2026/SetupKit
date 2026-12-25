@@ -19,27 +19,34 @@ install:
     - manager: winget
       package_id: wez.wezterm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/wez.wezterm
     - manager: scoop
       package_id: wezterm
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/wezterm.json
     - manager: choco
       package_id: wezterm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/wezterm
   macos:
     - manager: brew-cask
       package_id: wezterm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/wezterm.json
   linux:
     - manager: flatpak
       package_id: org.wezfurlong.wezterm
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.wezfurlong.wezterm
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alacritty
   - ghostty
@@ -47,3 +54,4 @@ compareWith:
   - kitty
   - tabby
   - warp
+presets: []

@@ -18,35 +18,45 @@ install:
     - manager: winget
       package_id: Kitware.CMake
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Kitware.CMake
     - manager: scoop
       package_id: cmake
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/cmake.json
     - manager: choco
       package_id: cmake
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/cmake
   macos:
     - manager: brew-formula
       package_id: cmake
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/cmake.json
   linux:
     - manager: apt
       package_id: cmake
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/cmake/
     - manager: dnf
       package_id: cmake
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/cmake
     - manager: pacman
       package_id: cmake
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=cmake
+anti_features: []
 status: active
+successors: []
 compareWith:
   - clion
   - visual-studio
+presets: []

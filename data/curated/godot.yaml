@@ -19,7 +19,8 @@ install:
     - manager: winget
       package_id: GodotEngine.GodotEngine
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/GodotEngine.GodotEngine
     - manager: scoop
       package_id: godot
       bucket: games
@@ -28,17 +29,23 @@ install:
     - manager: choco
       package_id: godot
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/godot
   macos:
     - manager: brew-cask
       package_id: godot
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/godot.json
   linux:
     - manager: flatpak
       package_id: org.godotengine.Godot
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.godotengine.Godot
+anti_features: []
 status: active
+successors: []
 compareWith:
   - unity-hub
+presets: []

@@ -17,21 +17,28 @@ install:
     - manager: winget
       package_id: Syncthing.Syncthing
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Syncthing.Syncthing
     - manager: scoop
       package_id: syncthing
       bucket: main
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Main/master/bucket/syncthing.json
     - manager: choco
       package_id: syncthing
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/syncthing
   macos:
     - manager: brew-formula
       package_id: syncthing
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/syncthing.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - localsend
+presets: []

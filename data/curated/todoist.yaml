@@ -17,7 +17,8 @@ install:
     - manager: winget
       package_id: Doist.Todoist
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Doist.Todoist
     - manager: scoop
       package_id: todoist
       bucket: extras
@@ -27,8 +28,11 @@ install:
     - manager: flatpak
       package_id: com.todoist.Todoist
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/com.todoist.Todoist
+anti_features: []
 status: active
+successors: []
 compareWith:
   - ticktick
 presets:

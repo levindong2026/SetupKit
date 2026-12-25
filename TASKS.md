@@ -26,7 +26,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
   as curated seed with tier + verified_at or explicit unverified
   flag. Scope: `packages/catalog-schema`, `data/curated`.
   Verify: schema tests, count report per OS/tier.
-- [ ] **T4 Catalog validator + counts.** `pnpm check:catalog`:
+- [x] **T4 Catalog validator + counts.** (Done 25 Dec 2026 — `lib/catalog` single derived-counts source, `scripts/verify/check-catalog.mjs`, 636/687 Tier A verified, 51 unverified kept in `docs/verify-report.md`, CI red until T4.1.) `pnpm check:catalog`:
   ID format/existence hooks, URL alive, tier rules, duplicate slug,
   derived counts snapshot. Scope: `scripts/verify`, `lib/catalog`.
   Verify: validator fails on seeded bad fixtures, passes on seed.

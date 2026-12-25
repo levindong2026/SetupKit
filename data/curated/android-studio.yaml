@@ -17,22 +17,28 @@ install:
     - manager: winget
       package_id: Google.AndroidStudio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/Google.AndroidStudio
     - manager: scoop
       package_id: android-studio
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/android-studio.json
     - manager: choco
       package_id: androidstudio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/androidstudio
   macos:
     - manager: brew-cask
       package_id: android-studio
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/android-studio.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - clion
   - eclipse-ide
@@ -43,3 +49,4 @@ compareWith:
   - temurin-jdk
   - visual-studio
   - webstorm
+presets: []

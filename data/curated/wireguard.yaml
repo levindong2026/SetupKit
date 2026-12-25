@@ -18,7 +18,8 @@ install:
     - manager: winget
       package_id: WireGuard.WireGuard
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/WireGuard.WireGuard
     - manager: scoop
       package_id: wireguard
       bucket: extras
@@ -27,25 +28,33 @@ install:
     - manager: choco
       package_id: wireguard
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/wireguard
   macos:
     - manager: brew-formula
       package_id: wireguard-tools
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/formula/wireguard-tools.json
   linux:
     - manager: apt
       package_id: wireguard
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://sources.debian.org/api/src/wireguard/
     - manager: dnf
       package_id: wireguard-tools
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://src.fedoraproject.org/api/0/rpms/wireguard-tools
     - manager: pacman
       package_id: wireguard-tools
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://archlinux.org/packages/search/json/?name=wireguard-tools
+anti_features: []
 status: active
+successors: []
 compareWith:
   - tailscale
+presets: []

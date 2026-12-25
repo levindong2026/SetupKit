@@ -16,8 +16,11 @@ install:
     - manager: brew-cask
       package_id: iterm2
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/iterm2.json
+anti_features: []
 status: active
+successors: []
 compareWith:
   - alacritty
   - ghostty

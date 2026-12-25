@@ -19,27 +19,34 @@ install:
     - manager: winget
       package_id: DigitalScholar.Zotero
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://api.winget.run/v2/packages/DigitalScholar.Zotero
     - manager: scoop
       package_id: zotero
       bucket: extras
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://raw.githubusercontent.com/ScoopInstaller/Extras/master/bucket/zotero.json
     - manager: choco
       package_id: zotero
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://community.chocolatey.org/packages/zotero
   macos:
     - manager: brew-cask
       package_id: zotero
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://formulae.brew.sh/api/cask/zotero.json
   linux:
     - manager: flatpak
       package_id: org.zotero.Zotero
       tier: A
-      unverified: true
+      verified_at: 2026-12-25
+      source: https://flathub.org/apps/org.zotero.Zotero
+anti_features: []
 status: active
+successors: []
 compareWith:
   - notion
   - obsidian
