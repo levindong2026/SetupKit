@@ -32,6 +32,22 @@ would be ignored.
 4. Work TASKS.md in order. One task, one contract, fresh evidence,
    stop at every gate marked OWNER GATE.
 
+## Exact stack versions (T1 scaffold, 25 Dec 2026)
+
+| Tool / Package | Version |
+| :--- | :--- |
+| Node.js (local) | `v26.13.1` (`engines`: `>=22`) |
+| pnpm | `12.18.0` |
+| Next.js | `16.5.3` |
+| React / React DOM | `19.3.1` |
+| TypeScript | `7.1.2` (`strict`, `noUncheckedIndexedAccess`) |
+| Tailwind CSS / `@tailwindcss/postcss` | `4.3.5` |
+| Biome | `2.6.12` |
+| Vitest | `5.1.2` |
+| Playwright (`@playwright/test`) | `1.66.1` |
+
+Scripts: `pnpm dev`, `pnpm build`, `pnpm typecheck`, `pnpm lint`, `pnpm test`, `pnpm test:e2e`.
+
 ## Non-negotiables baked into this pack
 
 - Think before coding, simplicity first, surgical changes,

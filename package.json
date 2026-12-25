@@ -1,0 +1,22 @@
+{
+  "name": "setupkit",
+  "version": "0.1.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @setupkit/web dev",
+    "build": "pnpm --filter @setupkit/web build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "biome check .",
+    "test": "pnpm -r test",
+    "test:e2e": "pnpm --filter @setupkit/web test:e2e"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "typescript": "^7.1.2"
+  }
+}

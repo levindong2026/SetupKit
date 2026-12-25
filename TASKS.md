@@ -12,7 +12,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
   bugs, licence. Scope: `docs/baseline.md` only. Verify: report
   separates observed vs inferred; no code changed. **OWNER GATE:**
   approve remake-in-new-repo vs in-place, hosting choice. (Locked: remake in new repo, Vercel, SetupKit, v1 desktop-only, GPL-3.0-or-later.)
-- [ ] **T1 Scaffold.** Next.js + TS strict + pnpm + Tailwind +
+- [x] **T1 Scaffold.** (Done 25 Dec 2026 — Next.js 16.5.3, React 19.3.1, TS 7.1.2, Tailwind 4.3.5, Biome 2.6.12, Vitest 5.1.2, Playwright 1.66.1.) Next.js + TS strict + pnpm + Tailwind +
   Biome + Vitest + Playwright skeleton, CI (typecheck/lint/test/
   build), README with exact versions. Scope: repo root config,
   `apps/web` skeleton. Verify: all CI commands pass locally.
