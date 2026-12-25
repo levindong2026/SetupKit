@@ -2,6 +2,8 @@
 
 **Every app. Official source. One setup.**
 
+Live site: https://setupkit-preview.vercel.app
+
 Cross-platform setup kit builder for **Windows** (`winget`, `scoop`, `choco`), **macOS** (`brew` cask + formula), and **Linux** (`apt`, `dnf`, `pacman`, `flatpak`). Anonymous core, transparent commands, verified package IDs only.
 
 ## Local setup
