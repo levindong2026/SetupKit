@@ -1,6 +1,8 @@
+import type { CatalogApp } from "@setupkit/catalog-schema";
 import type { Metadata } from "next";
 import { KitBuilder } from "@/components/kit/kit-builder";
 import { getAppsByPreset, getLocalIconMap, loadCatalog } from "@/lib/catalog";
+import { loadDiscovery } from "@/lib/discovery";
 import { decodeKitFromSearchParams } from "@/lib/kit";
 
 export const metadata: Metadata = {
@@ -16,7 +18,31 @@ export default async function KitPage({
 }) {
   const rawParams = await searchParams;
   const catalog = loadCatalog();
-  const validIds = new Set(catalog.map((a) => a.id));
+  const discoveryApps = loadDiscovery().apps;
+  const tierCShims: CatalogApp[] = discoveryApps.map((d) => ({
+    id: `gh:${d.id}`,
+    name: d.name,
+    summary: d.summary,
+    homepage: d.homepage ?? d.repo_url,
+    categories: [d.category],
+    tags: [],
+    tier: "C",
+    platforms: d.platforms,
+    install: {},
+    manual: {
+      type: "direct",
+      url: d.release_url,
+      reason:
+        "GitHub release (Tier C discovery) — download directly from the developer. Excluded from scripts until verified.",
+    },
+    anti_features: [],
+    status: "active",
+    successors: [],
+    compareWith: [],
+    presets: [],
+  }));
+  const combinedCatalog = [...catalog, ...tierCShims];
+  const validIds = new Set(combinedCatalog.map((a) => a.id));
   const initialDecoded = decodeKitFromSearchParams(rawParams, validIds);
   const presetAppIds = initialDecoded.preset
     ? getAppsByPreset(initialDecoded.preset).map((a) => a.id)
@@ -26,7 +52,7 @@ export default async function KitPage({
 
   return (
     <KitBuilder
-      catalog={catalog}
+      catalog={combinedCatalog}
       iconEntries={iconEntries}
       initialDecoded={initialDecoded}
       presetAppIds={presetAppIds}

@@ -267,3 +267,127 @@ export function parseCatalogYaml(source: string): CatalogApp {
   const parsed: unknown = parseYaml(source);
   return CatalogAppSchema.parse(parsed);
 }
+
+// ---------------------------------------------------------------------------
+// Tier C GitHub Discovery schema (kept separate from Tier A CatalogApp)
+// ---------------------------------------------------------------------------
+
+export const GitHubRepoSlugSchema = z
+  .string()
+  .regex(
+    /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/,
+    "Repo must be in owner/name format",
+  );
+
+export const DiscoveryAssetFormatSchema = z.enum([
+  "exe",
+  "msi",
+  "dmg",
+  "pkg",
+  "AppImage",
+  "deb",
+  "rpm",
+  "tar.gz",
+  "zip",
+]);
+export type DiscoveryAssetFormat = z.infer<typeof DiscoveryAssetFormatSchema>;
+
+/**
+ * Only HTTPS download URLs hosted strictly on github.com are allowed for Tier C assets.
+ */
+export const GitHubDownloadUrlSchema = z.url().refine((value) => {
+  try {
+    const parsed = new URL(value);
+    return parsed.protocol === "https:" && parsed.hostname === "github.com";
+  } catch {
+    return false;
+  }
+}, "Download URL must use https://github.com");
+
+export const DiscoverySeedEntrySchema = z
+  .object({
+    repo: GitHubRepoSlugSchema,
+    display_name: z.string().min(1).max(100).optional(),
+    category: CategorySchema,
+    note: z.string().min(4).max(200),
+  })
+  .strict();
+export type DiscoverySeedEntry = z.infer<typeof DiscoverySeedEntrySchema>;
+
+export const DiscoverySeedFileSchema = z
+  .object({
+    entries: z.array(DiscoverySeedEntrySchema).min(1),
+  })
+  .strict();
+export type DiscoverySeedFile = z.infer<typeof DiscoverySeedFileSchema>;
+
+export const DiscoveryAssetSchema = z
+  .object({
+    name: z.string().min(1).max(240),
+    platform: PlatformSchema,
+    arch: ArchSchema.optional(),
+    format: DiscoveryAssetFormatSchema,
+    size_bytes: z.number().int().nonnegative(),
+    download_url: GitHubDownloadUrlSchema,
+  })
+  .strict();
+export type DiscoveryAsset = z.infer<typeof DiscoveryAssetSchema>;
+
+export const DiscoveryChecksumAssetSchema = z
+  .object({
+    name: z.string().min(1).max(240),
+    size_bytes: z.number().int().nonnegative(),
+    download_url: GitHubDownloadUrlSchema,
+  })
+  .strict();
+export type DiscoveryChecksumAsset = z.infer<
+  typeof DiscoveryChecksumAssetSchema
+>;
+
+export const DiscoveryAppSchema = z
+  .object({
+    id: SafePackageIdSchema,
+    tier: z.literal("C"),
+    repo: GitHubRepoSlugSchema,
+    name: z.string().min(1).max(100),
+    summary: z.string().min(4).max(320),
+    homepage: z.url().optional(),
+    repo_url: GitHubDownloadUrlSchema,
+    category: CategorySchema,
+    note: z.string().min(4).max(200),
+    stars: z.number().int().nonnegative(),
+    licence_spdx: z.string().min(1).max(64).optional(),
+    archived: z.boolean(),
+    release_tag: z.string().min(1).max(120),
+    release_url: GitHubDownloadUrlSchema,
+    last_release: IsoDateSchema,
+    platforms: z.array(PlatformSchema).min(1),
+    assets: z.array(DiscoveryAssetSchema).min(1),
+    checksum_assets: z.array(DiscoveryChecksumAssetSchema).default([]),
+    fetched_at: IsoDateSchema,
+  })
+  .strict();
+export type DiscoveryApp = z.infer<typeof DiscoveryAppSchema>;
+
+export const DiscoveryGeneratedFileSchema = z
+  .object({
+    generated_at: IsoDateSchema,
+    source: z.literal("github-rest-api"),
+    apps: z.array(DiscoveryAppSchema),
+  })
+  .strict();
+export type DiscoveryGeneratedFile = z.infer<
+  typeof DiscoveryGeneratedFileSchema
+>;
+
+export function parseDiscoverySeedYaml(source: string): DiscoverySeedFile {
+  const parsed: unknown = parseYaml(source);
+  return DiscoverySeedFileSchema.parse(parsed);
+}
+
+export function parseDiscoveryGeneratedJson(
+  source: string,
+): DiscoveryGeneratedFile {
+  const parsed: unknown = JSON.parse(source);
+  return DiscoveryGeneratedFileSchema.parse(parsed);
+}

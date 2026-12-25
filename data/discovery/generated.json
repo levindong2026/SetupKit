@@ -1,0 +1,4564 @@
+{
+  "generated_at": "2026-12-25",
+  "source": "github-rest-api",
+  "apps": [
+    {
+      "id": "alacritty",
+      "tier": "C",
+      "repo": "alacritty/alacritty",
+      "name": "Alacritty",
+      "summary": "A cross-platform, OpenGL terminal emulator.",
+      "homepage": "https://alacritty.org",
+      "repo_url": "https://github.com/alacritty/alacritty",
+      "category": "terminals",
+      "note": "Fast OpenGL terminal emulator.",
+      "stars": 66657,
+      "licence_spdx": "Apache-2.0",
+      "archived": false,
+      "release_tag": "v0.17.0",
+      "release_url": "https://github.com/alacritty/alacritty/releases/tag/v0.17.0",
+      "last_release": "2026-04-06",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "assets": [
+        {
+          "name": "Alacritty-v0.17.0.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 6136240,
+          "download_url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0.dmg"
+        },
+        {
+          "name": "Alacritty-v0.17.0-portable.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 6003200,
+          "download_url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-portable.exe"
+        },
+        {
+          "name": "Alacritty-v0.17.0-installer.msi",
+          "platform": "windows",
+          "format": "msi",
+          "size_bytes": 2396160,
+          "download_url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "appflowy",
+      "tier": "C",
+      "repo": "AppFlowy-IO/AppFlowy",
+      "name": "AppFlowy",
+      "summary": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+      "homepage": "https://appflowy.com",
+      "repo_url": "https://github.com/AppFlowy-IO/AppFlowy",
+      "category": "notes",
+      "note": "Open-source workspace and note editor.",
+      "stars": 80886,
+      "licence_spdx": "AGPL-3.0",
+      "archived": false,
+      "release_tag": "0.16.0",
+      "release_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0",
+      "last_release": "2026-12-23",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "AppFlowy-0.16.0-linux-arm64.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 209279496,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-arm64.AppImage"
+        },
+        {
+          "name": "AppFlowy-0.16.0-linux-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 191490552,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.AppImage"
+        },
+        {
+          "name": "AppFlowy-0.16.0-linux-arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 153461588,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-arm64.deb"
+        },
+        {
+          "name": "AppFlowy-0.16.0-linux-x86_64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 150426220,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.deb"
+        },
+        {
+          "name": "AppFlowy-0.16.0-linux-arm64.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 225706584,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-arm64.rpm"
+        },
+        {
+          "name": "AppFlowy-0.16.0-linux-x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 205202304,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.rpm"
+        },
+        {
+          "name": "AppFlowy-0.16.0-linux-arm64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 226507825,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-arm64.tar.gz"
+        },
+        {
+          "name": "AppFlowy-0.16.0-linux-x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 206276351,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-linux-x86_64.tar.gz"
+        },
+        {
+          "name": "AppFlowy-0.16.0-macos-arm64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 128319023,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-arm64.dmg"
+        },
+        {
+          "name": "AppFlowy-0.16.0-macos-universal.dmg",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "dmg",
+          "size_bytes": 249141349,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-universal.dmg"
+        },
+        {
+          "name": "AppFlowy-0.16.0-macos-x86_64.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 137435300,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-x86_64.dmg"
+        },
+        {
+          "name": "AppFlowy-0.16.0-macos-arm64.zip",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 129597972,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-arm64.zip"
+        },
+        {
+          "name": "AppFlowy-0.16.0-macos-universal.zip",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "zip",
+          "size_bytes": 251114465,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-universal.zip"
+        },
+        {
+          "name": "AppFlowy-0.16.0-macos-x86_64.zip",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 139076257,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-macos-x86_64.zip"
+        },
+        {
+          "name": "AppFlowy-0.16.0-windows-x86_64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 105683736,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-windows-x86_64.exe"
+        },
+        {
+          "name": "AppFlowy-0.16.0-windows-x86_64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 150350469,
+          "download_url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-windows-x86_64.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "audacity",
+      "tier": "C",
+      "repo": "audacity/audacity",
+      "name": "Audacity",
+      "summary": "Audio Editor",
+      "homepage": "https://www.audacityteam.org/manual/getting-started/",
+      "repo_url": "https://github.com/audacity/audacity",
+      "category": "media",
+      "note": "Open-source multi-track audio editor.",
+      "stars": 19452,
+      "archived": false,
+      "release_tag": "Audacity-4.0.2",
+      "release_url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2",
+      "last_release": "2026-11-02",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "audacity-linux-4.0.2-aarch64.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 70670856,
+          "download_url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-aarch64.AppImage"
+        },
+        {
+          "name": "audacity-linux-4.0.2-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 73726456,
+          "download_url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-x86_64.AppImage"
+        },
+        {
+          "name": "audacity-macOS-4.0.2-arm64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 50030766,
+          "download_url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-arm64.dmg"
+        },
+        {
+          "name": "audacity-macOS-4.0.2-universal.dmg",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "dmg",
+          "size_bytes": 91997209,
+          "download_url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-universal.dmg"
+        },
+        {
+          "name": "audacity-macOS-4.0.2-x86_64.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 54394541,
+          "download_url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-macOS-4.0.2-x86_64.dmg"
+        },
+        {
+          "name": "audacity-win-4.0.2-arm64.msi",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "msi",
+          "size_bytes": 38240256,
+          "download_url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi"
+        },
+        {
+          "name": "audacity-win-4.0.2-x86_64.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "size_bytes": 49823744,
+          "download_url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "CHECKSUMS.txt",
+          "size_bytes": 1632,
+          "download_url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/CHECKSUMS.txt"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "bruno",
+      "tier": "C",
+      "repo": "usebruno/bruno",
+      "name": "Bruno",
+      "summary": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+      "homepage": "https://www.usebruno.com/",
+      "repo_url": "https://github.com/usebruno/bruno",
+      "category": "dev-tools",
+      "note": "Open-source offline-first API client.",
+      "stars": 49005,
+      "licence_spdx": "MIT",
+      "archived": false,
+      "release_tag": "v4.4.0",
+      "release_url": "https://github.com/usebruno/bruno/releases/tag/v4.4.0",
+      "last_release": "2026-11-24",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "bruno_4.4.0_arm64_linux.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 174973185,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_linux.AppImage"
+        },
+        {
+          "name": "bruno_4.4.0_x86_64_linux.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 174813608,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x86_64_linux.AppImage"
+        },
+        {
+          "name": "bruno_4.4.0_amd64_linux.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 140592708,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_amd64_linux.deb"
+        },
+        {
+          "name": "bruno_4.4.0_arm64_linux.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 135438572,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_linux.deb"
+        },
+        {
+          "name": "bruno_4.4.0_aarch64_linux.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 112181869,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_aarch64_linux.rpm"
+        },
+        {
+          "name": "bruno_4.4.0_x86_64_linux.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 116831785,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x86_64_linux.rpm"
+        },
+        {
+          "name": "bruno_4.4.0_arm64_mac.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 183254552,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_mac.dmg"
+        },
+        {
+          "name": "bruno_4.4.0_x64_mac.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 189303514,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_mac.dmg"
+        },
+        {
+          "name": "bruno_4.4.0_arm64_mac.pkg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "pkg",
+          "size_bytes": 183257952,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_mac.pkg"
+        },
+        {
+          "name": "bruno_4.4.0_x64_mac.pkg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "pkg",
+          "size_bytes": 189402256,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_mac.pkg"
+        },
+        {
+          "name": "bruno_4.4.0_arm64_win.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 145312152,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_win.exe"
+        },
+        {
+          "name": "bruno_4.4.0_x64_win.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 149932640,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.exe"
+        },
+        {
+          "name": "bruno_4.4.0_arm64_win.msi",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "msi",
+          "size_bytes": 153071616,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_win.msi"
+        },
+        {
+          "name": "bruno_4.4.0_x64_win.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "size_bytes": 157818880,
+          "download_url": "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.msi"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "clients",
+      "tier": "C",
+      "repo": "bitwarden/clients",
+      "name": "Bitwarden Desktop",
+      "summary": "Bitwarden client apps (web, browser extension, desktop, and cli).",
+      "homepage": "https://bitwarden.com",
+      "repo_url": "https://github.com/bitwarden/clients",
+      "category": "security",
+      "note": "Password manager desktop client.",
+      "stars": 14528,
+      "archived": false,
+      "release_tag": "desktop-v2026.11.2",
+      "release_url": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.2",
+      "last_release": "2026-12-17",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "bit-Bitwarden-2026.11.2-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 164800909,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-x86_64.AppImage"
+        },
+        {
+          "name": "oss-Bitwarden-2026.11.2-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 164139740,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-x86_64.AppImage"
+        },
+        {
+          "name": "bit-Bitwarden-2026.11.2-amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 130621432,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-amd64.deb"
+        },
+        {
+          "name": "oss-Bitwarden-2026.11.2-amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 130131380,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-amd64.deb"
+        },
+        {
+          "name": "bit-Bitwarden-2026.11.2-x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 108870709,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-x86_64.rpm"
+        },
+        {
+          "name": "oss-Bitwarden-2026.11.2-x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 108676893,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-x86_64.rpm"
+        },
+        {
+          "name": "bit-Bitwarden-2026.11.2-universal.dmg",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "dmg",
+          "size_bytes": 311507943,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-universal.dmg"
+        },
+        {
+          "name": "oss-Bitwarden-2026.11.2-universal.dmg",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "dmg",
+          "size_bytes": 310404749,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-universal.dmg"
+        },
+        {
+          "name": "bit-Bitwarden-2026.11.2-universal-mac.zip",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "zip",
+          "size_bytes": 300292832,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-universal-mac.zip"
+        },
+        {
+          "name": "oss-Bitwarden-2026.11.2-universal-mac.zip",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "zip",
+          "size_bytes": 299246114,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-2026.11.2-universal-mac.zip"
+        },
+        {
+          "name": "bit-Bitwarden-Installer-2026.11.2.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 733776,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Installer-2026.11.2.exe"
+        },
+        {
+          "name": "bit-Bitwarden-Portable-2026.11.2.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 258215600,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Portable-2026.11.2.exe"
+        },
+        {
+          "name": "oss-Bitwarden-Installer-2026.11.2.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 733800,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-Installer-2026.11.2.exe"
+        },
+        {
+          "name": "oss-Bitwarden-Portable-2026.11.2.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 257777912,
+          "download_url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/oss-Bitwarden-Portable-2026.11.2.exe"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "dbeaver",
+      "tier": "C",
+      "repo": "dbeaver/dbeaver",
+      "name": "DBeaver",
+      "summary": "Free universal database tool and SQL client",
+      "homepage": "https://dbeaver.io",
+      "repo_url": "https://github.com/dbeaver/dbeaver",
+      "category": "dev-tools",
+      "note": "Universal database client and SQL editor.",
+      "stars": 52812,
+      "licence_spdx": "Apache-2.0",
+      "archived": false,
+      "release_tag": "26.3.1",
+      "release_url": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.1",
+      "last_release": "2026-12-20",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "dbeaver-ce-26.3.1-linux-aarch64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 135727904,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-aarch64.deb"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-linux-x86_64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 136678792,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-x86_64.deb"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-linux-aarch64.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 135822826,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-aarch64.rpm"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-linux-x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 136769883,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-x86_64.rpm"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-linux-aarch64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 135691816,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-aarch64.tar.gz"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-linux-x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 136645610,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-linux-x86_64.tar.gz"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-macos-aarch64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 132136544,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-macos-aarch64.dmg"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-macos-x86_64.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 133468744,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-macos-x86_64.dmg"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-windows-aarch64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 115123112,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-aarch64.exe"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-windows-x86_64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 119845168,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-windows-aarch64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 126414642,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-aarch64.zip"
+        },
+        {
+          "name": "dbeaver-ce-26.3.1-windows-x86_64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 133875569,
+          "download_url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "drawio-desktop",
+      "tier": "C",
+      "repo": "jgraph/drawio-desktop",
+      "name": "draw.io Desktop",
+      "summary": "Official electron build of draw.io",
+      "homepage": "https://www.diagrams.net",
+      "repo_url": "https://github.com/jgraph/drawio-desktop",
+      "category": "design",
+      "note": "Offline desktop diagramming app.",
+      "stars": 64603,
+      "licence_spdx": "GPL-3.0",
+      "archived": false,
+      "release_tag": "v33.0.9",
+      "release_url": "https://github.com/jgraph/drawio-desktop/releases/tag/v33.0.9",
+      "last_release": "2026-12-24",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "drawio-arm64-33.0.9.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 158077498,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-arm64-33.0.9.AppImage"
+        },
+        {
+          "name": "drawio-x86_64-33.0.9.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 156847378,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-x86_64-33.0.9.AppImage"
+        },
+        {
+          "name": "drawio-amd64-33.0.9.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 127888256,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-amd64-33.0.9.deb"
+        },
+        {
+          "name": "drawio-arm64-33.0.9.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 122750100,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-arm64-33.0.9.deb"
+        },
+        {
+          "name": "drawio-aarch64-33.0.9.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 108913528,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-aarch64-33.0.9.rpm"
+        },
+        {
+          "name": "drawio-x86_64-33.0.9.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 114004268,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-x86_64-33.0.9.rpm"
+        },
+        {
+          "name": "draw.io-arm64-33.0.9.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 155134111,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-arm64-33.0.9.dmg"
+        },
+        {
+          "name": "draw.io-universal-33.0.9.dmg",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "dmg",
+          "size_bytes": 259514890,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-universal-33.0.9.dmg"
+        },
+        {
+          "name": "draw.io-x64-33.0.9.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 162422249,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-x64-33.0.9.dmg"
+        },
+        {
+          "name": "draw.io-33.0.9-windows-installer.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 146514816,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows-installer.exe"
+        },
+        {
+          "name": "draw.io-arm64-33.0.9-windows-arm64-installer.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 140541736,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-arm64-33.0.9-windows-arm64-installer.exe"
+        },
+        {
+          "name": "draw.io-arm64-33.0.9-windows-arm64-no-installer.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 129021344,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-arm64-33.0.9-windows-arm64-no-installer.exe"
+        },
+        {
+          "name": "draw.io-33.0.9.msi",
+          "platform": "windows",
+          "format": "msi",
+          "size_bytes": 152702976,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9.msi"
+        },
+        {
+          "name": "draw.io-33.0.9-windows.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 183701726,
+          "download_url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/draw.io-33.0.9-windows.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "flameshot",
+      "tier": "C",
+      "repo": "flameshot-org/flameshot",
+      "name": "Flameshot",
+      "summary": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
+      "homepage": "https://flameshot.org",
+      "repo_url": "https://github.com/flameshot-org/flameshot",
+      "category": "utilities",
+      "note": "Cross-platform screenshot annotation tool.",
+      "stars": 32006,
+      "licence_spdx": "GPL-3.0",
+      "archived": false,
+      "release_tag": "v15.0.0",
+      "release_url": "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0",
+      "last_release": "2026-11-07",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "Flameshot-15.0.0.x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 58296824,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0.x86_64.AppImage"
+        },
+        {
+          "name": "Flameshot-15.0.0-macos-arm64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 38997972,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-arm64.dmg"
+        },
+        {
+          "name": "Flameshot-15.0.0-macos-intel.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 43497495,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-intel.dmg"
+        },
+        {
+          "name": "Flameshot-15.0.0-win64.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "size_bytes": 19062784,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi"
+        },
+        {
+          "name": "flameshot-15.0.0-win64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 55691917,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-15.0.0-win64.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "Flameshot-15.0.0-macos-arm64.dmg.sha256sum",
+          "size_bytes": 99,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-arm64.dmg.sha256sum"
+        },
+        {
+          "name": "Flameshot-15.0.0-macos-intel.dmg.sha256sum",
+          "size_bytes": 99,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-intel.dmg.sha256sum"
+        },
+        {
+          "name": "Flameshot-15.0.0-win64.msi.sha256sum",
+          "size_bytes": 93,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi.sha256sum"
+        },
+        {
+          "name": "flameshot-15.0.0-win64.zip.sha256sum",
+          "size_bytes": 93,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-15.0.0-win64.zip.sha256sum"
+        },
+        {
+          "name": "Flameshot-15.0.0.x86_64.AppImage.sha256sum",
+          "size_bytes": 99,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0.x86_64.AppImage.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-amd64.zip.sha256sum",
+          "size_bytes": 126,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-debian-13-amd64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-arm64.zip.sha256sum",
+          "size_bytes": 126,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-debian-13-arm64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-armhf.zip.sha256sum",
+          "size_bytes": 126,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-debian-13-armhf.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-fedora-43-x86_64.zip.sha256sum",
+          "size_bytes": 127,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-fedora-43-x86_64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-fedora-44-x86_64.zip.sha256sum",
+          "size_bytes": 127,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-fedora-44-x86_64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-flatpak-x86_64.zip.sha256sum",
+          "size_bytes": 125,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-flatpak-x86_64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-snap-x86_64.zip.sha256sum",
+          "size_bytes": 122,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-snap-x86_64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-24.04-amd64.zip.sha256sum",
+          "size_bytes": 129,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-ubuntu-24.04-amd64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-24.04-arm64.zip.sha256sum",
+          "size_bytes": 129,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-ubuntu-24.04-arm64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-amd64.zip.sha256sum",
+          "size_bytes": 129,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-ubuntu-26.04-amd64.zip.sha256sum"
+        },
+        {
+          "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip.sha256sum",
+          "size_bytes": 129,
+          "download_url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip.sha256sum"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "godot",
+      "tier": "C",
+      "repo": "godotengine/godot",
+      "name": "Godot",
+      "summary": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "homepage": "https://godotengine.org",
+      "repo_url": "https://github.com/godotengine/godot",
+      "category": "design",
+      "note": "Open-source 2D and 3D game engine.",
+      "stars": 122771,
+      "licence_spdx": "MIT",
+      "archived": false,
+      "release_tag": "4.8-stable",
+      "release_url": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
+      "last_release": "2026-12-10",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "Godot_v4.8-stable_linux.arm32.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 59895412,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm32.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_linux.arm64.zip",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 63653579,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_linux.x86_32.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 63241332,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_32.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_linux.x86_64.zip",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 66987858,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_linux_arm32.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 90478655,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_arm32.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_linux_arm64.zip",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 94224073,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_arm64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_linux_x86_32.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 93817013,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_32.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_linux_x86_64.zip",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 97603374,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_linux_x86_64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_macos.arm64.zip",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 66346009,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.arm64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_macos.x86_64.zip",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 73182159,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_macos.arm64.zip",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 96933994,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_macos.arm64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_macos.x86_64.zip",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 103811649,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_macos.x86_64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_win32.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 103869795,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_win32.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_win64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 101294273,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_win64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_mono_windows_arm64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 101748950,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_windows_arm64.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_win32.exe.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 72551845,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win32.exe.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_win64.exe.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 70001334,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip"
+        },
+        {
+          "name": "Godot_v4.8-stable_windows_arm64.exe.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 70380193,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "godot-4.8-stable.tar.xz.sha256",
+          "size_bytes": 90,
+          "download_url": "https://github.com/godotengine/godot/releases/download/4.8-stable/godot-4.8-stable.tar.xz.sha256"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "handbrake",
+      "tier": "C",
+      "repo": "HandBrake/HandBrake",
+      "name": "HandBrake",
+      "summary": "HandBrake's development repository",
+      "homepage": "https://handbrake.fr",
+      "repo_url": "https://github.com/HandBrake/HandBrake",
+      "category": "media",
+      "note": "Open-source video transcoder.",
+      "stars": 25547,
+      "archived": false,
+      "release_tag": "1.12.0",
+      "release_url": "https://github.com/HandBrake/HandBrake/releases/tag/1.12.0",
+      "last_release": "2026-12-20",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "assets": [
+        {
+          "name": "HandBrake-1.12.0.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 51164193,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0.dmg"
+        },
+        {
+          "name": "HandBrakeCLI-1.12.0.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 39832949,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0.dmg"
+        },
+        {
+          "name": "HandBrake-1.12.0-arm64-Win_GUI.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 19820264,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.exe"
+        },
+        {
+          "name": "HandBrake-1.12.0-x86_64-Win_GUI.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 26790128,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe"
+        },
+        {
+          "name": "HandBrake-1.12.0-arm64-Win_GUI.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 28963737,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.zip"
+        },
+        {
+          "name": "HandBrake-1.12.0-x86_64-Win_GUI.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 36891345,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.zip"
+        },
+        {
+          "name": "HandBrakeCLI-1.12.0-win-aarch64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 20443202,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0-win-aarch64.zip"
+        },
+        {
+          "name": "HandBrakeCLI-1.12.0-win-x86_64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 27263814,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0-win-x86_64.zip"
+        },
+        {
+          "name": "LibHB-1.12.0-win-aarch64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 20721765,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/LibHB-1.12.0-win-aarch64.zip"
+        },
+        {
+          "name": "LibHB-1.12.0-win-x86_64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 27698553,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/LibHB-1.12.0-win-x86_64.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "HandBrake-1.12.0-arm64-Win_GUI.exe.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.exe.sig"
+        },
+        {
+          "name": "HandBrake-1.12.0-arm64-Win_GUI.zip.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-arm64-Win_GUI.zip.sig"
+        },
+        {
+          "name": "HandBrake-1.12.0-source.tar.bz2.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-source.tar.bz2.sig"
+        },
+        {
+          "name": "HandBrake-1.12.0-x86_64-Win_GUI.exe.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe.sig"
+        },
+        {
+          "name": "HandBrake-1.12.0-x86_64-Win_GUI.zip.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.zip.sig"
+        },
+        {
+          "name": "HandBrake-1.12.0-x86_64.flatpak.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64.flatpak.sig"
+        },
+        {
+          "name": "HandBrake-1.12.0.dmg.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0.dmg.sig"
+        },
+        {
+          "name": "HandBrake.Plugin.IntelMediaSDK-1.12.0-x86_64.flatpak.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake.Plugin.IntelMediaSDK-1.12.0-x86_64.flatpak.sig"
+        },
+        {
+          "name": "HandBrakeCLI-1.12.0-win-aarch64.zip.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0-win-aarch64.zip.sig"
+        },
+        {
+          "name": "HandBrakeCLI-1.12.0-win-x86_64.zip.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0-win-x86_64.zip.sig"
+        },
+        {
+          "name": "HandBrakeCLI-1.12.0.dmg.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrakeCLI-1.12.0.dmg.sig"
+        },
+        {
+          "name": "LibHB-1.12.0-win-aarch64.zip.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/LibHB-1.12.0-win-aarch64.zip.sig"
+        },
+        {
+          "name": "LibHB-1.12.0-win-x86_64.zip.sig",
+          "size_bytes": 566,
+          "download_url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/LibHB-1.12.0-win-x86_64.zip.sig"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "helix",
+      "tier": "C",
+      "repo": "helix-editor/helix",
+      "name": "Helix",
+      "summary": "A post-modern modal text editor.",
+      "homepage": "https://helix-editor.com",
+      "repo_url": "https://github.com/helix-editor/helix",
+      "category": "editors",
+      "note": "Post-modern modal text editor.",
+      "stars": 47421,
+      "licence_spdx": "MPL-2.0",
+      "archived": false,
+      "release_tag": "25.07.1",
+      "release_url": "https://github.com/helix-editor/helix/releases/tag/25.07.1",
+      "last_release": "2025-07-18",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "helix-25.07.1-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 24979960,
+          "download_url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64.AppImage"
+        },
+        {
+          "name": "helix_25.7.1-1_amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 16947844,
+          "download_url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix_25.7.1-1_amd64.deb"
+        },
+        {
+          "name": "helix-25.07.1-x86_64-windows.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 28550028,
+          "download_url": "https://github.com/helix-editor/helix/releases/download/25.07.1/helix-25.07.1-x86_64-windows.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "joplin",
+      "tier": "C",
+      "repo": "laurent22/joplin",
+      "name": "Joplin",
+      "summary": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+      "homepage": "https://joplinapp.org",
+      "repo_url": "https://github.com/laurent22/joplin",
+      "category": "notes",
+      "note": "Open-source note-taking and to-do app.",
+      "stars": 57809,
+      "archived": false,
+      "release_tag": "v3.7.27",
+      "release_url": "https://github.com/laurent22/joplin/releases/tag/v3.7.27",
+      "last_release": "2026-12-20",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "Joplin-3.7.27.AppImage",
+          "platform": "linux",
+          "format": "AppImage",
+          "size_bytes": 207403448,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.AppImage"
+        },
+        {
+          "name": "Joplin-3.7.27.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 167774980,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.deb"
+        },
+        {
+          "name": "Joplin-3.7.27-arm64.DMG",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 212073622,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.DMG"
+        },
+        {
+          "name": "Joplin-3.7.27.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 209112357,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.dmg"
+        },
+        {
+          "name": "Joplin-3.7.27-arm64.pkg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "pkg",
+          "size_bytes": 211735629,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.pkg"
+        },
+        {
+          "name": "Joplin-3.7.27.pkg",
+          "platform": "macos",
+          "format": "pkg",
+          "size_bytes": 208926355,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.pkg"
+        },
+        {
+          "name": "Joplin-3.7.27-mac.zip",
+          "platform": "macos",
+          "format": "zip",
+          "size_bytes": 200832003,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-mac.zip"
+        },
+        {
+          "name": "Joplin-Setup-3.7.27.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 368936880,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe"
+        },
+        {
+          "name": "JoplinPortable.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 368708224,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/JoplinPortable.exe"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "Joplin-3.7.27.AppImage.sha512",
+          "size_bytes": 128,
+          "download_url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.AppImage.sha512"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "keepassxc",
+      "tier": "C",
+      "repo": "keepassxreboot/keepassxc",
+      "name": "KeePassXC",
+      "summary": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
+      "homepage": "https://keepassxc.org/",
+      "repo_url": "https://github.com/keepassxreboot/keepassxc",
+      "category": "security",
+      "note": "Cross-platform KeePass password manager.",
+      "stars": 30847,
+      "archived": false,
+      "release_tag": "2.8.0",
+      "release_url": "https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0",
+      "last_release": "2026-10-21",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 51272200,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 52062712,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 51268104,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 52062712,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-arm64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 47786914,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 49791713,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg"
+        },
+        {
+          "name": "KeePassXC-2.8.0-arm64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 47298038,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-arm64.dmg"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 49264037,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.dmg"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.msi",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "msi",
+          "size_bytes": 58859520,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "size_bytes": 69419008,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage.sig",
+          "size_bytes": 525,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-aarch64.AppImage.zsync.sig",
+          "size_bytes": 525,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-aarch64.AppImage.zsync.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-arm64.dmg.sig",
+          "size_bytes": 525,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage.sig",
+          "size_bytes": 525,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.AppImage.zsync.sig",
+          "size_bytes": 525,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage.zsync.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-1-x86_64.dmg.sig",
+          "size_bytes": 525,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage.sig",
+          "size_bytes": 488,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-aarch64.AppImage.zsync.sig",
+          "size_bytes": 488,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-aarch64.AppImage.zsync.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-arm64.dmg.sig",
+          "size_bytes": 488,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-arm64.dmg.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.msi.sig",
+          "size_bytes": 537,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-ARM64.zip.sig",
+          "size_bytes": 537,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.zip.sig"
+        },
+        {
+          "name": "keepassxc-2.8.0-src.tar.xz.sig",
+          "size_bytes": 488,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/keepassxc-2.8.0-src.tar.xz.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.msi.sig",
+          "size_bytes": 537,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x64.zip.sig",
+          "size_bytes": 537,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.zip.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage.sig",
+          "size_bytes": 488,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.AppImage.zsync.sig",
+          "size_bytes": 488,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage.zsync.sig"
+        },
+        {
+          "name": "KeePassXC-2.8.0-x86_64.dmg.sig",
+          "size_bytes": 488,
+          "download_url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.dmg.sig"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "lapce",
+      "tier": "C",
+      "repo": "lapce/lapce",
+      "name": "Lapce",
+      "summary": "Lightning-fast and Powerful Code Editor written in Rust",
+      "homepage": "https://lap.dev/lapce/",
+      "repo_url": "https://github.com/lapce/lapce",
+      "category": "editors",
+      "note": "Fast open-source code editor in Rust.",
+      "stars": 39280,
+      "licence_spdx": "Apache-2.0",
+      "archived": false,
+      "release_tag": "v0.4.6",
+      "release_url": "https://github.com/lapce/lapce/releases/tag/v0.4.6",
+      "last_release": "2026-01-21",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "lapce.debian.bookworm.amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 15400652,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.debian.bookworm.amd64.deb"
+        },
+        {
+          "name": "lapce.debian.bookworm.arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 13773344,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.debian.bookworm.arm64.deb"
+        },
+        {
+          "name": "lapce.debian.bullseye.amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 15410820,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.debian.bullseye.amd64.deb"
+        },
+        {
+          "name": "lapce.debian.bullseye.arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 13602888,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.debian.bullseye.arm64.deb"
+        },
+        {
+          "name": "lapce.ubuntu.jammy.amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 16622812,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.ubuntu.jammy.amd64.deb"
+        },
+        {
+          "name": "lapce.ubuntu.jammy.arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 16043982,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.ubuntu.jammy.arm64.deb"
+        },
+        {
+          "name": "lapce.ubuntu.noble.amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 16554460,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.ubuntu.noble.amd64.deb"
+        },
+        {
+          "name": "lapce.ubuntu.noble.arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 16077440,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.ubuntu.noble.arm64.deb"
+        },
+        {
+          "name": "lapce.ubuntu.plucky.amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 16482964,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.ubuntu.plucky.amd64.deb"
+        },
+        {
+          "name": "lapce.ubuntu.plucky.arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 15960384,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce.ubuntu.plucky.arm64.deb"
+        },
+        {
+          "name": "lapce-0.4.6-1.fedora41.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 16979411,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce-0.4.6-1.fedora41.x86_64.rpm"
+        },
+        {
+          "name": "lapce-0.4.6-1.fedora42.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 16995639,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce-0.4.6-1.fedora42.x86_64.rpm"
+        },
+        {
+          "name": "lapce-linux-amd64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 23516158,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce-linux-amd64.tar.gz"
+        },
+        {
+          "name": "lapce-linux-arm64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 22702829,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/lapce-linux-arm64.tar.gz"
+        },
+        {
+          "name": "Lapce-macos.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 45483653,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/Lapce-macos.dmg"
+        },
+        {
+          "name": "Lapce-windows.msi",
+          "platform": "windows",
+          "format": "msi",
+          "size_bytes": 20393984,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/Lapce-windows.msi"
+        },
+        {
+          "name": "Lapce-windows-portable.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 19695035,
+          "download_url": "https://github.com/lapce/lapce/releases/download/v0.4.6/Lapce-windows-portable.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "lazygit",
+      "tier": "C",
+      "repo": "jesseduffield/lazygit",
+      "name": "lazygit",
+      "summary": "simple terminal UI for git commands",
+      "repo_url": "https://github.com/jesseduffield/lazygit",
+      "category": "dev-tools",
+      "note": "Terminal UI for Git commands.",
+      "stars": 84685,
+      "licence_spdx": "MIT",
+      "archived": false,
+      "release_tag": "v0.68.0",
+      "release_url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.68.0",
+      "last_release": "2026-12-12",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "lazygit_0.68.0_freebsd_32-bit.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 7516205,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_freebsd_32-bit.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_freebsd_arm64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 7120991,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_freebsd_arm64.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_freebsd_armv6.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 7505625,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_freebsd_armv6.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_freebsd_x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 7884594,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_freebsd_x86_64.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_linux_32-bit.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 7562342,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_32-bit.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_linux_arm64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 7155634,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_linux_armv6.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 7537990,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_armv6.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_linux_x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 7922088,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_darwin_arm64.tar.gz",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 7460940,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_darwin_x86_64.tar.gz",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 8060951,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz"
+        },
+        {
+          "name": "lazygit_0.68.0_windows_32-bit.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 7899829,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_32-bit.zip"
+        },
+        {
+          "name": "lazygit_0.68.0_windows_arm64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 7270710,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_arm64.zip"
+        },
+        {
+          "name": "lazygit_0.68.0_windows_x86_64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 8167824,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "checksums.txt",
+          "size_bytes": 1314,
+          "download_url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/checksums.txt"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "localsend",
+      "tier": "C",
+      "repo": "localsend/localsend",
+      "name": "LocalSend",
+      "summary": "An open-source cross-platform alternative to AirDrop",
+      "homepage": "https://localsend.org",
+      "repo_url": "https://github.com/localsend/localsend",
+      "category": "utilities",
+      "note": "Cross-platform local network file sharing app.",
+      "stars": 106184,
+      "licence_spdx": "Apache-2.0",
+      "archived": false,
+      "release_tag": "v1.19.1",
+      "release_url": "https://github.com/localsend/localsend/releases/tag/v1.19.1",
+      "last_release": "2026-12-12",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "LocalSend-1.19.1-linux-x86-64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 61809856,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.AppImage"
+        },
+        {
+          "name": "LocalSend-1.19.1-linux-arm-64.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 24645086,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-arm-64.deb"
+        },
+        {
+          "name": "LocalSend-1.19.1-linux-x86-64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 24667436,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.deb"
+        },
+        {
+          "name": "LocalSend-1.19.1-linux-x86-64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 18208976,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.rpm"
+        },
+        {
+          "name": "LocalSend-1.19.1-linux-arm-64.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 32320770,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-arm-64.tar.gz"
+        },
+        {
+          "name": "LocalSend-1.19.1-linux-x86-64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 31997726,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.tar.gz"
+        },
+        {
+          "name": "LocalSend-CLI-1.19.1-linux-arm-64-musl.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 4732513,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-linux-arm-64-musl.tar.gz"
+        },
+        {
+          "name": "LocalSend-CLI-1.19.1-linux-arm-64.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 4671158,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-linux-arm-64.tar.gz"
+        },
+        {
+          "name": "LocalSend-CLI-1.19.1-linux-x86-64-musl.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 4830239,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-linux-x86-64-musl.tar.gz"
+        },
+        {
+          "name": "LocalSend-CLI-1.19.1-linux-x86-64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 4790362,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-linux-x86-64.tar.gz"
+        },
+        {
+          "name": "LocalSend-1.19.1.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 52946666,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1.dmg"
+        },
+        {
+          "name": "LocalSend-CLI-1.19.1-macos-arm-64.tar.gz",
+          "platform": "macos",
+          "format": "tar.gz",
+          "size_bytes": 4149129,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-macos-arm-64.tar.gz"
+        },
+        {
+          "name": "LocalSend-CLI-1.19.1-macos-x86-64.tar.gz",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 4436217,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-macos-x86-64.tar.gz"
+        },
+        {
+          "name": "LocalSend-1.19.1-windows-x86-64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 19942288,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe"
+        },
+        {
+          "name": "LocalSend-CLI-1.19.1-windows-arm-64.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 8377568,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-arm-64.exe"
+        },
+        {
+          "name": "LocalSend-CLI-1.19.1-windows-x86-64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 9809640,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-x86-64.exe"
+        },
+        {
+          "name": "LocalSend-1.19.1-windows-arm-64.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 24574486,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-arm-64.zip"
+        },
+        {
+          "name": "LocalSend-1.19.1-windows-x86-64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 26125828,
+          "download_url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "logseq",
+      "tier": "C",
+      "repo": "logseq/logseq",
+      "name": "Logseq",
+      "summary": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
+      "homepage": "https://logseq.com",
+      "repo_url": "https://github.com/logseq/logseq",
+      "category": "notes",
+      "note": "Privacy-first local-first knowledge base.",
+      "stars": 46058,
+      "licence_spdx": "AGPL-3.0",
+      "archived": false,
+      "release_tag": "2.0.4",
+      "release_url": "https://github.com/logseq/logseq/releases/tag/2.0.4",
+      "last_release": "2026-12-04",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "Logseq-linux-arm64-2.0.4.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 182756396,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-arm64-2.0.4.AppImage"
+        },
+        {
+          "name": "Logseq-linux-x86_64-2.0.4.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 182306797,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.AppImage"
+        },
+        {
+          "name": "Logseq-linux-arm64-2.0.4.zip",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 186701527,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-arm64-2.0.4.zip"
+        },
+        {
+          "name": "Logseq-linux-x86_64-2.0.4.zip",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 185556632,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.zip"
+        },
+        {
+          "name": "Logseq-darwin-arm64-2.0.4.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 181463206,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.dmg"
+        },
+        {
+          "name": "Logseq-darwin-x64-2.0.4.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 173678984,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.dmg"
+        },
+        {
+          "name": "Logseq-darwin-arm64-2.0.4.zip",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 175449937,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.zip"
+        },
+        {
+          "name": "Logseq-darwin-x64-2.0.4.zip",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 167869591,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.zip"
+        },
+        {
+          "name": "Logseq-win-arm64-2.0.4-nsis.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 151987768,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-arm64-2.0.4-nsis.exe"
+        },
+        {
+          "name": "Logseq-win-x64-2.0.4-nsis.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 156858056,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4-nsis.exe"
+        },
+        {
+          "name": "Logseq-win-arm64-2.0.4.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 199992671,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-arm64-2.0.4.zip"
+        },
+        {
+          "name": "Logseq-win-x64-2.0.4.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 201414794,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size_bytes": 1958,
+          "download_url": "https://github.com/logseq/logseq/releases/download/2.0.4/SHA256SUMS.txt"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "obs-studio",
+      "tier": "C",
+      "repo": "obsproject/obs-studio",
+      "name": "OBS Studio",
+      "summary": "OBS Studio - Free and open source software for live streaming and screen recording",
+      "homepage": "https://obsproject.com",
+      "repo_url": "https://github.com/obsproject/obs-studio",
+      "category": "media",
+      "note": "Live streaming and screen recording software.",
+      "stars": 81661,
+      "licence_spdx": "GPL-2.0",
+      "archived": false,
+      "release_tag": "33.0.3",
+      "release_url": "https://github.com/obsproject/obs-studio/releases/tag/33.0.3",
+      "last_release": "2026-11-22",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 159285850,
+          "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb"
+        },
+        {
+          "name": "OBS-Studio-33.0.3-macOS-Apple.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 209590030,
+          "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Apple.dmg"
+        },
+        {
+          "name": "OBS-Studio-33.0.3-macOS-Intel.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 221815078,
+          "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-macOS-Intel.dmg"
+        },
+        {
+          "name": "OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 193809816,
+          "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe"
+        },
+        {
+          "name": "OBS-Studio-33.0.3-Windows-arm64-PDBs.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 59936488,
+          "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64-PDBs.zip"
+        },
+        {
+          "name": "OBS-Studio-33.0.3-Windows-arm64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 210119591,
+          "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip"
+        },
+        {
+          "name": "OBS-Studio-33.0.3-Windows-x64-PDBs.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 64725662,
+          "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-PDBs.zip"
+        },
+        {
+          "name": "OBS-Studio-33.0.3-Windows-x64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 235774237,
+          "download_url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "powertoys",
+      "tier": "C",
+      "repo": "microsoft/PowerToys",
+      "name": "PowerToys",
+      "summary": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "repo_url": "https://github.com/microsoft/PowerToys",
+      "category": "utilities",
+      "note": "Windows system utilities suite.",
+      "stars": 142933,
+      "licence_spdx": "MIT",
+      "archived": false,
+      "release_tag": "v0.103.3551",
+      "release_url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551",
+      "last_release": "2026-12-22",
+      "platforms": [
+        "windows"
+      ],
+      "assets": [
+        {
+          "name": "PowerToysSetup-0.103.3551.0-arm64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 309326536,
+          "download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-arm64.exe"
+        },
+        {
+          "name": "PowerToysSetup-0.103.3551.0-x64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 315738496,
+          "download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysSetup-0.103.3551.0-x64.exe"
+        },
+        {
+          "name": "PowerToysUserSetup-0.103.3551.0-arm64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 309280656,
+          "download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-arm64.exe"
+        },
+        {
+          "name": "PowerToysUserSetup-0.103.3551.0-x64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 315693640,
+          "download_url": "https://github.com/microsoft/PowerToys/releases/download/v0.103.3551/PowerToysUserSetup-0.103.3551.0-x64.exe"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "qbittorrent",
+      "tier": "C",
+      "repo": "qbittorrent/qBittorrent",
+      "name": "qBittorrent",
+      "summary": "qBittorrent BitTorrent client",
+      "homepage": "https://www.qbittorrent.org",
+      "repo_url": "https://github.com/qbittorrent/qBittorrent",
+      "category": "utilities",
+      "note": "Open-source BitTorrent desktop client.",
+      "stars": 43040,
+      "archived": false,
+      "release_tag": "release-5.3.2",
+      "release_url": "https://github.com/qbittorrent/qBittorrent/releases/tag/release-5.3.2",
+      "last_release": "2026-12-24",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "qbittorrent-5.3.2_lt12_x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 109169144,
+          "download_url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent-5.3.2_lt12_x86_64.AppImage"
+        },
+        {
+          "name": "qbittorrent-5.3.2_x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 110655992,
+          "download_url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent-5.3.2_x86_64.AppImage"
+        },
+        {
+          "name": "qbittorrent_5.3.2_lt12_x64_setup.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 43725242,
+          "download_url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_lt12_x64_setup.exe"
+        },
+        {
+          "name": "qbittorrent_5.3.2_x64_setup.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 50744180,
+          "download_url": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.2/qbittorrent_5.3.2_x64_setup.exe"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "rclone",
+      "tier": "C",
+      "repo": "rclone/rclone",
+      "name": "rclone",
+      "summary": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "homepage": "https://rclone.org",
+      "repo_url": "https://github.com/rclone/rclone",
+      "category": "utilities",
+      "note": "Cloud storage synchronization command-line tool.",
+      "stars": 61941,
+      "licence_spdx": "MIT",
+      "archived": false,
+      "release_tag": "v1.76.1",
+      "release_url": "https://github.com/rclone/rclone/releases/tag/v1.76.1",
+      "last_release": "2026-12-09",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "rclone-v1.76.1-linux-386.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 30572536,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-386.deb"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 32225940,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.deb"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm-v6.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 30537166,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v6.deb"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm-v7.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 30501054,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v7.deb"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 30559258,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm.deb"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 29362710,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.deb"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-mips.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 28543648,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mips.deb"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-mipsle.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 28481210,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mipsle.deb"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-386.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 31463711,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-386.rpm"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-amd64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 33213857,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.rpm"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm-v6.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 31403437,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v6.rpm"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm-v7.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 31337807,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v7.rpm"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 31426213,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm.rpm"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm64.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 30205131,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.rpm"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-mips.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 29784218,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mips.rpm"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-mipsle.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 29343460,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mipsle.rpm"
+        },
+        {
+          "name": "rclone-v1.76.1-freebsd-386.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 29720689,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-386.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-freebsd-amd64.zip",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 31353885,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-amd64.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-freebsd-arm-v6.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 29604025,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm-v6.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-freebsd-arm-v7.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 29577611,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm-v7.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-freebsd-arm.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 29635916,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-freebsd-arm.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-386.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 30116752,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-386.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-amd64.zip",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 31742532,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-amd64.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm-v6.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 29958357,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v6.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm-v7.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 29933483,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm-v7.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 29998179,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-arm64.zip",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 28776577,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-arm64.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-mips.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 28341189,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mips.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-linux-mipsle.zip",
+          "platform": "linux",
+          "format": "zip",
+          "size_bytes": 28139171,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-linux-mipsle.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-osx-amd64.zip",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 35322313,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-amd64.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-osx-arm64.zip",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 32753681,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-osx-arm64.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-windows-386.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 29765219,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-386.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-windows-amd64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 31728496,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip"
+        },
+        {
+          "name": "rclone-v1.76.1-windows-arm64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 28584004,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-arm64.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "SHA256SUMS",
+          "size_bytes": 4797,
+          "download_url": "https://github.com/rclone/rclone/releases/download/v1.76.1/SHA256SUMS"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "rustdesk",
+      "tier": "C",
+      "repo": "rustdesk/rustdesk",
+      "name": "RustDesk",
+      "summary": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "homepage": "https://rustdesk.com",
+      "repo_url": "https://github.com/rustdesk/rustdesk",
+      "category": "utilities",
+      "note": "Open-source remote desktop client.",
+      "stars": 137495,
+      "licence_spdx": "AGPL-3.0",
+      "archived": false,
+      "release_tag": "1.5.5",
+      "release_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+      "last_release": "2026-12-08",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "rustdesk-1.5.5-aarch64.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 85940744,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.AppImage"
+        },
+        {
+          "name": "rustdesk-1.5.5-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 89164280,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.AppImage"
+        },
+        {
+          "name": "rustdesk-1.5.5-aarch64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 23932356,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.deb"
+        },
+        {
+          "name": "rustdesk-1.5.5-armv7-sciter.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 15306560,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-armv7-sciter.deb"
+        },
+        {
+          "name": "rustdesk-1.5.5-riscv64.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 26355964,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-riscv64.deb"
+        },
+        {
+          "name": "rustdesk-1.5.5-x86_64-sciter.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 18456796,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64-sciter.deb"
+        },
+        {
+          "name": "rustdesk-1.5.5-x86_64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 25697372,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.deb"
+        },
+        {
+          "name": "rustdesk-1.5.5-0.aarch64-suse.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 34008918,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0.aarch64-suse.rpm"
+        },
+        {
+          "name": "rustdesk-1.5.5-0.aarch64.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 34008852,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0.aarch64.rpm"
+        },
+        {
+          "name": "rustdesk-1.5.5-0.x86_64-suse.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 34877382,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0.x86_64-suse.rpm"
+        },
+        {
+          "name": "rustdesk-1.5.5-0.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 34877326,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0.x86_64.rpm"
+        },
+        {
+          "name": "rustdesk-1.5.5-aarch64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 31416044,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg"
+        },
+        {
+          "name": "rustdesk-1.5.5-x86_64.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 38140478,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.dmg"
+        },
+        {
+          "name": "rustdesk-1.5.5-aarch64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 24368152,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe"
+        },
+        {
+          "name": "rustdesk-1.5.5-x86_64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 26389016,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe"
+        },
+        {
+          "name": "rustdesk-1.5.5-x86-sciter.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 13773848,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86-sciter.exe"
+        },
+        {
+          "name": "rustdesk-1.5.5-aarch64.msi",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "msi",
+          "size_bytes": 24977408,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.msi"
+        },
+        {
+          "name": "rustdesk-1.5.5-x86_64.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "size_bytes": 26865664,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "rustdesk-update.json.sig",
+          "size_bytes": 174,
+          "download_url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-update.json.sig"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "sharex",
+      "tier": "C",
+      "repo": "ShareX/ShareX",
+      "name": "ShareX",
+      "summary": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
+      "homepage": "https://getsharex.com",
+      "repo_url": "https://github.com/ShareX/ShareX",
+      "category": "utilities",
+      "note": "Windows screen capture and sharing tool.",
+      "stars": 42660,
+      "licence_spdx": "GPL-3.0",
+      "archived": false,
+      "release_tag": "v22.5.0",
+      "release_url": "https://github.com/ShareX/ShareX/releases/tag/v22.5.0",
+      "last_release": "2026-11-26",
+      "platforms": [
+        "windows"
+      ],
+      "assets": [
+        {
+          "name": "ShareX-22.5.0-setup-x64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 168213936,
+          "download_url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "shotcut",
+      "tier": "C",
+      "repo": "mltframework/shotcut",
+      "name": "Shotcut",
+      "summary": "cross-platform (Qt), open-source (GPLv3) video editor",
+      "homepage": "https://www.shotcut.org",
+      "repo_url": "https://github.com/mltframework/shotcut",
+      "category": "media",
+      "note": "Cross-platform open-source video editor.",
+      "stars": 16050,
+      "licence_spdx": "GPL-3.0",
+      "archived": false,
+      "release_tag": "v26.11.15",
+      "release_url": "https://github.com/mltframework/shotcut/releases/tag/v26.11.15",
+      "last_release": "2026-11-16",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "shotcut-linux-x86_64-26.11.15.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 216413376,
+          "download_url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-linux-x86_64-26.11.15.AppImage"
+        },
+        {
+          "name": "shotcut-macos-26.11.15.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 211234714,
+          "download_url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-macos-26.11.15.dmg"
+        },
+        {
+          "name": "shotcut-macos-unsigned-26.11.15.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 299166847,
+          "download_url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-macos-unsigned-26.11.15.dmg"
+        },
+        {
+          "name": "shotcut-win_ARM-26.11.15.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 118927440,
+          "download_url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win_ARM-26.11.15.exe"
+        },
+        {
+          "name": "shotcut-win64-26.11.15.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 142844056,
+          "download_url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe"
+        },
+        {
+          "name": "shotcut-win_ARM-26.11.15.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 158283009,
+          "download_url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win_ARM-26.11.15.zip"
+        },
+        {
+          "name": "shotcut-win64-26.11.15.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 196097953,
+          "download_url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "sha256sums.txt",
+          "size_bytes": 867,
+          "download_url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/sha256sums.txt"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "siyuan",
+      "tier": "C",
+      "repo": "siyuan-note/siyuan",
+      "name": "SiYuan",
+      "summary": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+      "homepage": "https://b3log.org/siyuan",
+      "repo_url": "https://github.com/siyuan-note/siyuan",
+      "category": "notes",
+      "note": "Privacy-first personal knowledge management system.",
+      "stars": 47829,
+      "licence_spdx": "AGPL-3.0",
+      "archived": false,
+      "release_tag": "v3.9.1",
+      "release_url": "https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1",
+      "last_release": "2026-12-24",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "siyuan-3.9.1-linux-arm64.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 288133630,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux-arm64.AppImage"
+        },
+        {
+          "name": "siyuan-3.9.1-linux.AppImage",
+          "platform": "linux",
+          "format": "AppImage",
+          "size_bytes": 290245005,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux.AppImage"
+        },
+        {
+          "name": "siyuan-3.9.1-linux-arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 226754128,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux-arm64.deb"
+        },
+        {
+          "name": "siyuan-3.9.1-linux.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 237902120,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux.deb"
+        },
+        {
+          "name": "siyuan-3.9.1-linux-arm64.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 193038929,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux-arm64.rpm"
+        },
+        {
+          "name": "siyuan-3.9.1-linux.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 203990241,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux.rpm"
+        },
+        {
+          "name": "siyuan-3.9.1-linux-arm64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 284232438,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux-arm64.tar.gz"
+        },
+        {
+          "name": "siyuan-3.9.1-linux.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 286717031,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux.tar.gz"
+        },
+        {
+          "name": "siyuan-3.9.1-mac-arm64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 292438354,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-mac-arm64.dmg"
+        },
+        {
+          "name": "siyuan-3.9.1-mac.dmg",
+          "platform": "macos",
+          "format": "dmg",
+          "size_bytes": 291698078,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-mac.dmg"
+        },
+        {
+          "name": "siyuan-3.9.1-win-arm64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 238585304,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win-arm64.exe"
+        },
+        {
+          "name": "siyuan-3.9.1-win.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 249340896,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-win.exe"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "SHA256SUMS.txt",
+          "size_bytes": 1936,
+          "download_url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/SHA256SUMS.txt"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "syncthing",
+      "tier": "C",
+      "repo": "syncthing/syncthing",
+      "name": "Syncthing",
+      "summary": "Open Source Continuous File Synchronization",
+      "homepage": "https://syncthing.net/",
+      "repo_url": "https://github.com/syncthing/syncthing",
+      "category": "utilities",
+      "note": "Continuous peer-to-peer file synchronization.",
+      "stars": 92110,
+      "licence_spdx": "MPL-2.0",
+      "archived": false,
+      "release_tag": "v2.2.0",
+      "release_url": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
+      "last_release": "2026-12-08",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "syncthing_2.2.0_amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 14373576,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_amd64.deb"
+        },
+        {
+          "name": "syncthing_2.2.0_arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 13191764,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_arm64.deb"
+        },
+        {
+          "name": "syncthing_2.2.0_armel.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 13679244,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armel.deb"
+        },
+        {
+          "name": "syncthing_2.2.0_armhf.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 13679494,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_armhf.deb"
+        },
+        {
+          "name": "syncthing-freebsd-386-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 15143992,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-freebsd-386-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-freebsd-amd64-v2.2.0.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 15805944,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-freebsd-amd64-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-freebsd-arm-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 15033057,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-freebsd-arm-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-freebsd-arm64-v2.2.0.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 14512795,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-freebsd-arm64-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-386-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 13799486,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-386-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-amd64-v2.2.0.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 14369964,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-arm-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 13682333,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-arm64-v2.2.0.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 13157792,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm64-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-loong64-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 13757783,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-loong64-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-mips-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 13464145,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-mips-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-mips64-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 14092235,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-mips64-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-mips64le-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 13773041,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-mips64le-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-mipsle-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 13260249,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-mipsle-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-ppc64le-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 13382314,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-ppc64le-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-riscv64-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 13653520,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-riscv64-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-linux-s390x-v2.2.0.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 14261440,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-s390x-v2.2.0.tar.gz"
+        },
+        {
+          "name": "syncthing-macos-amd64-v2.2.0.zip",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 15246291,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-macos-amd64-v2.2.0.zip"
+        },
+        {
+          "name": "syncthing-macos-arm64-v2.2.0.zip",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 13683397,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-macos-arm64-v2.2.0.zip"
+        },
+        {
+          "name": "syncthing-macos-universal-v2.2.0.zip",
+          "platform": "macos",
+          "arch": "universal",
+          "format": "zip",
+          "size_bytes": 28892994,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-macos-universal-v2.2.0.zip"
+        },
+        {
+          "name": "syncthing-windows-386-v2.2.0.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 14231835,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-386-v2.2.0.zip"
+        },
+        {
+          "name": "syncthing-windows-amd64-v2.2.0.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 14614412,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-amd64-v2.2.0.zip"
+        },
+        {
+          "name": "syncthing-windows-arm64-v2.2.0.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 13219005,
+          "download_url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-arm64-v2.2.0.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "tabby",
+      "tier": "C",
+      "repo": "Eugeny/tabby",
+      "name": "Tabby",
+      "summary": "A terminal for a more modern age",
+      "homepage": "https://tabby.sh",
+      "repo_url": "https://github.com/Eugeny/tabby",
+      "category": "terminals",
+      "note": "Highly configurable terminal and SSH client.",
+      "stars": 75970,
+      "licence_spdx": "MIT",
+      "archived": false,
+      "release_tag": "v1.0.238",
+      "release_url": "https://github.com/Eugeny/tabby/releases/tag/v1.0.238",
+      "last_release": "2026-10-07",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "tabby-1.0.238-linux-arm64.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 169287060,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-arm64.AppImage"
+        },
+        {
+          "name": "tabby-1.0.238-linux-armv7l.AppImage",
+          "platform": "linux",
+          "format": "AppImage",
+          "size_bytes": 165589059,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-armv7l.AppImage"
+        },
+        {
+          "name": "tabby-1.0.238-linux-x64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 168153321,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-x64.AppImage"
+        },
+        {
+          "name": "tabby-1.0.238-linux-arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 125550188,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-arm64.deb"
+        },
+        {
+          "name": "tabby-1.0.238-linux-armv7l.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 128403336,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-armv7l.deb"
+        },
+        {
+          "name": "tabby-1.0.238-linux-x64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 130349456,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-x64.deb"
+        },
+        {
+          "name": "tabby-1.0.238-linux-arm64.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 108328641,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-arm64.rpm"
+        },
+        {
+          "name": "tabby-1.0.238-linux-armv7l.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 112602113,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-armv7l.rpm"
+        },
+        {
+          "name": "tabby-1.0.238-linux-x64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 113337069,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-x64.rpm"
+        },
+        {
+          "name": "tabby-1.0.238-linux-arm64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 159821007,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-arm64.tar.gz"
+        },
+        {
+          "name": "tabby-1.0.238-linux-armv7l.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 158095256,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-armv7l.tar.gz"
+        },
+        {
+          "name": "tabby-1.0.238-linux-x64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 159098403,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-linux-x64.tar.gz"
+        },
+        {
+          "name": "tabby-1.0.238-macos-arm64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 162632008,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-arm64.dmg"
+        },
+        {
+          "name": "tabby-1.0.238-macos-x86_64.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 168689034,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-x86_64.dmg"
+        },
+        {
+          "name": "tabby-1.0.238-macos-arm64.zip",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 157072503,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-arm64.zip"
+        },
+        {
+          "name": "tabby-1.0.238-macos-x86_64.zip",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 163103385,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-x86_64.zip"
+        },
+        {
+          "name": "tabby-1.0.238-setup-arm64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 150590024,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-arm64.exe"
+        },
+        {
+          "name": "tabby-1.0.238-setup-x64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 169744184,
+          "download_url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-setup-x64.exe"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "vscodium",
+      "tier": "C",
+      "repo": "VSCodium/vscodium",
+      "name": "VSCodium",
+      "summary": "binary releases of VS Code without MS branding/telemetry/licensing",
+      "homepage": "https://vscodium.com",
+      "repo_url": "https://github.com/VSCodium/vscodium",
+      "category": "editors",
+      "note": "Telemetry-free binary build of VS Code.",
+      "stars": 34616,
+      "licence_spdx": "MIT",
+      "archived": false,
+      "release_tag": "1.143.17232",
+      "release_url": "https://github.com/VSCodium/vscodium/releases/tag/1.143.17232",
+      "last_release": "2026-10-28",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "VSCodium-1.143.17232-anylinux-aarch64.AppImage",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "AppImage",
+          "size_bytes": 187328893,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-aarch64.AppImage"
+        },
+        {
+          "name": "VSCodium-1.143.17232-anylinux-x86_64.AppImage",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "AppImage",
+          "size_bytes": 194749973,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-x86_64.AppImage"
+        },
+        {
+          "name": "codium_1.143.17232_amd64.deb",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "deb",
+          "size_bytes": 152019492,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium_1.143.17232_amd64.deb"
+        },
+        {
+          "name": "codium_1.143.17232_arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 143171636,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium_1.143.17232_arm64.deb"
+        },
+        {
+          "name": "codium_1.143.17232_ppc64el.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 146305944,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium_1.143.17232_ppc64el.deb"
+        },
+        {
+          "name": "codium-1.143.17232-el8.aarch64.rpm",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "rpm",
+          "size_bytes": 212615137,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium-1.143.17232-el8.aarch64.rpm"
+        },
+        {
+          "name": "codium-1.143.17232-el8.ppc64le.rpm",
+          "platform": "linux",
+          "format": "rpm",
+          "size_bytes": 223903329,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium-1.143.17232-el8.ppc64le.rpm"
+        },
+        {
+          "name": "codium-1.143.17232-el8.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 216178273,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium-1.143.17232-el8.x86_64.rpm"
+        },
+        {
+          "name": "vscodium-cli-linux-arm64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 11536794,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-linux-arm64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-cli-linux-ppc64le-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 10587286,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-linux-ppc64le-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-cli-linux-x64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 12165172,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-linux-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "VSCodium-linux-arm64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 210926588,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-arm64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "VSCodium-linux-loong64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 215872381,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-loong64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "VSCodium-linux-ppc64le-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 222785698,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-ppc64le-1.143.17232.tar.gz"
+        },
+        {
+          "name": "VSCodium-linux-riscv64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 212307189,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-riscv64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "VSCodium-linux-x64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 214776735,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-linux-arm64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 87437958,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-arm64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-linux-armhf-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 86361496,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-armhf-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-linux-loong64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 88016617,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-loong64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-linux-ppc64le-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 90981675,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-ppc64le-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-linux-riscv64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 81641381,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-riscv64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-linux-s390x-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 87196042,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-s390x-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-linux-x64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 89902243,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-linux-arm64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 100314479,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-arm64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-linux-armhf-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 99236398,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-armhf-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-linux-loong64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 100878884,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-loong64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-linux-ppc64le-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 103847588,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-ppc64le-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-linux-riscv64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 94507819,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-riscv64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-linux-s390x-1.143.17232.tar.gz",
+          "platform": "linux",
+          "format": "tar.gz",
+          "size_bytes": 100062616,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-s390x-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-linux-x64-1.143.17232.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 102751725,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "VSCodium.arm64.1.143.17232.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 206610884,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.arm64.1.143.17232.dmg"
+        },
+        {
+          "name": "VSCodium.x64.1.143.17232.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 213871511,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.x64.1.143.17232.dmg"
+        },
+        {
+          "name": "vscodium-cli-darwin-arm64-1.143.17232.tar.gz",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 8956681,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-darwin-arm64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-cli-darwin-x64-1.143.17232.tar.gz",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 9782798,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-darwin-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-darwin-arm64-1.143.17232.tar.gz",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 83653474,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-darwin-arm64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-darwin-x64-1.143.17232.tar.gz",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 85322155,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-darwin-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-darwin-arm64-1.143.17232.tar.gz",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 96507870,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-darwin-arm64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-darwin-x64-1.143.17232.tar.gz",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 98187162,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-darwin-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "VSCodium-darwin-arm64-1.143.17232.zip",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 208196082,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-arm64-1.143.17232.zip"
+        },
+        {
+          "name": "VSCodium-darwin-x64-1.143.17232.zip",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 215768189,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-x64-1.143.17232.zip"
+        },
+        {
+          "name": "VSCodiumSetup-arm64-1.143.17232.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 154985064,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-arm64-1.143.17232.exe"
+        },
+        {
+          "name": "VSCodiumSetup-x64-1.143.17232.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 164378472,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe"
+        },
+        {
+          "name": "VSCodiumUserSetup-arm64-1.143.17232.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 154985408,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-arm64-1.143.17232.exe"
+        },
+        {
+          "name": "VSCodiumUserSetup-x64-1.143.17232.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 164378936,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe"
+        },
+        {
+          "name": "VSCodium-x64-1.143.17232.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "size_bytes": 186118144,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-1.143.17232.msi"
+        },
+        {
+          "name": "VSCodium-x64-updates-disabled-1.143.17232.msi",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "msi",
+          "size_bytes": 186118144,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-updates-disabled-1.143.17232.msi"
+        },
+        {
+          "name": "vscodium-cli-win32-arm64-1.143.17232.tar.gz",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 9270608,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-win32-arm64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-cli-win32-x64-1.143.17232.tar.gz",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 10423535,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-win32-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-web-win32-x64-1.143.17232.tar.gz",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 95599178,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-win32-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "vscodium-reh-win32-x64-1.143.17232.tar.gz",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 82771249,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-win32-x64-1.143.17232.tar.gz"
+        },
+        {
+          "name": "VSCodium-win32-arm64-1.143.17232.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 223765351,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-win32-arm64-1.143.17232.zip"
+        },
+        {
+          "name": "VSCodium-win32-x64-1.143.17232.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 231406156,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-win32-x64-1.143.17232.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "codium_1.143.17232_amd64.deb.sha256",
+          "size_bytes": 95,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium_1.143.17232_amd64.deb.sha256"
+        },
+        {
+          "name": "codium_1.143.17232_arm64.deb.sha256",
+          "size_bytes": 95,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium_1.143.17232_arm64.deb.sha256"
+        },
+        {
+          "name": "codium_1.143.17232_ppc64el.deb.sha256",
+          "size_bytes": 97,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium_1.143.17232_ppc64el.deb.sha256"
+        },
+        {
+          "name": "codium-1.143.17232-el8.aarch64.rpm.sha256",
+          "size_bytes": 101,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium-1.143.17232-el8.aarch64.rpm.sha256"
+        },
+        {
+          "name": "codium-1.143.17232-el8.ppc64le.rpm.sha256",
+          "size_bytes": 101,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium-1.143.17232-el8.ppc64le.rpm.sha256"
+        },
+        {
+          "name": "codium-1.143.17232-el8.x86_64.rpm.sha256",
+          "size_bytes": 100,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium-1.143.17232-el8.x86_64.rpm.sha256"
+        },
+        {
+          "name": "VSCodium-1.143.17232-anylinux-aarch64.AppImage.sha256",
+          "size_bytes": 113,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-aarch64.AppImage.sha256"
+        },
+        {
+          "name": "VSCodium-1.143.17232-anylinux-aarch64.AppImage.zsync.sha256",
+          "size_bytes": 119,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-aarch64.AppImage.zsync.sha256"
+        },
+        {
+          "name": "VSCodium-1.143.17232-anylinux-x86_64.AppImage.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-x86_64.AppImage.sha256"
+        },
+        {
+          "name": "VSCodium-1.143.17232-anylinux-x86_64.AppImage.zsync.sha256",
+          "size_bytes": 118,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-x86_64.AppImage.zsync.sha256"
+        },
+        {
+          "name": "VSCodium-1.143.17232-src.tar.gz.sha256",
+          "size_bytes": 98,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-src.tar.gz.sha256"
+        },
+        {
+          "name": "VSCodium-1.143.17232-src.zip.sha256",
+          "size_bytes": 95,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-src.zip.sha256"
+        },
+        {
+          "name": "vscodium-cli-darwin-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 111,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-darwin-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-cli-darwin-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 109,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-darwin-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-cli-linux-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 110,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-linux-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-cli-linux-ppc64le-1.143.17232.tar.gz.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-linux-ppc64le-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-cli-linux-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 108,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-linux-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-cli-win32-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 110,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-win32-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-cli-win32-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 108,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-cli-win32-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "VSCodium-darwin-arm64-1.143.17232.zip.sha256",
+          "size_bytes": 104,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-arm64-1.143.17232.zip.sha256"
+        },
+        {
+          "name": "VSCodium-darwin-x64-1.143.17232.zip.sha256",
+          "size_bytes": 102,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-x64-1.143.17232.zip.sha256"
+        },
+        {
+          "name": "VSCodium-linux-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 106,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "VSCodium-linux-loong64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 108,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-loong64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "VSCodium-linux-ppc64le-1.143.17232.tar.gz.sha256",
+          "size_bytes": 108,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-ppc64le-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "VSCodium-linux-riscv64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 108,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-riscv64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "VSCodium-linux-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 104,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-alpine-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 111,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-alpine-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-alpine-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 109,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-alpine-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-darwin-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 111,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-darwin-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-darwin-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 109,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-darwin-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-linux-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 110,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-linux-armhf-1.143.17232.tar.gz.sha256",
+          "size_bytes": 110,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-armhf-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-linux-loong64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-loong64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-linux-ppc64le-1.143.17232.tar.gz.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-ppc64le-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-linux-riscv64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-riscv64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-linux-s390x-1.143.17232.tar.gz.sha256",
+          "size_bytes": 110,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-s390x-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-linux-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 108,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-alpine-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 115,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-alpine-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-alpine-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 113,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-alpine-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-darwin-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 115,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-darwin-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-darwin-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 113,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-darwin-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-linux-arm64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 114,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-arm64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-linux-armhf-1.143.17232.tar.gz.sha256",
+          "size_bytes": 114,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-armhf-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-linux-loong64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 116,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-loong64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-linux-ppc64le-1.143.17232.tar.gz.sha256",
+          "size_bytes": 116,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-ppc64le-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-linux-riscv64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 116,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-riscv64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-linux-s390x-1.143.17232.tar.gz.sha256",
+          "size_bytes": 114,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-s390x-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-linux-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-web-win32-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-win32-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "vscodium-reh-win32-x64-1.143.17232.tar.gz.sha256",
+          "size_bytes": 108,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-win32-x64-1.143.17232.tar.gz.sha256"
+        },
+        {
+          "name": "VSCodium-win32-arm64-1.143.17232.zip.sha256",
+          "size_bytes": 103,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-win32-arm64-1.143.17232.zip.sha256"
+        },
+        {
+          "name": "VSCodium-win32-x64-1.143.17232.zip.sha256",
+          "size_bytes": 101,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-win32-x64-1.143.17232.zip.sha256"
+        },
+        {
+          "name": "VSCodium-x64-1.143.17232.msi.sha256",
+          "size_bytes": 95,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-1.143.17232.msi.sha256"
+        },
+        {
+          "name": "VSCodium-x64-updates-disabled-1.143.17232.msi.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-updates-disabled-1.143.17232.msi.sha256"
+        },
+        {
+          "name": "VSCodium.arm64.1.143.17232.dmg.sha256",
+          "size_bytes": 97,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.arm64.1.143.17232.dmg.sha256"
+        },
+        {
+          "name": "VSCodium.x64.1.143.17232.dmg.sha256",
+          "size_bytes": 95,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.x64.1.143.17232.dmg.sha256"
+        },
+        {
+          "name": "VSCodiumSetup-arm64-1.143.17232.exe.sha256",
+          "size_bytes": 102,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-arm64-1.143.17232.exe.sha256"
+        },
+        {
+          "name": "VSCodiumSetup-x64-1.143.17232.exe.sha256",
+          "size_bytes": 100,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumSetup-x64-1.143.17232.exe.sha256"
+        },
+        {
+          "name": "VSCodiumUserSetup-arm64-1.143.17232.exe.sha256",
+          "size_bytes": 106,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-arm64-1.143.17232.exe.sha256"
+        },
+        {
+          "name": "VSCodiumUserSetup-x64-1.143.17232.exe.sha256",
+          "size_bytes": 104,
+          "download_url": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe.sha256"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "wezterm",
+      "tier": "C",
+      "repo": "wezterm/wezterm",
+      "name": "WezTerm",
+      "summary": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
+      "homepage": "https://wezterm.org/",
+      "repo_url": "https://github.com/wezterm/wezterm",
+      "category": "terminals",
+      "note": "GPU-accelerated cross-platform terminal emulator.",
+      "stars": 30075,
+      "archived": false,
+      "release_tag": "20240203-110809-5046fc22",
+      "release_url": "https://github.com/wezterm/wezterm/releases/tag/20240203-110809-5046fc22",
+      "last_release": "2024-02-03",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage",
+          "platform": "linux",
+          "format": "AppImage",
+          "size_bytes": 49505472,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian10.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 30526688,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian10.deb"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian11.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 30639140,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian11.deb"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian12.arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 28477484,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.arm64.deb"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian12.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 30714456,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.deb"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Ubuntu20.04.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 30703868,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu20.04.deb"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Ubuntu22.04.arm64.deb",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "deb",
+          "size_bytes": 33303026,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.arm64.deb"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Ubuntu22.04.deb",
+          "platform": "linux",
+          "format": "deb",
+          "size_bytes": 34300188,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.deb"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.centos8.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 34561128,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.centos8.x86_64.rpm"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.centos9.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 33867680,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.centos9.x86_64.rpm"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.fedora37.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 34102597,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora37.x86_64.rpm"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.fedora38.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 34185663,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora38.x86_64.rpm"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.fedora39.x86_64.rpm",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "rpm",
+          "size_bytes": 34179903,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora39.x86_64.rpm"
+        },
+        {
+          "name": "WezTerm-macos-20240203-110809-5046fc22.zip",
+          "platform": "macos",
+          "format": "zip",
+          "size_bytes": 102967427,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip"
+        },
+        {
+          "name": "WezTerm-20240203-110809-5046fc22-setup.exe",
+          "platform": "windows",
+          "format": "exe",
+          "size_bytes": 42321770,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-setup.exe"
+        },
+        {
+          "name": "WezTerm-windows-20240203-110809-5046fc22.zip",
+          "platform": "windows",
+          "format": "zip",
+          "size_bytes": 66162319,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-windows-20240203-110809-5046fc22.zip"
+        }
+      ],
+      "checksum_assets": [
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.centos8.x86_64.rpm.sha256",
+          "size_bytes": 120,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.centos8.x86_64.rpm.sha256"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.centos9.x86_64.rpm.sha256",
+          "size_bytes": 120,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.centos9.x86_64.rpm.sha256"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.fedora37.x86_64.rpm.sha256",
+          "size_bytes": 121,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora37.x86_64.rpm.sha256"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.fedora38.x86_64.rpm.sha256",
+          "size_bytes": 121,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora38.x86_64.rpm.sha256"
+        },
+        {
+          "name": "wezterm-20240203_110809_5046fc22-1.fedora39.x86_64.rpm.sha256",
+          "size_bytes": 121,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203_110809_5046fc22-1.fedora39.x86_64.rpm.sha256"
+        },
+        {
+          "name": "WezTerm-20240203-110809-5046fc22-setup.exe.sha256",
+          "size_bytes": 109,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-setup.exe.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22-src.tar.gz.sha256",
+          "size_bytes": 110,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22-src.tar.gz.sha256"
+        },
+        {
+          "name": "WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage.sha256",
+          "size_bytes": 120,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage.sha256"
+        },
+        {
+          "name": "WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage.zsync.sha256",
+          "size_bytes": 126,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-20240203-110809-5046fc22-Ubuntu20.04.AppImage.zsync.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian10.deb.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian10.deb.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian10.tar.xz.sha256",
+          "size_bytes": 115,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian10.tar.xz.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian11.deb.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian11.deb.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian11.tar.xz.sha256",
+          "size_bytes": 115,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian11.tar.xz.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian12.deb.sha256",
+          "size_bytes": 112,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.deb.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Debian12.tar.xz.sha256",
+          "size_bytes": 115,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Debian12.tar.xz.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Ubuntu20.04.deb.sha256",
+          "size_bytes": 115,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu20.04.deb.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Ubuntu20.04.tar.xz.sha256",
+          "size_bytes": 118,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu20.04.tar.xz.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Ubuntu22.04.deb.sha256",
+          "size_bytes": 115,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.deb.sha256"
+        },
+        {
+          "name": "wezterm-20240203-110809-5046fc22.Ubuntu22.04.tar.xz.sha256",
+          "size_bytes": 118,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/wezterm-20240203-110809-5046fc22.Ubuntu22.04.tar.xz.sha256"
+        },
+        {
+          "name": "WezTerm-macos-20240203-110809-5046fc22.zip.sha256",
+          "size_bytes": 109,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip.sha256"
+        },
+        {
+          "name": "WezTerm-windows-20240203-110809-5046fc22.zip.sha256",
+          "size_bytes": 111,
+          "download_url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-windows-20240203-110809-5046fc22.zip.sha256"
+        }
+      ],
+      "fetched_at": "2026-12-25"
+    },
+    {
+      "id": "zed",
+      "tier": "C",
+      "repo": "zed-industries/zed",
+      "name": "Zed",
+      "summary": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
+      "homepage": "https://zed.dev",
+      "repo_url": "https://github.com/zed-industries/zed",
+      "category": "editors",
+      "note": "High-performance collaborative code editor.",
+      "stars": 97607,
+      "archived": false,
+      "release_tag": "v1.33.0",
+      "release_url": "https://github.com/zed-industries/zed/releases/tag/v1.33.0",
+      "last_release": "2026-12-16",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "assets": [
+        {
+          "name": "zed-linux-aarch64.tar.gz",
+          "platform": "linux",
+          "arch": "arm64",
+          "format": "tar.gz",
+          "size_bytes": 93221672,
+          "download_url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-linux-aarch64.tar.gz"
+        },
+        {
+          "name": "zed-linux-x86_64.tar.gz",
+          "platform": "linux",
+          "arch": "x64",
+          "format": "tar.gz",
+          "size_bytes": 99311926,
+          "download_url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-linux-x86_64.tar.gz"
+        },
+        {
+          "name": "Zed-aarch64.dmg",
+          "platform": "macos",
+          "arch": "arm64",
+          "format": "dmg",
+          "size_bytes": 96082832,
+          "download_url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.dmg"
+        },
+        {
+          "name": "Zed-x86_64.dmg",
+          "platform": "macos",
+          "arch": "x64",
+          "format": "dmg",
+          "size_bytes": 105911144,
+          "download_url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.dmg"
+        },
+        {
+          "name": "Zed-aarch64.exe",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "exe",
+          "size_bytes": 62748832,
+          "download_url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-aarch64.exe"
+        },
+        {
+          "name": "Zed-x86_64.exe",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "exe",
+          "size_bytes": 71222488,
+          "download_url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/Zed-x86_64.exe"
+        },
+        {
+          "name": "zed-remote-server-windows-aarch64.zip",
+          "platform": "windows",
+          "arch": "arm64",
+          "format": "zip",
+          "size_bytes": 38861810,
+          "download_url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-aarch64.zip"
+        },
+        {
+          "name": "zed-remote-server-windows-x86_64.zip",
+          "platform": "windows",
+          "arch": "x64",
+          "format": "zip",
+          "size_bytes": 42687541,
+          "download_url": "https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-remote-server-windows-x86_64.zip"
+        }
+      ],
+      "checksum_assets": [],
+      "fetched_at": "2026-12-25"
+    }
+  ]
+}

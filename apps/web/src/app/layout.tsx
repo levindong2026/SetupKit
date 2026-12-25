@@ -20,6 +20,7 @@ import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { Toaster } from "@/components/ui/toaster";
 import { deriveCatalogCounts, loadCatalog } from "@/lib/catalog";
+import { loadDiscovery } from "@/lib/discovery";
 import "../styles/globals.css";
 
 export const metadata: Metadata = {
@@ -42,7 +43,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     summary: app.summary,
     tier: app.tier,
   }));
-  const validIds = apps.map((app) => app.id);
+  const validIds = [
+    ...apps.map((app) => app.id),
+    ...loadDiscovery().apps.map((app) => `gh:${app.id}`),
+  ];
 
   return (
     <html

@@ -1,0 +1,121 @@
+entries:
+  - repo: localsend/localsend
+    display_name: LocalSend
+    category: utilities
+    note: Cross-platform local network file sharing app.
+  - repo: usebruno/bruno
+    display_name: Bruno
+    category: dev-tools
+    note: Open-source offline-first API client.
+  - repo: rustdesk/rustdesk
+    display_name: RustDesk
+    category: utilities
+    note: Open-source remote desktop client.
+  - repo: bitwarden/clients
+    display_name: Bitwarden Desktop
+    category: security
+    note: Password manager desktop client.
+  - repo: laurent22/joplin
+    display_name: Joplin
+    category: notes
+    note: Open-source note-taking and to-do app.
+  - repo: logseq/logseq
+    display_name: Logseq
+    category: notes
+    note: Privacy-first local-first knowledge base.
+  - repo: zed-industries/zed
+    display_name: Zed
+    category: editors
+    note: High-performance collaborative code editor.
+  - repo: lapce/lapce
+    display_name: Lapce
+    category: editors
+    note: Fast open-source code editor in Rust.
+  - repo: VSCodium/vscodium
+    display_name: VSCodium
+    category: editors
+    note: Telemetry-free binary build of VS Code.
+  - repo: wezterm/wezterm
+    display_name: WezTerm
+    category: terminals
+    note: GPU-accelerated cross-platform terminal emulator.
+  - repo: alacritty/alacritty
+    display_name: Alacritty
+    category: terminals
+    note: Fast OpenGL terminal emulator.
+  - repo: Eugeny/tabby
+    display_name: Tabby
+    category: terminals
+    note: Highly configurable terminal and SSH client.
+  - repo: keepassxreboot/keepassxc
+    display_name: KeePassXC
+    category: security
+    note: Cross-platform KeePass password manager.
+  - repo: syncthing/syncthing
+    display_name: Syncthing
+    category: utilities
+    note: Continuous peer-to-peer file synchronization.
+  - repo: rclone/rclone
+    display_name: rclone
+    category: utilities
+    note: Cloud storage synchronization command-line tool.
+  - repo: HandBrake/HandBrake
+    display_name: HandBrake
+    category: media
+    note: Open-source video transcoder.
+  - repo: audacity/audacity
+    display_name: Audacity
+    category: media
+    note: Open-source multi-track audio editor.
+  - repo: obsproject/obs-studio
+    display_name: OBS Studio
+    category: media
+    note: Live streaming and screen recording software.
+  - repo: mltframework/shotcut
+    display_name: Shotcut
+    category: media
+    note: Cross-platform open-source video editor.
+  - repo: ShareX/ShareX
+    display_name: ShareX
+    category: utilities
+    note: Windows screen capture and sharing tool.
+  - repo: flameshot-org/flameshot
+    display_name: Flameshot
+    category: utilities
+    note: Cross-platform screenshot annotation tool.
+  - repo: godotengine/godot
+    display_name: Godot
+    category: design
+    note: Open-source 2D and 3D game engine.
+  - repo: microsoft/PowerToys
+    display_name: PowerToys
+    category: utilities
+    note: Windows system utilities suite.
+  - repo: dbeaver/dbeaver
+    display_name: DBeaver
+    category: dev-tools
+    note: Universal database client and SQL editor.
+  - repo: jgraph/drawio-desktop
+    display_name: draw.io Desktop
+    category: design
+    note: Offline desktop diagramming app.
+  - repo: AppFlowy-IO/AppFlowy
+    display_name: AppFlowy
+    category: notes
+    note: Open-source workspace and note editor.
+  - repo: siyuan-note/siyuan
+    display_name: SiYuan
+    category: notes
+    note: Privacy-first personal knowledge management system.
+  - repo: helix-editor/helix
+    display_name: Helix
+    category: editors
+    note: Post-modern modal text editor.
+  - repo: jesseduffield/lazygit
+    display_name: lazygit
+    category: dev-tools
+    note: Terminal UI for Git commands.
+  - repo: qbittorrent/qBittorrent
+    display_name: qBittorrent
+    category: utilities
+    note: Open-source BitTorrent desktop client.

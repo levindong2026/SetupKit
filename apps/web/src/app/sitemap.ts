@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { loadCatalog } from "@/lib/catalog";
+import { loadDiscovery } from "@/lib/discovery";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://setupkit.app";
 
@@ -7,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
     "/apps",
+    "/discover",
     "/kit",
     "/trust",
     "/privacy",
@@ -25,5 +27,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...appRoutes];
+  const discoveryRoutes = loadDiscovery().apps.map((app) => ({
+    url: `${SITE_URL}/discover/${app.id}`,
+    changeFrequency: "weekly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticRoutes, ...appRoutes, ...discoveryRoutes];
 }
