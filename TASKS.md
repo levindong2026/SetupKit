@@ -38,7 +38,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
 
 ## Phase 1 — Remake MVP
 
-- [ ] **T6 App shell.** TopBar, PlatformSwitch, Footer, theme
+- [x] **T6 App shell.** (Done 25 Dec 2026 — Header, Footer, ThemeToggle light/dark/system, Ctrl+K Command palette, tool-first home with derived counts, screenshots + keyboard walk passed.) TopBar, PlatformSwitch, Footer, theme
   toggle, routing skeleton, metadata defaults. Verify: screenshots
   desktop/mobile light/dark, keyboard walk, no dead links.
 - [ ] **T7 Catalog grid + filters + search.** AppCard, TierBadge,
