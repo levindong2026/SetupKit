@@ -17,7 +17,7 @@ function resolveCuratedDir(): string {
     path.resolve(process.cwd(), "../../data/curated"),
   ];
   for (const dir of candidates) {
-    if (fs.existsSync(dir)) return dir;
+    if (fs.existsSync(/*turbopackIgnore: true*/ dir)) return dir;
   }
   throw new Error("Could not locate data/curated directory");
 }
@@ -30,7 +30,7 @@ export function loadCatalog(curatedDir?: string): readonly CatalogApp[] {
 
   const dir = curatedDir ?? resolveCuratedDir();
   const files = fs
-    .readdirSync(dir)
+    .readdirSync(/*turbopackIgnore: true*/ dir)
     .filter((f) => f.endsWith(".yaml"))
     .sort();
 
@@ -38,7 +38,10 @@ export function loadCatalog(curatedDir?: string): readonly CatalogApp[] {
   const seen = new Set<string>();
 
   for (const file of files) {
-    const raw = fs.readFileSync(path.join(dir, file), "utf8");
+    const raw = fs.readFileSync(
+      /*turbopackIgnore: true*/ path.join(/*turbopackIgnore: true*/ dir, file),
+      "utf8",
+    );
     const app = parseCatalogYaml(raw);
     if (seen.has(app.id)) {
       throw new Error(`Duplicate catalog app id "${app.id}" in ${file}`);

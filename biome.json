@@ -9,6 +9,7 @@
       "!**/.next",
       "!**/dist",
       "!**/refrence",
+      "!**/apps/web/public/icons",
       "!**/playwright-report",
       "!**/test-results",
       "!**/next-env.d.ts",

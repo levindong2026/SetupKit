@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="iTerm2">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B2B2B"/>
+      <stop offset="1" stop-color="#111"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="10" y="12" width="44" height="40" rx="8" fill="#0B0B0B" stroke="#3A3A3A"/>
+  <circle cx="18" cy="20" r="2" fill="#FF5F57"/>
+  <circle cx="25" cy="20" r="2" fill="#FEBC2E"/>
+  <circle cx="32" cy="20" r="2" fill="#28C840"/>
+  <path d="M20 34l7 5-7 5" fill="none" stroke="#7CFF9A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 44h14" stroke="#7CFF9A" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

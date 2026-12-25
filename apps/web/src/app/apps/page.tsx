@@ -1,39 +1,107 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AppCard } from "@/components/catalog/app-card";
+import {
+  CatalogSidebar,
+  CatalogToolbar,
+} from "@/components/catalog/catalog-controls";
 import { Button } from "@/components/ui/button";
+import {
+  ALL_CATEGORIES,
+  ALL_PRESETS,
+  filterCatalogApps,
+  getLocalIconMap,
+  loadCatalog,
+  parseCatalogFilterParams,
+} from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Catalog — SetupKit",
-  robots: { index: false, follow: false },
+  description:
+    "Browse verified official and open-source apps for Windows, macOS, and Linux.",
 };
 
-export default async function AppsPlaceholderPage({
+export default async function AppsCatalogPage({
   searchParams,
 }: {
-  searchParams: Promise<{ q?: string; platform?: string; preset?: string }>;
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const params = await searchParams;
-  const filterSummary = [
-    params.q ? `Query: "${params.q}"` : null,
-    params.platform ? `Platform: ${params.platform}` : null,
-    params.preset ? `Preset: ${params.preset}` : null,
-  ].filter(Boolean);
+  const rawParams = await searchParams;
+  const params = parseCatalogFilterParams(rawParams);
+  const allApps = loadCatalog();
+  const filtered = filterCatalogApps(allApps, params);
+  const iconMap = getLocalIconMap();
 
   return (
-    <div className="mx-auto flex w-full max-w-4xl flex-col gap-4 px-4 py-12 sm:px-6">
-      <h1 className="text-2xl font-semibold tracking-tight">Catalog</h1>
-      <p className="text-sm text-muted-foreground">
-        Full catalog grid, filters, and Pagefind search arrive in T7.
-      </p>
-      {filterSummary.length > 0 && (
-        <div className="rounded-md border border-border bg-surface p-4 font-mono text-xs text-foreground">
-          {filterSummary.join(" · ")}
+    <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-8 sm:px-6">
+      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-border pb-4">
+        <div>
+          <h1 className="text-2xl font-semibold tracking-tight">Catalog</h1>
+          <p className="mt-1 text-sm text-muted-foreground tabular-nums">
+            Showing {filtered.length} of {allApps.length} curated apps
+            {params.platform !== "all" ? ` on ${params.platform}` : ""}.
+          </p>
         </div>
-      )}
-      <div>
-        <Button asChild variant="outline">
-          <Link href="/">Back to home</Link>
-        </Button>
+        {params.q && (
+          <p className="font-mono text-xs text-muted-foreground">
+            Search: &ldquo;{params.q}&rdquo;
+          </p>
+        )}
+      </header>
+
+      <CatalogToolbar
+        params={params}
+        resultCount={filtered.length}
+        categories={ALL_CATEGORIES}
+        presets={ALL_PRESETS}
+      />
+
+      <div className="flex items-start gap-6">
+        <CatalogSidebar
+          params={params}
+          categories={ALL_CATEGORIES}
+          presets={ALL_PRESETS}
+        />
+
+        <div className="min-w-0 flex-1">
+          {filtered.length === 0 ? (
+            <div className="flex flex-col items-center justify-center gap-3 rounded-lg border border-border bg-surface p-10 text-center">
+              <p className="text-base font-semibold text-foreground">
+                No matching apps found
+              </p>
+              <p className="max-w-md text-sm text-muted-foreground">
+                Try clearing filters or broadening your search. Missing an
+                official app? Request it via a GitHub issue so we can verify its
+                package IDs first.
+              </p>
+              <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
+                <Button asChild variant="outline">
+                  <Link href="/apps">Clear all filters</Link>
+                </Button>
+                <Button asChild>
+                  <a
+                    href="https://github.com/PriyanshuVault/SetupKit/issues/new?template=new-app.yml"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Request an app
+                  </a>
+                </Button>
+              </div>
+            </div>
+          ) : (
+            <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+              {filtered.map((app) => (
+                <AppCard
+                  key={app.id}
+                  app={app}
+                  iconSrc={iconMap.get(app.id)}
+                  platform={params.platform}
+                />
+              ))}
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );

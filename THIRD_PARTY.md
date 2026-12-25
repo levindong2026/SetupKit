@@ -16,6 +16,7 @@ Items not yet copied or installed into the app are marked **planned, not yet inc
 | **class-variance-authority** | Apache-2.0 | Joe Bell | Variant helper (`cva`) |
 | **clsx** | MIT | Luke Edwards | Class concatenation (`cn()`) |
 | **tailwind-merge** | MIT | Dany Castillo | Tailwind class conflict resolution (`cn()`) |
+| **App icons (`apps/web/public/icons/`)** | Vendor / CC0 | Official product homepages/CDNs & [Simple Icons](https://simpleicons.org/) (CC0) | Copied from `refrence/SetupKit/apps/web/public/icons/` (176 files); trademarks belong to respective owners; initial-tile fallback used if missing. |
 
 ## Planned, Not Yet Included
 

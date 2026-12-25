@@ -41,7 +41,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
 - [x] **T6 App shell.** (Done 25 Dec 2026 — Header, Footer, ThemeToggle light/dark/system, Ctrl+K Command palette, tool-first home with derived counts, screenshots + keyboard walk passed.) TopBar, PlatformSwitch, Footer, theme
   toggle, routing skeleton, metadata defaults. Verify: screenshots
   desktop/mobile light/dark, keyboard walk, no dead links.
-- [ ] **T7 Catalog grid + filters + search.** AppCard, TierBadge,
+- [x] **T7 Catalog grid + filters + search.** (Done 25 Dec 2026 — `/apps` SSR grid of 176 apps, 176 local icons zero broken, URL filters/sort, ranked in-memory search, sunset last, Turbopack warnings cleared.) AppCard, TierBadge,
   AppIcon fallback, category/licence/tier filters, sort, Pagefind
   search + synonyms, Cmd+K palette. Verify: search "vscode",
   "photo editor", typo case; filter counts match catalog function.
