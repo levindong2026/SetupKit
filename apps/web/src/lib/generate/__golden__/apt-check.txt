@@ -1,0 +1,55 @@
+{
+  "platform": "linux",
+  "manager": "apt",
+  "mode": "check",
+  "isEmpty": false,
+  "command": "dpkg -s firefox >/dev/null 2>&1 && dpkg -s git >/dev/null 2>&1",
+  "script": {
+    "filename": "setupkit-apt-check.sh",
+    "content": "#!/usr/bin/env sh\n# SetupKit generated script (apt / check)\n# Generated: 2026-12-25\n# Apps (2): firefox, git\n# Review every line before running on your machine.\nset -u\nSUCCEEDED=0\nFAILED=\"\"\n\n# app: firefox\nif dpkg -s firefox >/dev/null 2>&1; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED firefox\"; fi\n\n# app: git\nif dpkg -s git >/dev/null 2>&1; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED git\"; fi\n\necho \"Summary: succeeded=$SUCCEEDED\"\nif [ -n \"$FAILED\" ]; then echo \"Failed:$FAILED\"; exit 1; fi\n"
+  },
+  "manifest": null,
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    },
+    {
+      "id": "docker-desktop",
+      "reason": "wrong-platform",
+      "detail": "Not available on linux"
+    },
+    {
+      "id": "spotify",
+      "reason": "no-manager-option",
+      "detail": "No apt package entry"
+    },
+    {
+      "id": "vscode",
+      "reason": "no-manager-option",
+      "detail": "No apt package entry"
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 2,
+    "excluded": 5,
+    "manual": 1
+  }
+}

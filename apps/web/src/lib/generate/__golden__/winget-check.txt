@@ -1,0 +1,42 @@
+{
+  "platform": "windows",
+  "manager": "winget",
+  "mode": "check",
+  "isEmpty": false,
+  "command": "winget list --id Docker.DockerDesktop --exact ; winget list --id Mozilla.Firefox --exact ; winget list --id Git.Git --exact ; winget list --id Spotify.Spotify --exact ; winget list --id Microsoft.VisualStudioCode --exact",
+  "script": {
+    "filename": "setupkit-winget-check.ps1",
+    "content": "# SetupKit generated script (winget / check)\n# Generated: 2026-12-25\n# Apps (5): docker-desktop, firefox, git, spotify, vscode\n# Review every line before running on your machine.\n# Prerequisite: Requires winget (App Installer from Microsoft Store: https://apps.microsoft.com/detail/9NBLGGH4NNS1). SetupKit never runs remote installers.\n$ErrorActionPreference = 'Continue'\n$Succeeded = 0\n$Failed = @()\n\n# app: docker-desktop\nwinget list --id Docker.DockerDesktop --exact\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'docker-desktop' }\n\n# app: firefox\nwinget list --id Mozilla.Firefox --exact\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'firefox' }\n\n# app: git\nwinget list --id Git.Git --exact\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'git' }\n\n# app: spotify\nwinget list --id Spotify.Spotify --exact\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'spotify' }\n\n# app: vscode\nwinget list --id Microsoft.VisualStudioCode --exact\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'vscode' }\n\nWrite-Host \"Summary: succeeded=$Succeeded failed=$($Failed.Count)\"\nif ($Failed.Count -gt 0) { Write-Host \"Failed: $($Failed -join ', ')\"; exit 1 }\n"
+  },
+  "manifest": null,
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    }
+  ],
+  "warnings": [
+    "Requires winget (App Installer from Microsoft Store: https://apps.microsoft.com/detail/9NBLGGH4NNS1). SetupKit never runs remote installers."
+  ],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 5,
+    "excluded": 2,
+    "manual": 1
+  }
+}

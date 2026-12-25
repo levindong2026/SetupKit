@@ -1,0 +1,55 @@
+{
+  "platform": "linux",
+  "manager": "pacman",
+  "mode": "update",
+  "isEmpty": false,
+  "command": "sudo pacman -S --noconfirm firefox git",
+  "script": {
+    "filename": "setupkit-pacman-update.sh",
+    "content": "#!/usr/bin/env sh\n# SetupKit generated script (pacman / update)\n# Generated: 2026-12-25\n# Apps (2): firefox, git\n# Review every line before running on your machine.\nset -u\nSUCCEEDED=0\nFAILED=\"\"\n\n# app: firefox\nif sudo pacman -S --noconfirm firefox; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED firefox\"; fi\n\n# app: git\nif sudo pacman -S --noconfirm git; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED git\"; fi\n\necho \"Summary: succeeded=$SUCCEEDED\"\nif [ -n \"$FAILED\" ]; then echo \"Failed:$FAILED\"; exit 1; fi\n"
+  },
+  "manifest": null,
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    },
+    {
+      "id": "docker-desktop",
+      "reason": "wrong-platform",
+      "detail": "Not available on linux"
+    },
+    {
+      "id": "spotify",
+      "reason": "no-manager-option",
+      "detail": "No pacman package entry"
+    },
+    {
+      "id": "vscode",
+      "reason": "no-manager-option",
+      "detail": "No pacman package entry"
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 2,
+    "excluded": 5,
+    "manual": 1
+  }
+}

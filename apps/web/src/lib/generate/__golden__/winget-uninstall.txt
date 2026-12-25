@@ -1,0 +1,43 @@
+{
+  "platform": "windows",
+  "manager": "winget",
+  "mode": "uninstall",
+  "isEmpty": false,
+  "command": "winget uninstall --id Docker.DockerDesktop --exact --silent ; winget uninstall --id Mozilla.Firefox --exact --silent ; winget uninstall --id Git.Git --exact --silent ; winget uninstall --id Spotify.Spotify --exact --silent ; winget uninstall --id Microsoft.VisualStudioCode --exact --silent",
+  "script": {
+    "filename": "setupkit-winget-uninstall.ps1",
+    "content": "# SetupKit generated script (winget / uninstall)\n# Generated: 2026-12-25\n# Apps (5): docker-desktop, firefox, git, spotify, vscode\n# Review every line before running on your machine.\n# WARNING: Destructive mode - removes selected packages.\n# Prerequisite: Requires winget (App Installer from Microsoft Store: https://apps.microsoft.com/detail/9NBLGGH4NNS1). SetupKit never runs remote installers.\n$ErrorActionPreference = 'Continue'\n$Succeeded = 0\n$Failed = @()\n\n# app: docker-desktop\nwinget uninstall --id Docker.DockerDesktop --exact --silent\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'docker-desktop' }\n\n# app: firefox\nwinget uninstall --id Mozilla.Firefox --exact --silent\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'firefox' }\n\n# app: git\nwinget uninstall --id Git.Git --exact --silent\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'git' }\n\n# app: spotify\nwinget uninstall --id Spotify.Spotify --exact --silent\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'spotify' }\n\n# app: vscode\nwinget uninstall --id Microsoft.VisualStudioCode --exact --silent\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'vscode' }\n\nWrite-Host \"Summary: succeeded=$Succeeded failed=$($Failed.Count)\"\nif ($Failed.Count -gt 0) { Write-Host \"Failed: $($Failed -join ', ')\"; exit 1 }\n"
+  },
+  "manifest": null,
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    }
+  ],
+  "warnings": [
+    "Requires winget (App Installer from Microsoft Store: https://apps.microsoft.com/detail/9NBLGGH4NNS1). SetupKit never runs remote installers.",
+    "Destructive mode: uninstall removes the selected packages from your machine."
+  ],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 5,
+    "excluded": 2,
+    "manual": 1
+  }
+}

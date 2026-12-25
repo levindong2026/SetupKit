@@ -1,0 +1,45 @@
+{
+  "platform": "macos",
+  "manager": "brew",
+  "mode": "update",
+  "isEmpty": false,
+  "command": "brew upgrade git && brew upgrade --cask docker-desktop firefox spotify visual-studio-code",
+  "script": {
+    "filename": "setupkit-brew-update.sh",
+    "content": "#!/usr/bin/env sh\n# SetupKit generated script (brew / update)\n# Generated: 2026-12-25\n# Apps (5): docker-desktop, firefox, git, spotify, vscode\n# Review every line before running on your machine.\n# Prerequisite: Requires Homebrew (see official instructions at https://brew.sh/). SetupKit never runs curl|bash installers.\nset -u\nSUCCEEDED=0\nFAILED=\"\"\n\n# app: docker-desktop\nif brew upgrade --cask docker-desktop; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED docker-desktop\"; fi\n\n# app: firefox\nif brew upgrade --cask firefox; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED firefox\"; fi\n\n# app: git\nif brew upgrade git; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED git\"; fi\n\n# app: spotify\nif brew upgrade --cask spotify; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED spotify\"; fi\n\n# app: vscode\nif brew upgrade --cask visual-studio-code; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED vscode\"; fi\n\necho \"Summary: succeeded=$SUCCEEDED\"\nif [ -n \"$FAILED\" ]; then echo \"Failed:$FAILED\"; exit 1; fi\n"
+  },
+  "manifest": {
+    "filename": "Brewfile",
+    "content": "# SetupKit Brewfile (generated 2026-12-25)\n# Review before running: brew bundle --file=Brewfile\ncask \"docker-desktop\"\ncask \"firefox\"\nbrew \"git\"\ncask \"spotify\"\ncask \"visual-studio-code\"\n"
+  },
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    }
+  ],
+  "warnings": [
+    "Requires Homebrew (see official instructions at https://brew.sh/). SetupKit never runs curl|bash installers."
+  ],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 5,
+    "excluded": 2,
+    "manual": 1
+  }
+}

@@ -30,7 +30,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
   ID format/existence hooks, URL alive, tier rules, duplicate slug,
   derived counts snapshot. Scope: `scripts/verify`, `lib/catalog`.
   Verify: validator fails on seeded bad fixtures, passes on seed.
-- [ ] **T5 Script generator + golden files.** Pure generator per
+- [x] **T5 Script generator + golden files.** (Done 25 Dec 2026 — pure generator in `apps/web/src/lib/generate/`, 32 golden fixtures `8 managers × 4 modes`, 6 safety tests, owner-gate fixes applied.) Pure generator per
   BLUEPRINT §16, all OS/modes, Tier B/C exclusion, deterministic.
   Scope: `lib/generate` + tests. Verify: golden files reviewed by
   owner line-by-line for one Windows + one macOS + one Linux kit.

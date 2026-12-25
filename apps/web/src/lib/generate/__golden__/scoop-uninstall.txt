@@ -1,0 +1,48 @@
+{
+  "platform": "windows",
+  "manager": "scoop",
+  "mode": "uninstall",
+  "isEmpty": false,
+  "command": "scoop uninstall firefox git spotify vscode",
+  "script": {
+    "filename": "setupkit-scoop-uninstall.ps1",
+    "content": "# SetupKit generated script (scoop / uninstall)\n# Generated: 2026-12-25\n# Apps (4): firefox, git, spotify, vscode\n# Review every line before running on your machine.\n# WARNING: Destructive mode - removes selected packages.\n# Prerequisite: Requires Scoop (see official instructions at https://scoop.sh/). SetupKit never runs remote installers.\n$ErrorActionPreference = 'Continue'\n$Succeeded = 0\n$Failed = @()\n\n# app: firefox\nscoop uninstall firefox\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'firefox' }\n\n# app: git\nscoop uninstall git\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'git' }\n\n# app: spotify\nscoop uninstall spotify\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'spotify' }\n\n# app: vscode\nscoop uninstall vscode\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'vscode' }\n\nWrite-Host \"Summary: succeeded=$Succeeded failed=$($Failed.Count)\"\nif ($Failed.Count -gt 0) { Write-Host \"Failed: $($Failed -join ', ')\"; exit 1 }\n"
+  },
+  "manifest": null,
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    },
+    {
+      "id": "docker-desktop",
+      "reason": "no-manager-option",
+      "detail": "No scoop package entry"
+    }
+  ],
+  "warnings": [
+    "Requires Scoop (see official instructions at https://scoop.sh/). SetupKit never runs remote installers.",
+    "Destructive mode: uninstall removes the selected packages from your machine."
+  ],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 4,
+    "excluded": 3,
+    "manual": 1
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "platform": "windows",
+  "manager": "winget",
+  "mode": "install",
+  "isEmpty": false,
+  "command": "winget install --id Docker.DockerDesktop --exact --silent --accept-package-agreements --accept-source-agreements ; winget install --id Mozilla.Firefox --exact --silent --accept-package-agreements --accept-source-agreements ; winget install --id Git.Git --exact --silent --accept-package-agreements --accept-source-agreements ; winget install --id Spotify.Spotify --exact --silent --accept-package-agreements --accept-source-agreements ; winget install --id Microsoft.VisualStudioCode --exact --silent --accept-package-agreements --accept-source-agreements",
+  "script": {
+    "filename": "setupkit-winget-install.ps1",
+    "content": "# SetupKit generated script (winget / install)\n# Generated: 2026-12-25\n# Apps (5): docker-desktop, firefox, git, spotify, vscode\n# Review every line before running on your machine.\n# Prerequisite: Requires winget (App Installer from Microsoft Store: https://apps.microsoft.com/detail/9NBLGGH4NNS1). SetupKit never runs remote installers.\n$ErrorActionPreference = 'Continue'\n$Succeeded = 0\n$Failed = @()\n\n# app: docker-desktop\nwinget install --id Docker.DockerDesktop --exact --silent --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'docker-desktop' }\n\n# app: firefox\nwinget install --id Mozilla.Firefox --exact --silent --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'firefox' }\n\n# app: git\nwinget install --id Git.Git --exact --silent --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'git' }\n\n# app: spotify\nwinget install --id Spotify.Spotify --exact --silent --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'spotify' }\n\n# app: vscode\nwinget install --id Microsoft.VisualStudioCode --exact --silent --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'vscode' }\n\nWrite-Host \"Summary: succeeded=$Succeeded failed=$($Failed.Count)\"\nif ($Failed.Count -gt 0) { Write-Host \"Failed: $($Failed -join ', ')\"; exit 1 }\n"
+  },
+  "manifest": {
+    "filename": "winget-import.json",
+    "content": "{\n  \"$schema\": \"https://aka.ms/winget-packages.schema.2.0.json\",\n  \"CreationDate\": \"2026-12-25\",\n  \"Sources\": [\n    {\n      \"Packages\": [\n        {\n          \"PackageIdentifier\": \"Docker.DockerDesktop\"\n        },\n        {\n          \"PackageIdentifier\": \"Mozilla.Firefox\"\n        },\n        {\n          \"PackageIdentifier\": \"Git.Git\"\n        },\n        {\n          \"PackageIdentifier\": \"Spotify.Spotify\"\n        },\n        {\n          \"PackageIdentifier\": \"Microsoft.VisualStudioCode\"\n        }\n      ],\n      \"SourceDetails\": {\n        \"Argument\": \"https://cdn.winget.microsoft.com/cache\",\n        \"Identifier\": \"Microsoft.Winget.Source_8wekyb3d8bbwe\",\n        \"Name\": \"winget\",\n        \"Type\": \"Microsoft.PreIndexed.Package\"\n      }\n    }\n  ]\n}\n"
+  },
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    }
+  ],
+  "warnings": [
+    "Requires winget (App Installer from Microsoft Store: https://apps.microsoft.com/detail/9NBLGGH4NNS1). SetupKit never runs remote installers."
+  ],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 5,
+    "excluded": 2,
+    "manual": 1
+  }
+}

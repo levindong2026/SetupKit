@@ -1,0 +1,42 @@
+{
+  "platform": "windows",
+  "manager": "winget",
+  "mode": "update",
+  "isEmpty": false,
+  "command": "winget upgrade --id Docker.DockerDesktop --exact --accept-package-agreements --accept-source-agreements ; winget upgrade --id Mozilla.Firefox --exact --accept-package-agreements --accept-source-agreements ; winget upgrade --id Git.Git --exact --accept-package-agreements --accept-source-agreements ; winget upgrade --id Spotify.Spotify --exact --accept-package-agreements --accept-source-agreements ; winget upgrade --id Microsoft.VisualStudioCode --exact --accept-package-agreements --accept-source-agreements",
+  "script": {
+    "filename": "setupkit-winget-update.ps1",
+    "content": "# SetupKit generated script (winget / update)\n# Generated: 2026-12-25\n# Apps (5): docker-desktop, firefox, git, spotify, vscode\n# Review every line before running on your machine.\n# Prerequisite: Requires winget (App Installer from Microsoft Store: https://apps.microsoft.com/detail/9NBLGGH4NNS1). SetupKit never runs remote installers.\n$ErrorActionPreference = 'Continue'\n$Succeeded = 0\n$Failed = @()\n\n# app: docker-desktop\nwinget upgrade --id Docker.DockerDesktop --exact --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'docker-desktop' }\n\n# app: firefox\nwinget upgrade --id Mozilla.Firefox --exact --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'firefox' }\n\n# app: git\nwinget upgrade --id Git.Git --exact --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'git' }\n\n# app: spotify\nwinget upgrade --id Spotify.Spotify --exact --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'spotify' }\n\n# app: vscode\nwinget upgrade --id Microsoft.VisualStudioCode --exact --accept-package-agreements --accept-source-agreements\nif ($LASTEXITCODE -eq 0) { $Succeeded++ } else { $Failed += 'vscode' }\n\nWrite-Host \"Summary: succeeded=$Succeeded failed=$($Failed.Count)\"\nif ($Failed.Count -gt 0) { Write-Host \"Failed: $($Failed -join ', ')\"; exit 1 }\n"
+  },
+  "manifest": null,
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    }
+  ],
+  "warnings": [
+    "Requires winget (App Installer from Microsoft Store: https://apps.microsoft.com/detail/9NBLGGH4NNS1). SetupKit never runs remote installers."
+  ],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 5,
+    "excluded": 2,
+    "manual": 1
+  }
+}

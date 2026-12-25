@@ -1,0 +1,52 @@
+{
+  "platform": "linux",
+  "manager": "flatpak",
+  "mode": "check",
+  "isEmpty": false,
+  "command": "flatpak info org.mozilla.firefox && flatpak info com.spotify.Client && flatpak info com.visualstudio.code",
+  "script": {
+    "filename": "setupkit-flatpak-check.sh",
+    "content": "#!/usr/bin/env sh\n# SetupKit generated script (flatpak / check)\n# Generated: 2026-12-25\n# Apps (3): firefox, spotify, vscode\n# Review every line before running on your machine.\n# Prerequisite: Requires Flatpak and the Flathub remote (https://flathub.org/setup).\nset -u\nSUCCEEDED=0\nFAILED=\"\"\n\n# app: firefox\nif flatpak info org.mozilla.firefox; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED firefox\"; fi\n\n# app: spotify\nif flatpak info com.spotify.Client; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED spotify\"; fi\n\n# app: vscode\nif flatpak info com.visualstudio.code; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED vscode\"; fi\n\necho \"Summary: succeeded=$SUCCEEDED\"\nif [ -n \"$FAILED\" ]; then echo \"Failed:$FAILED\"; exit 1; fi\n"
+  },
+  "manifest": null,
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    },
+    {
+      "id": "docker-desktop",
+      "reason": "wrong-platform",
+      "detail": "Not available on linux"
+    },
+    {
+      "id": "git",
+      "reason": "no-manager-option",
+      "detail": "No flatpak package entry"
+    }
+  ],
+  "warnings": [
+    "Requires Flatpak and the Flathub remote (https://flathub.org/setup)."
+  ],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 3,
+    "excluded": 4,
+    "manual": 1
+  }
+}

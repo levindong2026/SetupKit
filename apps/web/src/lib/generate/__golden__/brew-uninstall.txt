@@ -1,0 +1,43 @@
+{
+  "platform": "macos",
+  "manager": "brew",
+  "mode": "uninstall",
+  "isEmpty": false,
+  "command": "brew uninstall git && brew uninstall --cask docker-desktop firefox spotify visual-studio-code",
+  "script": {
+    "filename": "setupkit-brew-uninstall.sh",
+    "content": "#!/usr/bin/env sh\n# SetupKit generated script (brew / uninstall)\n# Generated: 2026-12-25\n# Apps (5): docker-desktop, firefox, git, spotify, vscode\n# Review every line before running on your machine.\n# WARNING: Destructive mode - removes selected packages.\n# Prerequisite: Requires Homebrew (see official instructions at https://brew.sh/). SetupKit never runs curl|bash installers.\nset -u\nSUCCEEDED=0\nFAILED=\"\"\n\n# app: docker-desktop\nif brew uninstall --cask docker-desktop; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED docker-desktop\"; fi\n\n# app: firefox\nif brew uninstall --cask firefox; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED firefox\"; fi\n\n# app: git\nif brew uninstall git; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED git\"; fi\n\n# app: spotify\nif brew uninstall --cask spotify; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED spotify\"; fi\n\n# app: vscode\nif brew uninstall --cask visual-studio-code; then SUCCEEDED=$((SUCCEEDED + 1)); else FAILED=\"$FAILED vscode\"; fi\n\necho \"Summary: succeeded=$SUCCEEDED\"\nif [ -n \"$FAILED\" ]; then echo \"Failed:$FAILED\"; exit 1; fi\n"
+  },
+  "manifest": null,
+  "manual": [
+    {
+      "id": "aerospace",
+      "url": "https://github.com/nikitabobko/AeroSpace/releases",
+      "reason": "Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.",
+      "type": "direct"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "aerospace",
+      "reason": "tier-not-a",
+      "detail": "Tier B app cannot enter generated scripts"
+    },
+    {
+      "id": "arc",
+      "reason": "sunset-past-cutoff",
+      "detail": "Sunset cutoff passed (2026-12-22)"
+    }
+  ],
+  "warnings": [
+    "Requires Homebrew (see official instructions at https://brew.sh/). SetupKit never runs curl|bash installers.",
+    "Destructive mode: uninstall removes the selected packages from your machine."
+  ],
+  "summary": {
+    "requested": 7,
+    "unique": 7,
+    "included": 5,
+    "excluded": 2,
+    "manual": 1
+  }
+}
