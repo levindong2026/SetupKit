@@ -1,0 +1,42 @@
+id: powershell
+name: PowerShell
+summary: Cross-platform PowerShell 7 shell and scripting runtime from Microsoft.
+homepage: https://learn.microsoft.com/powershell/
+categories:
+  - terminals
+  - dev-tools
+tags:
+  - shell
+  - microsoft
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.PowerShell
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: pwsh
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: powershell-core
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: powershell
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - putty
+  - tabby
+  - warp
+  - windows-terminal

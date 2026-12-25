@@ -1,0 +1,42 @@
+id: temurin-jdk
+name: Eclipse Temurin JDK
+summary: Free production-ready OpenJDK builds from the Adoptium Working Group.
+homepage: https://adoptium.net/
+categories:
+  - dev-tools
+tags:
+  - java
+  - jdk
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: EclipseAdoptium.Temurin.21.JDK
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: temurin21-jdk
+      bucket: java
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: temurin
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: temurin
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - dotnet-sdk
+  - gradle
+  - intellij-idea
+  - maven
+presets:
+  - java

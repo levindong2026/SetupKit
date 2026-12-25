@@ -1,0 +1,54 @@
+id: helix
+name: Helix
+summary: Post-modern modal text editor in Rust with built-in LSP, tree-sitter, and multiple selections.
+homepage: https://helix-editor.com/
+categories:
+  - editors
+tags:
+  - editor
+  - open-source
+  - github
+  - rust
+  - terminal
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Helix.Helix
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: helix
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: helix
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: helix
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: helix
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: helix
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - cursor
+  - neovim
+  - notepadplusplus
+  - sublime-text
+  - vscode
+  - zed

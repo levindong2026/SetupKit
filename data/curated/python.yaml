@@ -1,0 +1,56 @@
+id: python
+name: Python
+summary: Versatile programming language for scripting, web backends, and data science.
+homepage: https://www.python.org/
+categories:
+  - dev-tools
+tags:
+  - runtime
+  - python
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Python.Python.3.13
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: python
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: python
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: python@3.13
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: python3
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: python3
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: python
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - pycharm
+  - uv
+presets:
+  - developer
+  - developer-no-ai
+  - student

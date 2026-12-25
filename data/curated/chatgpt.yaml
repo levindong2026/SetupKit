@@ -1,0 +1,25 @@
+id: chatgpt
+name: ChatGPT
+summary: Official desktop client for OpenAI's ChatGPT.
+homepage: https://openai.com/chatgpt/desktop/
+categories:
+  - ai
+tags:
+  - ai
+  - assistant
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: OpenAI.ChatGPT
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: chatgpt
+      tier: A
+      unverified: true
+status: active

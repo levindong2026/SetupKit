@@ -1,0 +1,41 @@
+id: thunderbird
+name: Thunderbird
+summary: Open-source desktop email client with calendars, contacts, and add-ons.
+homepage: https://www.thunderbird.net/
+categories:
+  - communication
+  - utilities
+tags:
+  - email
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Mozilla.Thunderbird
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: thunderbird
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: thunderbird
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: thunderbird
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.mozilla.Thunderbird
+      tier: A
+      unverified: true
+status: active

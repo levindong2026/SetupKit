@@ -1,0 +1,39 @@
+id: dotnet-sdk
+name: .NET SDK
+summary: Cross-platform SDK for building C#, F#, and ASP.NET applications.
+homepage: https://dotnet.microsoft.com/
+categories:
+  - dev-tools
+tags:
+  - runtime
+  - dotnet
+  - csharp
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.DotNet.SDK.8
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: dotnet-sdk
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: dotnet-8.0-sdk
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: dotnet-sdk
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - rider
+  - temurin-jdk
+  - visual-studio

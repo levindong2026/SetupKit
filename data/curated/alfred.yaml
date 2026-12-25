@@ -1,0 +1,24 @@
+id: alfred
+name: Alfred
+summary: Award-winning macOS productivity app with hotkeys and custom workflows.
+homepage: https://www.alfredapp.com/
+categories:
+  - launchers
+  - utilities
+tags:
+  - launcher
+  - macos
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: alfred
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - flow-launcher
+  - powertoys
+  - raycast

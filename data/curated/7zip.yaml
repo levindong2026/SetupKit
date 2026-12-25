@@ -1,0 +1,36 @@
+id: 7zip
+name: 7-Zip
+summary: Open-source file archiver with high compression ratio for Windows.
+homepage: https://www.7-zip.org/
+categories:
+  - utilities
+tags:
+  - archive
+  - open-source
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: 7zip.7zip
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: 7zip
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: 7zip
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - keka
+  - nanazip
+  - peazip
+presets:
+  - gamer
+  - minimal

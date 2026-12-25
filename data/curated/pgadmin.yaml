@@ -1,0 +1,40 @@
+id: pgadmin
+name: pgAdmin 4
+summary: Popular open-source administration and development platform for PostgreSQL.
+homepage: https://www.pgadmin.org/
+categories:
+  - dev-tools
+tags:
+  - database
+  - postgres
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: PostgreSQL.pgAdmin
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: pgadmin4
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: pgadmin4
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: pgadmin4
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - dbeaver
+  - mongodb-compass
+  - mysql-workbench
+  - tableplus

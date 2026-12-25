@@ -1,0 +1,39 @@
+id: powertoys
+name: Microsoft PowerToys
+summary: Set of Windows utilities including FancyZones, PowerToys Run, and Color Picker.
+homepage: https://learn.microsoft.com/windows/powertoys/
+categories:
+  - window-tools
+  - utilities
+tags:
+  - windows
+  - productivity
+  - open-source
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.PowerToys
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: powertoys
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: powertoys
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alfred
+  - autohotkey
+  - flow-launcher
+  - raycast
+presets:
+  - designer
+  - developer
+  - developer-no-ai

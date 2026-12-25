@@ -1,0 +1,39 @@
+id: azure-cli
+name: Azure CLI
+summary: Cross-platform CLI to manage Microsoft Azure resources and deployments.
+homepage: https://learn.microsoft.com/cli/azure/
+categories:
+  - dev-tools
+tags:
+  - cloud
+  - azure
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.AzureCLI
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: azure-cli
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: azure-cli
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: azure-cli
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - aws-cli
+presets:
+  - devops

@@ -1,0 +1,28 @@
+id: notion-calendar
+name: Notion Calendar
+summary: Scheduling calendar from Notion with time blocking and Google Calendar sync.
+homepage: https://www.notion.com/product/calendar
+categories:
+  - utilities
+  - notes
+tags:
+  - calendar
+  - productivity
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Notion.NotionCalendar
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: notion-calendar
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - ticktick

@@ -1,0 +1,44 @@
+id: godot
+name: Godot
+summary: Open-source game engine for 2D and 3D projects with a lightweight editor.
+homepage: https://godotengine.org/
+categories:
+  - dev-tools
+  - media
+tags:
+  - gamedev
+  - engine
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: GodotEngine.GodotEngine
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: godot
+      bucket: games
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: godot
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: godot
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.godotengine.Godot
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - unity-hub

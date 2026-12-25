@@ -1,0 +1,22 @@
+id: aerospace
+name: AeroSpace
+summary: i3-like tiling window manager for macOS without disabling SIP.
+homepage: https://github.com/nikitabobko/AeroSpace
+categories:
+  - window-tools
+tags:
+  - tiling
+  - macos
+  - open-source
+tier: B
+platforms: []
+install: {}
+manual:
+  type: direct
+  url: https://github.com/nikitabobko/AeroSpace/releases
+  reason: Install via third-party tap (brew install --cask nikitabobko/tap/aerospace) or GitHub releases.
+status: active
+compareWith:
+  - alt-tab
+  - monitorcontrol
+  - rectangle

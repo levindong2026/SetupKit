@@ -1,0 +1,54 @@
+id: ripgrep
+name: ripgrep
+summary: Blazingly fast line-oriented search tool that respects .gitignore.
+homepage: https://github.com/BurntSushi/ripgrep
+categories:
+  - dev-tools
+  - utilities
+tags:
+  - cli
+  - search
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: BurntSushi.ripgrep.MSVC
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: ripgrep
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: ripgrep
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: ripgrep
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: ripgrep
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: ripgrep
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: ripgrep
+      tier: A
+      unverified: true
+status: active
+presets:
+  - developer
+  - developer-no-ai
+  - devops

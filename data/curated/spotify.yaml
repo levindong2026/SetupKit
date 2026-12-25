@@ -1,0 +1,45 @@
+id: spotify
+name: Spotify
+summary: Digital music and podcast streaming desktop client.
+homepage: https://www.spotify.com/
+categories:
+  - media
+tags:
+  - music
+  - streaming
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Spotify.Spotify
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: spotify
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: spotify
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: spotify
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.spotify.Client
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - vlc
+presets:
+  - gamer
+  - student

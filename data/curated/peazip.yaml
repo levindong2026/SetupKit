@@ -1,0 +1,38 @@
+id: peazip
+name: PeaZip
+summary: Cross-platform open-source archive manager supporting many compression formats.
+homepage: https://peazip.github.io/
+categories:
+  - utilities
+tags:
+  - archive
+  - open-source
+tier: A
+platforms:
+  - windows
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Giorgiotani.Peazip
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: peazip
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: peazip
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: io.github.peazip.PeaZip
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - 7zip
+  - keka
+  - nanazip

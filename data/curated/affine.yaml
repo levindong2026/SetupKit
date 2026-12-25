@@ -1,0 +1,39 @@
+id: affine
+name: AFFiNE
+summary: Open-source workspace combining docs, whiteboards, and databases in one local-first app.
+homepage: https://affine.pro/
+categories:
+  - notes
+  - design
+tags:
+  - notes
+  - whiteboard
+  - open-source
+  - github
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: ToEverything.AFFiNE
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: affine
+      tier: A
+      unverified: true
+manual:
+  type: direct
+  url: https://affine.pro/download
+  reason: Desktop builds for macOS, Windows, and Linux.
+status: active
+compareWith:
+  - appflowy
+  - evernote
+  - joplin
+  - logseq
+  - notion
+  - obsidian

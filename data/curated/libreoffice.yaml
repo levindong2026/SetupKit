@@ -1,0 +1,43 @@
+id: libreoffice
+name: LibreOffice
+summary: Free office suite for documents, spreadsheets, presentations, and more.
+homepage: https://www.libreoffice.org/
+categories:
+  - utilities
+  - design
+tags:
+  - office
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: TheDocumentFoundation.LibreOffice
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: libreoffice
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: libreoffice-fresh
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: libreoffice
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.libreoffice.LibreOffice
+      tier: A
+      unverified: true
+status: active
+presets:
+  - student

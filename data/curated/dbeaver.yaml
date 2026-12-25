@@ -1,0 +1,49 @@
+id: dbeaver
+name: DBeaver
+summary: Universal database GUI for SQL databases with ER diagrams and exports.
+homepage: https://dbeaver.io/
+categories:
+  - dev-tools
+tags:
+  - database
+  - sql
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: DBeaver.DBeaver.Community
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: dbeaver
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: dbeaver
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: dbeaver-community
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: io.dbeaver.DBeaverCommunity
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - mongodb-compass
+  - mysql-workbench
+  - pgadmin
+  - tableplus
+presets:
+  - developer
+  - developer-no-ai
+  - java

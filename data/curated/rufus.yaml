@@ -1,0 +1,30 @@
+id: rufus
+name: Rufus
+summary: Utility to create bootable USB installers from ISO images on Windows.
+homepage: https://rufus.ie/
+categories:
+  - utilities
+tags:
+  - usb
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: Rufus.Rufus
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: rufus
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: rufus
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - balenaetcher

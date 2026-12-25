@@ -1,0 +1,45 @@
+id: eclipse-ide
+name: Eclipse IDE
+summary: Open-source IDE traditionally used for Java, with plugins for many languages.
+homepage: https://www.eclipse.org/eclipseide/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - ide
+  - java
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: EclipseFoundation.EclipseIDE.Java
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: eclipse-java
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: eclipse
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: eclipse-java
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - clion
+  - intellij-idea
+  - jetbrains-toolbox
+  - pycharm
+  - rider
+  - visual-studio
+  - webstorm

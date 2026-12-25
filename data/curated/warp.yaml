@@ -1,0 +1,35 @@
+id: warp
+name: Warp
+summary: GPU-accelerated modern terminal with blocks, AI command help, and workflows.
+homepage: https://www.warp.dev/
+categories:
+  - terminals
+tags:
+  - terminal
+  - ai
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Warp.Warp
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: warp
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - ghostty
+  - iterm2
+  - kitty
+  - powershell
+  - putty
+  - tabby
+  - wezterm
+  - windows-terminal

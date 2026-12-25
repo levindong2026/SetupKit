@@ -1,0 +1,48 @@
+id: yarn
+name: Yarn
+summary: Reliable JavaScript package manager with workspaces and Plug'n'Play support.
+homepage: https://yarnpkg.com/
+categories:
+  - dev-tools
+tags:
+  - node
+  - javascript
+  - package-manager
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Yarn.Yarn
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: yarn
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: yarn
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: yarn
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: yarn
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: yarn
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - bun
+  - pnpm

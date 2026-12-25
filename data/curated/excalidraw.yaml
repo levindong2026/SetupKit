@@ -1,0 +1,25 @@
+id: excalidraw
+name: Excalidraw
+summary: Virtual collaborative whiteboard for sketching hand-drawn style diagrams.
+homepage: https://excalidraw.com/
+categories:
+  - design
+  - notes
+tags:
+  - whiteboard
+  - diagrams
+  - open-source
+tier: B
+platforms: []
+install: {}
+manual:
+  type: web-app
+  url: https://excalidraw.com/
+  reason: Web app — open directly in any browser or install as a PWA.
+status: active
+compareWith:
+  - canva
+  - drawio
+  - figma
+presets:
+  - designer

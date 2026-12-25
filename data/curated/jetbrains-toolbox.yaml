@@ -1,0 +1,46 @@
+id: jetbrains-toolbox
+name: JetBrains Toolbox
+summary: Manage JetBrains IDEs like IntelliJ IDEA, WebStorm, and PyCharm.
+homepage: https://www.jetbrains.com/toolbox-app/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - ide
+  - jetbrains
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: JetBrains.Toolbox
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: jetbrains-toolbox
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: jetbrainstoolbox
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: jetbrains-toolbox
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - clion
+  - eclipse-ide
+  - intellij-idea
+  - pycharm
+  - rider
+  - visual-studio
+  - webstorm
+presets:
+  - java

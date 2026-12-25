@@ -1,0 +1,25 @@
+id: lm-studio
+name: LM Studio
+summary: Discover, download, and run local LLMs with a polished desktop interface.
+homepage: https://lmstudio.ai/
+categories:
+  - ai
+tags:
+  - ai
+  - local-llm
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: ElementLabs.LMStudio
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: lm-studio
+      tier: A
+      unverified: true
+status: active

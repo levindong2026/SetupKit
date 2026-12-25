@@ -1,0 +1,41 @@
+id: floorp
+name: Floorp
+summary: Firefox-based privacy browser with vertical tabs, workspaces, and deep customization.
+homepage: https://floorp.app/
+categories:
+  - browsers
+tags:
+  - browser
+  - open-source
+  - github
+  - privacy
+  - firefox
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Ablaze.Floorp
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: floorp
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: floorp
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - arc
+  - brave
+  - dia
+  - firefox
+  - google-chrome
+  - microsoft-edge
+  - zen-browser

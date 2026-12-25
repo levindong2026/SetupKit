@@ -1,0 +1,50 @@
+id: steam
+name: Steam
+summary: Digital distribution platform and launcher for PC, Mac, and Linux games.
+homepage: https://store.steampowered.com/
+categories:
+  - media
+  - utilities
+tags:
+  - gaming
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Valve.Steam
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: steam
+      bucket: games
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: steam
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: steam
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: steam-installer
+      tier: A
+      unverified: true
+    - manager: flatpak
+      package_id: com.valvesoftware.Steam
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - battle-net
+  - epic-games-launcher
+  - gog-galaxy
+presets:
+  - gamer

@@ -1,0 +1,31 @@
+id: evernote
+name: Evernote
+summary: Long-standing note-taking app for clipping, notebooks, and cross-device sync.
+homepage: https://evernote.com/
+categories:
+  - notes
+tags:
+  - notes
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Evernote.Evernote
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: evernote
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - affine
+  - appflowy
+  - joplin
+  - logseq
+  - notion
+  - obsidian

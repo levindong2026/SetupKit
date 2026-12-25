@@ -1,0 +1,52 @@
+id: jq
+name: jq
+summary: Lightweight and flexible command-line JSON processor.
+homepage: https://jqlang.github.io/jq/
+categories:
+  - dev-tools
+  - utilities
+tags:
+  - cli
+  - json
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: jqlang.jq
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: jq
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: jq
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: jq
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: jq
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: jq
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: jq
+      tier: A
+      unverified: true
+status: active
+presets:
+  - devops

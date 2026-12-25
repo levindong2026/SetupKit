@@ -21,7 +21,7 @@ Legend: Scope = allowed write paths. Verify = minimum validators.
   Tooltip, Sheet, Command, Toast, Skeleton. Scope:
   `apps/web/src/styles`, `components/ui`. Verify: screenshot sheet
   light/dark, axe clean, contrast values recorded.
-- [ ] **T3 Catalog schema + curated seed.** Zod schema in
+- [x] **T3 Catalog schema + curated seed.** (Done 25 Dec 2026 — Zod schema in `packages/catalog-schema`, 176 apps migrated to `data/curated/*.yaml`: macOS 154, Windows 153, Linux 75, manual 12, Tier A 172 unverified, Tier B 4.) Zod schema in
   `packages/catalog-schema`, YAML format, migrate existing 176 apps
   as curated seed with tier + verified_at or explicit unverified
   flag. Scope: `packages/catalog-schema`, `data/curated`.

@@ -1,0 +1,47 @@
+id: bruno
+name: Bruno
+summary: Fast, Git-friendly, open-source API client storing collections in plain files.
+homepage: https://www.usebruno.com/
+categories:
+  - dev-tools
+tags:
+  - api
+  - open-source
+  - offline
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Bruno.Bruno
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: bruno
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: bruno
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: bruno
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.usebruno.Bruno
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - hoppscotch
+  - insomnia
+  - postman
+presets:
+  - web

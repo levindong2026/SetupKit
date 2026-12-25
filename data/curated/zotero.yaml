@@ -1,0 +1,47 @@
+id: zotero
+name: Zotero
+summary: Open-source reference manager for collecting research papers and citations.
+homepage: https://www.zotero.org/
+categories:
+  - notes
+  - utilities
+tags:
+  - research
+  - citations
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: DigitalScholar.Zotero
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: zotero
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: zotero
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: zotero
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.zotero.Zotero
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - notion
+  - obsidian
+presets:
+  - student

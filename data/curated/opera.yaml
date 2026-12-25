@@ -1,0 +1,44 @@
+id: opera
+name: Opera
+summary: Chromium browser with a built-in free VPN sidebar and workspaces.
+homepage: https://www.opera.com/
+categories:
+  - browsers
+tags:
+  - browser
+  - chromium
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Opera.Opera
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: opera
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: opera
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: opera
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.opera.Opera
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - brave
+  - firefox
+  - vivaldi

@@ -1,0 +1,19 @@
+id: xcode
+name: Xcode
+summary: Apple's official IDE for building macOS, iOS, watchOS, and visionOS apps.
+homepage: https://developer.apple.com/xcode/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - apple
+  - macos
+  - ios
+tier: B
+platforms: []
+install: {}
+manual:
+  type: app-store
+  url: https://apps.apple.com/app/xcode/id497799835
+  reason: Install from the Mac App Store (or via xcodes).
+status: active

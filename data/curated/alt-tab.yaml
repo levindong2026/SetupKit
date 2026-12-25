@@ -1,0 +1,25 @@
+id: alt-tab
+name: AltTab
+summary: Brings Windows-style alt-tab window preview switching to macOS.
+homepage: https://alt-tab-macos.netlify.app/
+categories:
+  - window-tools
+  - utilities
+tags:
+  - macos
+  - open-source
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: alt-tab
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - aerospace
+  - rectangle
+presets:
+  - designer

@@ -1,0 +1,37 @@
+id: teamviewer
+name: TeamViewer
+summary: Remote access and support platform with unattended access and meeting tools.
+homepage: https://www.teamviewer.com/
+categories:
+  - utilities
+  - communication
+tags:
+  - remote-desktop
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: TeamViewer.TeamViewer
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: teamviewer
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: teamviewer
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: teamviewer
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - anydesk
+  - rustdesk

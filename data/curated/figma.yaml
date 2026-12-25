@@ -1,0 +1,36 @@
+id: figma
+name: Figma
+summary: Collaborative interface design and prototyping desktop application.
+homepage: https://www.figma.com/
+categories:
+  - design
+tags:
+  - design
+  - ui
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Figma.Figma
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: figma
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: figma
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - canva
+  - drawio
+  - excalidraw
+presets:
+  - designer

@@ -1,0 +1,52 @@
+id: brave
+name: Brave Browser
+summary: Chromium browser with built-in ad and tracker blocking.
+homepage: https://brave.com/
+categories:
+  - browsers
+tags:
+  - browser
+  - privacy
+  - chromium
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Brave.Brave
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: brave
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: brave
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: brave-browser
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.brave.Browser
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - arc
+  - dia
+  - firefox
+  - floorp
+  - google-chrome
+  - microsoft-edge
+  - opera
+  - tor-browser
+  - vivaldi
+  - zen-browser

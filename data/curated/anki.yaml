@@ -1,0 +1,43 @@
+id: anki
+name: Anki
+summary: Spaced-repetition flashcard app for efficient long-term studying.
+homepage: https://apps.ankiweb.net/
+categories:
+  - utilities
+  - notes
+tags:
+  - study
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Anki.Anki
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: anki
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: anki
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: anki
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: net.ankiweb.Anki
+      tier: A
+      unverified: true
+status: active
+presets:
+  - student

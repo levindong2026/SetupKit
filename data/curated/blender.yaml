@@ -1,0 +1,58 @@
+id: blender
+name: Blender
+summary: Free and open-source 3D creation suite for modeling, animation, and rendering.
+homepage: https://www.blender.org/
+categories:
+  - design
+  - media
+tags:
+  - 3d
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: BlenderFoundation.Blender
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: blender
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: blender
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: blender
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: blender
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: blender
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: blender
+      tier: A
+      unverified: true
+    - manager: flatpak
+      package_id: org.blender.Blender
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - gimp
+  - inkscape
+presets:
+  - designer

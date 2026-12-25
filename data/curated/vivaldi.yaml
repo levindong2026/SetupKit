@@ -1,0 +1,44 @@
+id: vivaldi
+name: Vivaldi
+summary: Highly customizable Chromium browser with tab stacking and a side panel.
+homepage: https://vivaldi.com/
+categories:
+  - browsers
+tags:
+  - browser
+  - chromium
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Vivaldi.Vivaldi
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: vivaldi
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: vivaldi
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: vivaldi
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.vivaldi.Vivaldi
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - brave
+  - firefox
+  - opera

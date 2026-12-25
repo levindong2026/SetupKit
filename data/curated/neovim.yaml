@@ -1,0 +1,57 @@
+id: neovim
+name: Neovim
+summary: Hyperextensible Vim-based text editor with Lua scripting and built-in LSP.
+homepage: https://neovim.io/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - editor
+  - cli
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Neovim.Neovim
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: neovim
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: neovim
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: neovim
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: neovim
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: neovim
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: neovim
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - cursor
+  - helix
+  - notepadplusplus
+  - sublime-text
+  - vscode
+  - zed

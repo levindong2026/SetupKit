@@ -1,0 +1,38 @@
+id: gog-galaxy
+name: GOG Galaxy
+summary: DRM-optional game launcher from GOG with multi-store library overlays.
+homepage: https://www.gog.com/galaxy
+categories:
+  - media
+tags:
+  - games
+  - launcher
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: GOG.Galaxy
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: goggalaxy
+      bucket: games
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: goggalaxy
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: gog-galaxy
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - battle-net
+  - epic-games-launcher
+  - steam

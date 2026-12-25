@@ -1,0 +1,57 @@
+id: github-cli
+name: GitHub CLI
+summary: Official command-line tool for pull requests, issues, and GitHub workflows.
+homepage: https://cli.github.com/
+categories:
+  - dev-tools
+tags:
+  - cli
+  - git
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: GitHub.cli
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: gh
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: gh
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: gh
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: gh
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: gh
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: github-cli
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - git
+  - github-desktop
+presets:
+  - developer
+  - developer-no-ai
+  - devops
+  - web

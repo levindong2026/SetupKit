@@ -1,0 +1,39 @@
+id: upscayl
+name: Upscayl
+summary: Free, open-source AI image upscaler that runs locally on your GPU.
+homepage: https://upscayl.org/
+categories:
+  - design
+  - utilities
+tags:
+  - ai
+  - images
+  - open-source
+  - github
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Upscayl.Upscayl
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: upscayl
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: upscayl
+      tier: A
+      unverified: true
+manual:
+  type: direct
+  url: https://upscayl.org/
+  reason: Linux AppImage and desktop builds on the official site.
+status: active
+presets:
+  - designer

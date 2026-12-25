@@ -1,0 +1,50 @@
+id: rust
+name: Rust
+summary: Systems programming language focused on safety, speed, and concurrency.
+homepage: https://www.rust-lang.org/
+categories:
+  - dev-tools
+tags:
+  - language
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Rustlang.Rustup
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: rustup
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: rustup.install
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: rust
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: rustc
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: rust
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: rust
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - go

@@ -1,0 +1,36 @@
+id: sharex
+name: ShareX
+summary: Free Windows screenshot, screen recording, and file sharing toolkit.
+homepage: https://getsharex.com/
+categories:
+  - utilities
+  - media
+tags:
+  - screenshot
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: ShareX.ShareX
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: sharex
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: sharex
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - cap
+  - flameshot
+  - loom
+  - obs-studio
+presets:
+  - gamer

@@ -1,0 +1,43 @@
+id: anydesk
+name: AnyDesk
+summary: Lightweight remote desktop client for support sessions and cross-platform control.
+homepage: https://anydesk.com/
+categories:
+  - utilities
+  - communication
+tags:
+  - remote-desktop
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: AnyDesk.AnyDesk
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: anydesk
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: anydesk
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: anydesk
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.anydesk.Anydesk
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - rustdesk
+  - teamviewer

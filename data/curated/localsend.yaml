@@ -1,0 +1,41 @@
+id: localsend
+name: LocalSend
+summary: Open-source AirDrop alternative to share files over local Wi-Fi across any OS.
+homepage: https://localsend.org/
+categories:
+  - utilities
+tags:
+  - sharing
+  - open-source
+  - cross-platform
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: LocalSend.LocalSend
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: localsend
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: localsend
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.localsend.localsend_app
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - syncthing
+presets:
+  - designer

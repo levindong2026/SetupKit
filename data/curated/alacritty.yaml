@@ -1,0 +1,44 @@
+id: alacritty
+name: Alacritty
+summary: GPU-accelerated cross-platform terminal emulator focused on simplicity and speed.
+homepage: https://alacritty.org/
+categories:
+  - terminals
+tags:
+  - terminal
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Alacritty.Alacritty
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: alacritty
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: alacritty
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: alacritty
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - ghostty
+  - iterm2
+  - kitty
+  - powershell
+  - putty
+  - tabby
+  - warp
+  - wezterm
+  - windows-terminal

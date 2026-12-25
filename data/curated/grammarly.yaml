@@ -1,0 +1,25 @@
+id: grammarly
+name: Grammarly
+summary: Writing assistant for grammar, tone, and clarity across desktop apps and browsers.
+homepage: https://www.grammarly.com/
+categories:
+  - utilities
+tags:
+  - writing
+  - productivity
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Grammarly.Grammarly
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: grammarly-desktop
+      tier: A
+      unverified: true
+status: active

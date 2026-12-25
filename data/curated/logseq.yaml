@@ -1,0 +1,44 @@
+id: logseq
+name: Logseq
+summary: Privacy-first, open-source outliner and knowledge graph on local Markdown files.
+homepage: https://logseq.com/
+categories:
+  - notes
+tags:
+  - markdown
+  - open-source
+  - notes
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Logseq.Logseq
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: logseq
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: logseq
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.logseq.Logseq
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - affine
+  - appflowy
+  - evernote
+  - joplin
+  - notion
+  - obsidian

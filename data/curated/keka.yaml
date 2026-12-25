@@ -1,0 +1,26 @@
+id: keka
+name: Keka
+summary: Clean file archiver and extractor for macOS supporting 7z, zip, tar, and rar.
+homepage: https://www.keka.io/
+categories:
+  - utilities
+tags:
+  - archive
+  - macos
+  - open-source
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: keka
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - 7zip
+  - nanazip
+  - peazip
+presets:
+  - minimal

@@ -1,0 +1,42 @@
+id: windows-terminal
+name: Windows Terminal
+summary: Modern, fast tabbed terminal application for PowerShell, WSL, and CMD.
+homepage: https://aka.ms/terminal
+categories:
+  - terminals
+tags:
+  - terminal
+  - windows
+  - open-source
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.WindowsTerminal
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: windows-terminal
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: microsoft-windows-terminal
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - powershell
+  - putty
+  - tabby
+  - warp
+presets:
+  - developer
+  - developer-no-ai
+  - devops
+  - java
+  - minimal
+  - web

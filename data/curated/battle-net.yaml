@@ -1,0 +1,34 @@
+id: battle-net
+name: Battle.net
+summary: Blizzard entertainment launcher for Warcraft, Diablo, Overwatch, and more.
+homepage: https://battle.net/
+categories:
+  - media
+tags:
+  - games
+  - launcher
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Blizzard.BattleNet
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: battle.net
+      bucket: games
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: battle-net
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - epic-games-launcher
+  - gog-galaxy
+  - steam

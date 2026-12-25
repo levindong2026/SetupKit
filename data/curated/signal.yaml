@@ -1,0 +1,44 @@
+id: signal
+name: Signal
+summary: Privacy-focused encrypted messaging for desktop with disappearing messages.
+homepage: https://signal.org/
+categories:
+  - communication
+  - security
+tags:
+  - chat
+  - privacy
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: OpenWhisperSystems.Signal
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: signal
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: signal
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: signal
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.signal.Signal
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - telegram
+  - whatsapp

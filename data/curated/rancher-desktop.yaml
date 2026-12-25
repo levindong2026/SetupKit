@@ -1,0 +1,29 @@
+id: rancher-desktop
+name: Rancher Desktop
+summary: Open-source container and Kubernetes desktop powered by nerdctl and k3s.
+homepage: https://rancherdesktop.io/
+categories:
+  - dev-tools
+tags:
+  - containers
+  - kubernetes
+  - open-source
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: SUSE.RancherDesktop
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: rancher-desktop
+      bucket: extras
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - docker-desktop
+  - orbstack
+  - podman-desktop

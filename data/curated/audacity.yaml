@@ -1,0 +1,43 @@
+id: audacity
+name: Audacity
+summary: Open-source audio editor for recording, clipping, and multi-track editing.
+homepage: https://www.audacityteam.org/
+categories:
+  - media
+tags:
+  - audio
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Audacity.Audacity
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: audacity
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: audacity
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: audacity
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.audacityteam.Audacity
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - handbrake
+  - obs-studio

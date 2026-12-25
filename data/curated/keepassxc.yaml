@@ -1,0 +1,44 @@
+id: keepassxc
+name: KeePassXC
+summary: Offline open-source password manager compatible with KeePass databases.
+homepage: https://keepassxc.org/
+categories:
+  - security
+  - utilities
+tags:
+  - passwords
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: KeePassXCTeam.KeePassXC
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: keepassxc
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: keepassxc
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: keepassxc
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.keepassxc.KeePassXC
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - 1password
+  - bitwarden

@@ -1,0 +1,40 @@
+id: epic-games-launcher
+name: Epic Games Launcher
+summary: Store and launcher for Epic Games titles, Fortnite, and Unreal Engine projects.
+homepage: https://store.epicgames.com/
+categories:
+  - media
+tags:
+  - games
+  - launcher
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: EpicGames.EpicGamesLauncher
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: epic-games-launcher
+      bucket: games
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: epicgameslauncher
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: epic-games
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - battle-net
+  - gog-galaxy
+  - steam
+presets:
+  - gamer

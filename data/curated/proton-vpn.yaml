@@ -1,0 +1,38 @@
+id: proton-vpn
+name: Proton VPN
+summary: Privacy-focused VPN from Proton with free and paid plans and Secure Core routing.
+homepage: https://protonvpn.com/
+categories:
+  - security
+  - utilities
+tags:
+  - vpn
+  - privacy
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Proton.ProtonVPN
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: protonvpn
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: protonvpn
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: protonvpn
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - mullvad-vpn
+  - nordvpn

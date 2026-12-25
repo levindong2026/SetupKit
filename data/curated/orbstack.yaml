@@ -1,0 +1,29 @@
+id: orbstack
+name: OrbStack
+summary: Fast, light, and simple way to run Docker containers and Linux machines on macOS.
+homepage: https://orbstack.dev/
+categories:
+  - dev-tools
+tags:
+  - containers
+  - macos
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: orbstack
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - docker-desktop
+  - podman-desktop
+  - rancher-desktop
+presets:
+  - developer
+  - developer-no-ai
+  - devops
+  - java
+  - web

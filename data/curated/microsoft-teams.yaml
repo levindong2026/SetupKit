@@ -1,0 +1,38 @@
+id: microsoft-teams
+name: Microsoft Teams
+summary: Workplace chat, meetings, and collaboration client from Microsoft 365.
+homepage: https://www.microsoft.com/microsoft-teams
+categories:
+  - communication
+tags:
+  - chat
+  - meetings
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.Teams
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: microsoft-teams
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: microsoft-teams
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: microsoft-teams
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - discord
+  - slack
+  - zoom

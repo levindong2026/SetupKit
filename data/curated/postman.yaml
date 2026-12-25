@@ -1,0 +1,48 @@
+id: postman
+name: Postman
+summary: API platform for building, testing, and documenting REST and GraphQL APIs.
+homepage: https://www.postman.com/
+categories:
+  - dev-tools
+tags:
+  - api
+  - http
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Postman.Postman
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: postman
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: postman
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: postman
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.getpostman.Postman
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - bruno
+  - hoppscotch
+  - insomnia
+presets:
+  - developer
+  - developer-no-ai
+  - web

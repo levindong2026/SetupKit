@@ -1,0 +1,37 @@
+id: whatsapp
+name: WhatsApp
+summary: Cross-platform messaging desktop app for personal and group chats.
+homepage: https://www.whatsapp.com/download
+categories:
+  - communication
+tags:
+  - chat
+  - messaging
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: WhatsApp.WhatsApp
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: whatsapp
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: whatsapp
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: whatsapp
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - signal
+  - telegram

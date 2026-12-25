@@ -1,0 +1,41 @@
+id: uv
+name: uv
+summary: Extremely fast Python package and project manager from Astral, written in Rust.
+homepage: https://docs.astral.sh/uv/
+categories:
+  - dev-tools
+tags:
+  - python
+  - package-manager
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: astral-sh.uv
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: uv
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: uv
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: uv
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - pycharm
+  - python
+presets:
+  - developer
+  - developer-no-ai

@@ -1,0 +1,55 @@
+id: maven
+name: Apache Maven
+summary: Build automation and dependency management for Java projects.
+homepage: https://maven.apache.org/
+categories:
+  - dev-tools
+tags:
+  - java
+  - build
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Apache.Maven
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: maven
+      bucket: java
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: maven
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: maven
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: maven
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: maven
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: maven
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - gradle
+  - intellij-idea
+  - temurin-jdk
+presets:
+  - java

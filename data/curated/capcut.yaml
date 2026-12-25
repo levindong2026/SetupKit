@@ -1,0 +1,29 @@
+id: capcut
+name: CapCut
+summary: Free video editor with templates, captions, and effects for short-form content.
+homepage: https://www.capcut.com/
+categories:
+  - media
+  - design
+tags:
+  - video
+  - editor
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: ByteDance.CapCut
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: capcut
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - handbrake
+  - obs-studio

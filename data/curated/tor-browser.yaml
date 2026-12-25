@@ -1,0 +1,39 @@
+id: tor-browser
+name: Tor Browser
+summary: Privacy-focused Firefox-based browser that routes traffic over the Tor network.
+homepage: https://www.torproject.org/
+categories:
+  - browsers
+  - security
+tags:
+  - browser
+  - privacy
+  - tor
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: TorProject.TorBrowser
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: tor-browser
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: tor-browser
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: tor-browser
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - brave
+  - firefox

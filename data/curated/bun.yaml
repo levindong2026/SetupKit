@@ -1,0 +1,38 @@
+id: bun
+name: Bun
+summary: All-in-one JavaScript runtime, bundler, test runner, and package manager.
+homepage: https://bun.sh/
+categories:
+  - dev-tools
+tags:
+  - runtime
+  - javascript
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Oven-sh.Bun
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: bun
+      bucket: main
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: bun
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - deno
+  - node
+  - pnpm
+  - yarn
+presets:
+  - web

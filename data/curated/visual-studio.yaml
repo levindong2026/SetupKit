@@ -1,0 +1,36 @@
+id: visual-studio
+name: Visual Studio Community
+summary: Full-featured Windows IDE for .NET, C++, and Azure with a free Community edition.
+homepage: https://visualstudio.microsoft.com/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - ide
+  - dotnet
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.VisualStudio.2022.Community
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: visualstudio2022community
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - clion
+  - cmake
+  - dotnet-sdk
+  - eclipse-ide
+  - intellij-idea
+  - jetbrains-toolbox
+  - pycharm
+  - rider
+  - webstorm

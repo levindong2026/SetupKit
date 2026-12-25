@@ -1,0 +1,37 @@
+id: wireshark
+name: Wireshark
+summary: Industry-standard network protocol analyzer for packet capture and debugging.
+homepage: https://www.wireshark.org/
+categories:
+  - dev-tools
+  - security
+tags:
+  - networking
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: WiresharkFoundation.Wireshark
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: wireshark
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: wireshark
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: wireshark
+      tier: A
+      unverified: true
+status: active
+presets:
+  - devops

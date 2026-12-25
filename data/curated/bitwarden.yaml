@@ -1,0 +1,50 @@
+id: bitwarden
+name: Bitwarden
+summary: Open-source password manager with cross-device sync and self-hosting support.
+homepage: https://bitwarden.com/
+categories:
+  - security
+  - utilities
+tags:
+  - passwords
+  - open-source
+  - security
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Bitwarden.Bitwarden
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: bitwarden
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: bitwarden
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: bitwarden
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.bitwarden.desktop
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - 1password
+  - keepassxc
+presets:
+  - developer-no-ai
+  - gamer
+  - minimal
+  - student

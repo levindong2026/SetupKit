@@ -1,0 +1,36 @@
+id: flow-launcher
+name: Flow Launcher
+summary: Open-source quick file search and app launcher for Windows.
+homepage: https://www.flowlauncher.com/
+categories:
+  - launchers
+  - utilities
+tags:
+  - launcher
+  - open-source
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: Flow-Launcher.Flow-Launcher
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: flow-launcher
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: flow-launcher
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alfred
+  - powertoys
+  - raycast
+presets:
+  - developer-no-ai

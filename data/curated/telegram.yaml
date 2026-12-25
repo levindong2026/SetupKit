@@ -1,0 +1,45 @@
+id: telegram
+name: Telegram
+summary: Fast, secure messaging desktop client with channels and large file sharing.
+homepage: https://desktop.telegram.org/
+categories:
+  - communication
+tags:
+  - chat
+  - messaging
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Telegram.TelegramDesktop
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: telegram
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: telegram
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: telegram
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.telegram.desktop
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - signal
+  - whatsapp
+presets:
+  - student

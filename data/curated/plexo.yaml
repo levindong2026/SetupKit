@@ -1,0 +1,24 @@
+id: plexo
+name: Plexo
+summary:
+  Open-source download manager that combines multiple internet connections for faster file
+  and torrent downloads.
+homepage: https://getplexo.app/
+categories:
+  - utilities
+tags:
+  - download
+  - open-source
+  - github
+  - cross-platform
+tier: B
+platforms: []
+install: {}
+manual:
+  type: direct
+  url: https://getplexo.app/
+  reason: Free GitHub releases for macOS, Windows, and Linux — package managers not published yet.
+status: active
+compareWith:
+  - motrix
+  - qbittorrent

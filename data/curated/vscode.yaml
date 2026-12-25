@@ -1,0 +1,59 @@
+id: vscode
+name: Visual Studio Code
+summary: Extensible cross-platform code editor with rich debugging and extension ecosystem.
+homepage: https://code.visualstudio.com/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - editor
+  - ide
+  - typescript
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.VisualStudioCode
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: vscode
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: vscode
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: visual-studio-code
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.visualstudio.code
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - cursor
+  - helix
+  - intellij-idea
+  - neovim
+  - notepadplusplus
+  - pycharm
+  - sublime-text
+  - zed
+presets:
+  - developer
+  - developer-no-ai
+  - devops
+  - java
+  - minimal
+  - student
+  - web

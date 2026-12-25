@@ -1,0 +1,45 @@
+id: zoom
+name: Zoom
+summary: Video conferencing and screen-sharing desktop client.
+homepage: https://zoom.us/
+categories:
+  - communication
+tags:
+  - video
+  - meetings
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Zoom.Zoom
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: zoom
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: zoom
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: zoom
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: us.zoom.Zoom
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - microsoft-teams
+  - slack
+presets:
+  - student

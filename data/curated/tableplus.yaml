@@ -1,0 +1,35 @@
+id: tableplus
+name: TablePlus
+summary: Native GUI client for PostgreSQL, MySQL, SQLite, Redis, and other databases.
+homepage: https://tableplus.com/
+categories:
+  - dev-tools
+tags:
+  - database
+  - sql
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: TablePlus.TablePlus
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: tableplus
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: tableplus
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - dbeaver
+  - mongodb-compass
+  - mysql-workbench
+  - pgadmin

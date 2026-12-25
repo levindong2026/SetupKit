@@ -1,0 +1,38 @@
+id: dropbox
+name: Dropbox
+summary: Cloud file sync and sharing desktop client with selective sync.
+homepage: https://www.dropbox.com/
+categories:
+  - utilities
+tags:
+  - cloud
+  - sync
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Dropbox.Dropbox
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: dropbox
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: dropbox
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: dropbox
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - google-drive
+  - mega
+  - microsoft-onedrive

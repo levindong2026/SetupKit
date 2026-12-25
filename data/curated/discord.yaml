@@ -1,0 +1,46 @@
+id: discord
+name: Discord
+summary: Voice, video, and text chat platform for communities and gaming.
+homepage: https://discord.com/
+categories:
+  - communication
+tags:
+  - chat
+  - voice
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Discord.Discord
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: discord
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: discord
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: discord
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.discordapp.Discord
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - microsoft-teams
+  - slack
+presets:
+  - gamer
+  - student

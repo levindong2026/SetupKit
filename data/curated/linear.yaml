@@ -1,0 +1,25 @@
+id: linear
+name: Linear
+summary: Fast issue tracking and project planning tool for modern software teams.
+homepage: https://linear.app/
+categories:
+  - utilities
+  - dev-tools
+tags:
+  - project-management
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: linear
+      tier: A
+      unverified: true
+manual:
+  type: direct
+  url: https://linear.app/download
+  reason: Download the desktop app or use Linear in your browser.
+status: active
+compareWith:
+  - notion

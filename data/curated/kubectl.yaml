@@ -1,0 +1,39 @@
+id: kubectl
+name: kubectl
+summary: Official command-line tool for controlling Kubernetes clusters.
+homepage: https://kubernetes.io/docs/reference/kubectl/
+categories:
+  - dev-tools
+tags:
+  - kubernetes
+  - containers
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Kubernetes.kubectl
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: kubectl
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: kubernetes-cli
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: kubernetes-cli
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - terraform
+presets:
+  - devops

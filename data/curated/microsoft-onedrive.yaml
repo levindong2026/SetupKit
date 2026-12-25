@@ -1,0 +1,38 @@
+id: microsoft-onedrive
+name: Microsoft OneDrive
+summary: Cloud file sync client for personal and Microsoft 365 OneDrive accounts.
+homepage: https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage
+categories:
+  - utilities
+tags:
+  - cloud
+  - sync
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.OneDrive
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: onedrive
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: onedrive
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: onedrive
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - dropbox
+  - google-drive
+  - mega

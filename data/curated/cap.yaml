@@ -1,0 +1,32 @@
+id: cap
+name: Cap
+summary: Open-source Loom alternative for beautiful, shareable screen recordings you can self-host.
+homepage: https://cap.so/
+categories:
+  - media
+  - utilities
+tags:
+  - recording
+  - open-source
+  - github
+  - loom-alternative
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: cap
+      tier: A
+      unverified: true
+manual:
+  type: direct
+  url: https://cap.so/download
+  reason: Desktop apps for macOS, Windows, and Linux.
+status: active
+compareWith:
+  - loom
+  - obs-studio
+  - sharex
+presets:
+  - designer

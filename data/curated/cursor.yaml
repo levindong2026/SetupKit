@@ -1,0 +1,37 @@
+id: cursor
+name: Cursor
+summary: AI-first code editor built on VS Code with inline diffs and codebase chat.
+homepage: https://www.cursor.com/
+categories:
+  - editors
+  - ai
+tags:
+  - editor
+  - ai
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Anysphere.Cursor
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: cursor
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - helix
+  - intellij-idea
+  - neovim
+  - notepadplusplus
+  - pycharm
+  - sublime-text
+  - vscode
+  - zed
+presets:
+  - developer

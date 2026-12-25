@@ -1,0 +1,45 @@
+id: handbrake
+name: HandBrake
+summary: Open-source video transcoder for converting video between formats.
+homepage: https://handbrake.fr/
+categories:
+  - media
+  - utilities
+tags:
+  - video
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: HandBrake.HandBrake
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: handbrake
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: handbrake
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: handbrake-app
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: fr.handbrake.ghb
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - audacity
+  - capcut
+  - obs-studio

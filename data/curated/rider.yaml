@@ -1,0 +1,45 @@
+id: rider
+name: Rider
+summary: Cross-platform .NET IDE from JetBrains with deep Unity and ASP.NET support.
+homepage: https://www.jetbrains.com/rider/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - ide
+  - dotnet
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: JetBrains.Rider
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: rider
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: jetbrains-rider
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: rider
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - clion
+  - dotnet-sdk
+  - eclipse-ide
+  - intellij-idea
+  - jetbrains-toolbox
+  - pycharm
+  - visual-studio
+  - webstorm

@@ -1,0 +1,28 @@
+id: process-explorer
+name: Process Explorer
+summary: Advanced Windows process viewer from Sysinternals with handles and DLL insight.
+homepage: https://learn.microsoft.com/sysinternals/downloads/process-explorer
+categories:
+  - utilities
+tags:
+  - windows
+  - sysinternals
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.Sysinternals.ProcessExplorer
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: procexp
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: procexp
+      tier: A
+      unverified: true
+status: active

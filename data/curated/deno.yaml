@@ -1,0 +1,40 @@
+id: deno
+name: Deno
+summary: Modern JavaScript and TypeScript runtime with secure defaults and built-in tooling.
+homepage: https://deno.com/
+categories:
+  - dev-tools
+tags:
+  - runtime
+  - javascript
+  - typescript
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: DenoLand.Deno
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: deno
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: deno
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: deno
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - bun
+  - node
+presets:
+  - web

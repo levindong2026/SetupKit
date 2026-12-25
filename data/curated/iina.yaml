@@ -1,0 +1,23 @@
+id: iina
+name: IINA
+summary: Modern open-source media player built natively for macOS.
+homepage: https://iina.io/
+categories:
+  - media
+tags:
+  - video
+  - macos
+  - open-source
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: iina
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - mpv
+  - vlc

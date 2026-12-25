@@ -1,0 +1,48 @@
+id: pycharm
+name: PyCharm Community
+summary: JetBrains Python IDE with debugging, virtualenvs, and scientific tooling.
+homepage: https://www.jetbrains.com/pycharm/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - ide
+  - python
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: JetBrains.PyCharm.Community
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: pycharm
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: pycharm-community
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: pycharm-ce
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - clion
+  - cursor
+  - eclipse-ide
+  - intellij-idea
+  - jetbrains-toolbox
+  - python
+  - rider
+  - uv
+  - visual-studio
+  - vscode
+  - webstorm

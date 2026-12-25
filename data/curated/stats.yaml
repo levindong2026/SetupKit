@@ -1,0 +1,21 @@
+id: stats
+name: Stats
+summary: Free macOS menu bar monitor for CPU, GPU, memory, disk, battery, and network.
+homepage: https://github.com/exelban/stats
+categories:
+  - utilities
+tags:
+  - macos
+  - open-source
+  - github
+  - monitoring
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: stats
+      tier: A
+      unverified: true
+status: active

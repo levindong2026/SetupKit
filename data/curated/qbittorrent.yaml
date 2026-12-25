@@ -1,0 +1,46 @@
+id: qbittorrent
+name: qBittorrent
+summary: Free BitTorrent client with a clean UI and built-in search.
+homepage: https://www.qbittorrent.org/
+categories:
+  - utilities
+  - media
+tags:
+  - torrent
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: qBittorrent.qBittorrent
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: qbittorrent
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: qbittorrent
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: qbittorrent
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.qbittorrent.qBittorrent
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - motrix
+  - plexo
+presets:
+  - gamer

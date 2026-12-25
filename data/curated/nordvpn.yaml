@@ -1,0 +1,37 @@
+id: nordvpn
+name: NordVPN
+summary: Commercial VPN with threat protection, Meshnet, and large server coverage.
+homepage: https://nordvpn.com/
+categories:
+  - security
+tags:
+  - vpn
+  - privacy
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: NordSecurity.NordVPN
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: nordvpn
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: nordvpn
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: nordvpn
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - mullvad-vpn
+  - proton-vpn

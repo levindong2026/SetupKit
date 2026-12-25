@@ -1,0 +1,49 @@
+id: wezterm
+name: WezTerm
+summary: Cross-platform GPU-accelerated terminal emulator configured in Lua.
+homepage: https://wezfurlong.org/wezterm/
+categories:
+  - terminals
+  - dev-tools
+tags:
+  - terminal
+  - cross-platform
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: wez.wezterm
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: wezterm
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: wezterm
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: wezterm
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.wezfurlong.wezterm
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - ghostty
+  - iterm2
+  - kitty
+  - tabby
+  - warp

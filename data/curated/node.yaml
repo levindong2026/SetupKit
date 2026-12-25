@@ -1,0 +1,61 @@
+id: node
+name: Node.js
+summary: JavaScript runtime built on Chrome's V8 JavaScript engine.
+homepage: https://nodejs.org/
+categories:
+  - dev-tools
+tags:
+  - runtime
+  - javascript
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: OpenJS.NodeJS.LTS
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: nodejs-lts
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: nodejs-lts
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: node
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: nodejs
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: nodejs
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: nodejs
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - bun
+  - deno
+  - php
+  - pnpm
+  - ruby
+  - webstorm
+presets:
+  - developer
+  - developer-no-ai
+  - student
+  - web

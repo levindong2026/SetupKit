@@ -1,0 +1,55 @@
+id: gradle
+name: Gradle
+summary: Flexible build tool for Java, Kotlin, Android, and multi-language projects.
+homepage: https://gradle.org/
+categories:
+  - dev-tools
+tags:
+  - java
+  - build
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Gradle.Gradle
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: gradle
+      bucket: java
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: gradle
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: gradle
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: gradle
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: gradle
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: gradle
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - intellij-idea
+  - maven
+  - temurin-jdk
+presets:
+  - java

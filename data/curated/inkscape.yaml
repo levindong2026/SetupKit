@@ -1,0 +1,57 @@
+id: inkscape
+name: Inkscape
+summary: Professional open-source vector graphics editor using SVG.
+homepage: https://inkscape.org/
+categories:
+  - design
+tags:
+  - vector
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Inkscape.Inkscape
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: inkscape
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: inkscape
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: inkscape
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: inkscape
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: inkscape
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: inkscape
+      tier: A
+      unverified: true
+    - manager: flatpak
+      package_id: org.inkscape.Inkscape
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - blender
+  - gimp
+presets:
+  - designer

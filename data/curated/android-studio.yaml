@@ -1,0 +1,45 @@
+id: android-studio
+name: Android Studio
+summary: Official IDE for Android app development powered by IntelliJ.
+homepage: https://developer.android.com/studio
+categories:
+  - editors
+  - dev-tools
+tags:
+  - android
+  - ide
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Google.AndroidStudio
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: android-studio
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: androidstudio
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: android-studio
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - clion
+  - eclipse-ide
+  - intellij-idea
+  - jetbrains-toolbox
+  - pycharm
+  - rider
+  - temurin-jdk
+  - visual-studio
+  - webstorm

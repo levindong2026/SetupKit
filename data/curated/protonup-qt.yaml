@@ -1,0 +1,20 @@
+id: protonup-qt
+name: ProtonUp-Qt
+summary: Install and manage Proton-GE and Wine compatibility tools for Steam and Lutris.
+homepage: https://davidotek.github.io/protonup-qt/
+categories:
+  - utilities
+tags:
+  - gaming
+  - linux
+  - open-source
+tier: A
+platforms:
+  - linux
+install:
+  linux:
+    - manager: flatpak
+      package_id: net.davidotek.pupgui2
+      tier: A
+      unverified: true
+status: active

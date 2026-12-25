@@ -1,0 +1,29 @@
+id: nanazip
+name: NanaZip
+summary: Modern open-source 7-Zip fork for Windows with Windows 11 context menus.
+homepage: https://github.com/M2Team/NanaZip
+categories:
+  - utilities
+tags:
+  - archive
+  - open-source
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: M2Team.NanaZip
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: nanazip
+      bucket: extras
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - 7zip
+  - keka
+  - peazip

@@ -1,0 +1,27 @@
+id: claude
+name: Claude
+summary: Official desktop app for Anthropic's Claude assistant.
+homepage: https://claude.ai/download
+categories:
+  - ai
+tags:
+  - ai
+  - assistant
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Anthropic.Claude
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: claude
+      tier: A
+      unverified: true
+status: active
+presets:
+  - developer

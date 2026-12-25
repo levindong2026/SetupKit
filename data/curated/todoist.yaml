@@ -1,0 +1,35 @@
+id: todoist
+name: Todoist
+summary: Cross-platform task manager with projects, labels, and natural-language due dates.
+homepage: https://todoist.com/
+categories:
+  - utilities
+  - notes
+tags:
+  - tasks
+  - productivity
+tier: A
+platforms:
+  - windows
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Doist.Todoist
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: todoist
+      bucket: extras
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.todoist.Todoist
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - ticktick
+presets:
+  - student

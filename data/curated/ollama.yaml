@@ -1,0 +1,34 @@
+id: ollama
+name: Ollama
+summary: Run open-weights large language models locally from your terminal.
+homepage: https://ollama.com/
+categories:
+  - ai
+  - dev-tools
+tags:
+  - ai
+  - local-llm
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Ollama.Ollama
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: ollama
+      bucket: main
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: ollama
+      tier: A
+      unverified: true
+status: active
+presets:
+  - developer

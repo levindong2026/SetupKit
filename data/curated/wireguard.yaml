@@ -1,0 +1,51 @@
+id: wireguard
+name: WireGuard
+summary: Modern, high-performance VPN protocol with simple key-based configuration.
+homepage: https://www.wireguard.com/
+categories:
+  - security
+  - utilities
+tags:
+  - vpn
+  - networking
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: WireGuard.WireGuard
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: wireguard
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: wireguard
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: wireguard-tools
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: wireguard
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: wireguard-tools
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: wireguard-tools
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - tailscale

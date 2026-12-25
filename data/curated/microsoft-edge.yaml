@@ -1,0 +1,42 @@
+id: microsoft-edge
+name: Microsoft Edge
+summary: Chromium-based browser with Collections, vertical tabs, and Windows integration.
+homepage: https://www.microsoft.com/edge
+categories:
+  - browsers
+tags:
+  - browser
+  - chromium
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Microsoft.Edge
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: microsoft-edge
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: microsoft-edge
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: microsoft-edge
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - arc
+  - brave
+  - dia
+  - firefox
+  - floorp
+  - google-chrome
+  - zen-browser

@@ -1,0 +1,35 @@
+id: putty
+name: PuTTY
+summary: Classic free SSH, Telnet, and serial client for Windows administrators.
+homepage: https://www.putty.org/
+categories:
+  - terminals
+  - utilities
+tags:
+  - ssh
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: PuTTY.PuTTY
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: putty
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: putty
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - powershell
+  - tabby
+  - warp
+  - windows-terminal

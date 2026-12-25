@@ -1,0 +1,39 @@
+id: google-drive
+name: Google Drive
+summary: Desktop sync client for Google Drive files with streaming and mirror modes.
+homepage: https://www.google.com/drive/download/
+categories:
+  - utilities
+tags:
+  - cloud
+  - sync
+  - storage
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Google.GoogleDrive
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: google-drive-file-stream
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: google-drive-file-stream
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: google-drive
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - dropbox
+  - mega
+  - microsoft-onedrive

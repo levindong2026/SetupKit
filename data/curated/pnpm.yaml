@@ -1,0 +1,50 @@
+id: pnpm
+name: pnpm
+summary: Fast, disk-efficient Node.js package manager with strict dependency isolation.
+homepage: https://pnpm.io/
+categories:
+  - dev-tools
+tags:
+  - node
+  - javascript
+  - package-manager
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: pnpm.pnpm
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: pnpm
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: pnpm
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: pnpm
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: pnpm
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - bun
+  - node
+  - webstorm
+  - yarn
+presets:
+  - developer
+  - developer-no-ai
+  - web

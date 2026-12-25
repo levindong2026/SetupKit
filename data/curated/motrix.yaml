@@ -1,0 +1,41 @@
+id: motrix
+name: Motrix
+summary: Full-featured open-source download manager with a clean UI for HTTP, FTP, BT, and magnet links.
+homepage: https://motrix.app/
+categories:
+  - utilities
+tags:
+  - download
+  - open-source
+  - github
+  - torrent
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: scoop
+      package_id: motrix
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: motrix
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: motrix
+      tier: A
+      unverified: true
+manual:
+  type: direct
+  url: https://motrix.app/
+  reason: Windows and Linux installers on the official site when winget is unavailable.
+status: active
+compareWith:
+  - plexo
+  - qbittorrent
+presets:
+  - gamer

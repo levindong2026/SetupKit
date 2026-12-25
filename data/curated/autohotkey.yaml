@@ -1,0 +1,32 @@
+id: autohotkey
+name: AutoHotkey
+summary: Windows scripting language for hotkeys, remaps, and desktop automation.
+homepage: https://www.autohotkey.com/
+categories:
+  - utilities
+  - window-tools
+tags:
+  - automation
+  - windows
+  - open-source
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: AutoHotkey.AutoHotkey
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: autohotkey
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: autohotkey
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - powertoys

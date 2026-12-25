@@ -1,0 +1,35 @@
+id: rustdesk
+name: RustDesk
+summary: Open-source remote desktop alternative you can self-host for private access.
+homepage: https://rustdesk.com/
+categories:
+  - utilities
+tags:
+  - remote-desktop
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: scoop
+      package_id: rustdesk
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: rustdesk
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.rustdesk.RustDesk
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - anydesk
+  - teamviewer

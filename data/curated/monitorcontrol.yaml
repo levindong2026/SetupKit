@@ -1,0 +1,25 @@
+id: monitorcontrol
+name: MonitorControl
+summary: Control external display brightness and volume from the Mac keyboard and menu bar.
+homepage: https://github.com/MonitorControl/MonitorControl
+categories:
+  - window-tools
+  - utilities
+tags:
+  - macos
+  - open-source
+  - github
+  - display
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: monitorcontrol
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - aerospace
+  - rectangle

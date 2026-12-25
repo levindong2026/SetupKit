@@ -1,0 +1,37 @@
+id: github-desktop
+name: GitHub Desktop
+summary: Friendly GUI for cloning, branching, committing, and opening pull requests.
+homepage: https://desktop.github.com/
+categories:
+  - dev-tools
+tags:
+  - git
+  - github
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: GitHub.GitHubDesktop
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: github
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: github-desktop
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: github
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - git
+  - github-cli

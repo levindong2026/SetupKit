@@ -1,0 +1,49 @@
+id: webstorm
+name: WebStorm
+summary: JetBrains IDE for JavaScript, TypeScript, React, and modern web stacks.
+homepage: https://www.jetbrains.com/webstorm/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - ide
+  - javascript
+  - typescript
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: JetBrains.WebStorm
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: webstorm
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: webstorm
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: webstorm
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - clion
+  - eclipse-ide
+  - intellij-idea
+  - jetbrains-toolbox
+  - node
+  - pnpm
+  - pycharm
+  - rider
+  - visual-studio
+presets:
+  - web

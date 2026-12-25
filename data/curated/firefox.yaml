@@ -1,0 +1,71 @@
+id: firefox
+name: Firefox
+summary: Fast, privacy-focused open-source web browser by Mozilla.
+homepage: https://www.mozilla.org/firefox/
+categories:
+  - browsers
+tags:
+  - browser
+  - open-source
+  - privacy
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Mozilla.Firefox
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: firefox
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: firefox
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: firefox
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: firefox
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: firefox
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: firefox
+      tier: A
+      unverified: true
+    - manager: flatpak
+      package_id: org.mozilla.firefox
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - arc
+  - brave
+  - dia
+  - floorp
+  - google-chrome
+  - microsoft-edge
+  - opera
+  - tor-browser
+  - vivaldi
+  - zen-browser
+presets:
+  - designer
+  - developer
+  - developer-no-ai
+  - minimal
+  - student
+  - web

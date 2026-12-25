@@ -1,0 +1,20 @@
+id: jan
+name: Jan
+summary: Open-source ChatGPT alternative that runs 100% offline on your computer.
+homepage: https://jan.ai/
+categories:
+  - ai
+tags:
+  - ai
+  - local-llm
+  - open-source
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: jan
+      tier: A
+      unverified: true
+status: active

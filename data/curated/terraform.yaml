@@ -1,0 +1,39 @@
+id: terraform
+name: Terraform
+summary: Infrastructure as code tool to provision cloud and on-prem resources.
+homepage: https://www.terraform.io/
+categories:
+  - dev-tools
+tags:
+  - iac
+  - cloud
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Hashicorp.Terraform
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: terraform
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: terraform
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: terraform
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - kubectl
+presets:
+  - devops

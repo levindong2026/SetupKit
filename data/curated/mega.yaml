@@ -1,0 +1,41 @@
+id: mega
+name: MEGA
+summary: Encrypted cloud storage desktop sync client with generous free-tier quotas.
+homepage: https://mega.io/
+categories:
+  - utilities
+tags:
+  - cloud
+  - sync
+  - storage
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Mega.MEGASync
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: megasync
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: mega
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: nz.mega.MEGAsync
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - dropbox
+  - google-drive
+  - microsoft-onedrive

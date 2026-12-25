@@ -1,0 +1,62 @@
+id: obs-studio
+name: OBS Studio
+summary: Free and open-source software for video recording and live streaming.
+homepage: https://obsproject.com/
+categories:
+  - media
+tags:
+  - streaming
+  - recording
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: OBSProject.OBSStudio
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: obs-studio
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: obs-studio
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: obs
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: obs-studio
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: obs-studio
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: obs-studio
+      tier: A
+      unverified: true
+    - manager: flatpak
+      package_id: com.obsproject.Studio
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - audacity
+  - cap
+  - capcut
+  - handbrake
+  - loom
+  - sharex
+presets:
+  - gamer

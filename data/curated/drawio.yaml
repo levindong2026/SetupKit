@@ -1,0 +1,47 @@
+id: drawio
+name: draw.io
+summary: Free desktop diagramming tool for flowcharts, architecture, and UML.
+homepage: https://github.com/jgraph/drawio-desktop
+categories:
+  - design
+  - dev-tools
+tags:
+  - diagrams
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: JGraph.Draw
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: draw.io
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: drawio
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: drawio
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.jgraph.drawio.desktop
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - canva
+  - excalidraw
+  - figma
+presets:
+  - designer

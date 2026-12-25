@@ -1,0 +1,40 @@
+id: mullvad-vpn
+name: Mullvad VPN
+summary: Privacy-first VPN that accepts anonymous payment and publishes audited clients.
+homepage: https://mullvad.net/
+categories:
+  - security
+tags:
+  - vpn
+  - privacy
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: MullvadVPN.MullvadVPN
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: mullvadvpn
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: mullvad-vpn
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: net.mullvad.MullvadVPN
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - nordvpn
+  - proton-vpn

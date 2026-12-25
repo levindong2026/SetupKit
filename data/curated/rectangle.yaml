@@ -1,0 +1,27 @@
+id: rectangle
+name: Rectangle
+summary: Move and resize windows on macOS using keyboard shortcuts or snap areas.
+homepage: https://rectangleapp.com/
+categories:
+  - window-tools
+  - utilities
+tags:
+  - window-manager
+  - macos
+  - open-source
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: rectangle
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - aerospace
+  - alt-tab
+  - monitorcontrol
+presets:
+  - designer

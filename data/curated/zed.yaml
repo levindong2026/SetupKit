@@ -1,0 +1,40 @@
+id: zed
+name: Zed
+summary: High-performance, multiplayer code editor written in Rust.
+homepage: https://zed.dev/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - editor
+  - rust
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: ZedIndustries.Zed
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: zed
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: dev.zed.Zed
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - cursor
+  - helix
+  - neovim
+  - notepadplusplus
+  - sublime-text
+  - vscode

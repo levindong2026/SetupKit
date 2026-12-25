@@ -1,0 +1,55 @@
+id: obsidian
+name: Obsidian
+summary: Private, local-first Markdown knowledge base with graph view and plugins.
+homepage: https://obsidian.md/
+categories:
+  - notes
+tags:
+  - markdown
+  - notes
+  - pkm
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Obsidian.Obsidian
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: obsidian
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: obsidian
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: obsidian
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: md.obsidian.Obsidian
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - affine
+  - appflowy
+  - evernote
+  - joplin
+  - logseq
+  - notion
+  - zotero
+presets:
+  - designer
+  - developer
+  - developer-no-ai
+  - minimal
+  - student

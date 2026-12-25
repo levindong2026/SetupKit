@@ -1,0 +1,41 @@
+id: notion
+name: Notion
+summary: Connected workspace for docs, wikis, tasks, and team notes.
+homepage: https://www.notion.so/
+categories:
+  - notes
+tags:
+  - notes
+  - workspace
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Notion.Notion
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: notion
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: notion
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - affine
+  - appflowy
+  - evernote
+  - joplin
+  - linear
+  - logseq
+  - obsidian
+  - zotero
+presets:
+  - student

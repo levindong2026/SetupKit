@@ -1,0 +1,44 @@
+id: insomnia
+name: Insomnia
+summary: Collaborative API client for REST, GraphQL, and gRPC requests.
+homepage: https://insomnia.rest/
+categories:
+  - dev-tools
+tags:
+  - api
+  - http
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Insomnia.Insomnia
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: insomnia
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: insomnia-rest-api-client
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: insomnia
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: rest.insomnia.Insomnia
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - bruno
+  - hoppscotch
+  - postman

@@ -1,0 +1,35 @@
+id: loom
+name: Loom
+summary: Async video messaging for screen recording, camera capture, and shareable clips.
+homepage: https://www.loom.com/
+categories:
+  - communication
+  - media
+tags:
+  - video
+  - screen-recording
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Loom.Loom
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: loom
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: loom
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - cap
+  - obs-studio
+  - sharex

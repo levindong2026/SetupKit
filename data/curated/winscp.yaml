@@ -1,0 +1,29 @@
+id: winscp
+name: WinSCP
+summary: Windows SFTP, FTP, and SCP client with a dual-pane file manager.
+homepage: https://winscp.net/
+categories:
+  - utilities
+  - dev-tools
+tags:
+  - sftp
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: WinSCP.WinSCP
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: winscp
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: winscp
+      tier: A
+      unverified: true
+status: active

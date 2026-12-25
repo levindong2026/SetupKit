@@ -1,0 +1,50 @@
+id: ffmpeg
+name: FFmpeg
+summary: Complete command-line toolkit to record, convert, and stream audio and video.
+homepage: https://ffmpeg.org/
+categories:
+  - media
+  - dev-tools
+tags:
+  - video
+  - audio
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Gyan.FFmpeg
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: ffmpeg
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: ffmpeg
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: ffmpeg
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: ffmpeg
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: ffmpeg
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: ffmpeg
+      tier: A
+      unverified: true
+status: active

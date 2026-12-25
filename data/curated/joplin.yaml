@@ -1,0 +1,48 @@
+id: joplin
+name: Joplin
+summary: Open-source note-taking and to-do app with end-to-end encrypted sync.
+homepage: https://joplinapp.org/
+categories:
+  - notes
+tags:
+  - markdown
+  - open-source
+  - e2ee
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Joplin.Joplin
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: joplin
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: joplin
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: joplin
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: net.cozic.joplin_desktop
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - affine
+  - appflowy
+  - evernote
+  - logseq
+  - notion
+  - obsidian

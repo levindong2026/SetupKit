@@ -1,0 +1,41 @@
+id: arc
+name: Arc
+summary: Workspace-centric browser with vertical tabs and command bar.
+homepage: https://arc.net/
+categories:
+  - browsers
+tags:
+  - browser
+  - productivity
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: TheBrowserCompany.Arc
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: arc
+      tier: A
+      unverified: true
+status: sunset
+statusNote:
+  The Browser Company is shutting Arc down on December 22, 2026. Prefer Dia or another
+  browser for new setups.
+statusUntil: 2026-12-22
+successors:
+  - dia
+  - zen-browser
+  - brave
+compareWith:
+  - brave
+  - dia
+  - firefox
+  - floorp
+  - google-chrome
+  - microsoft-edge
+  - zen-browser

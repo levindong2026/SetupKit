@@ -1,0 +1,45 @@
+id: clion
+name: CLion
+summary: JetBrains C and C++ IDE with CMake, debugger, and remote toolchain support.
+homepage: https://www.jetbrains.com/clion/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - ide
+  - cpp
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: JetBrains.CLion
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: clion
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: clion-ide
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: clion
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - cmake
+  - eclipse-ide
+  - intellij-idea
+  - jetbrains-toolbox
+  - pycharm
+  - rider
+  - visual-studio
+  - webstorm

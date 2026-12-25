@@ -1,0 +1,41 @@
+id: kitty
+name: kitty
+summary: Fast, feature-rich, GPU-based terminal emulator supporting ligatures and kittens.
+homepage: https://sw.kovidgoyal.net/kitty/
+categories:
+  - terminals
+tags:
+  - terminal
+  - gpu
+  - open-source
+tier: A
+platforms:
+  - macos
+  - linux
+install:
+  macos:
+    - manager: brew-cask
+      package_id: kitty
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: kitty
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: kitty
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: kitty
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - ghostty
+  - iterm2
+  - tabby
+  - warp
+  - wezterm

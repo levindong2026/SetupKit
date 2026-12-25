@@ -1,0 +1,41 @@
+id: podman-desktop
+name: Podman Desktop
+summary: Desktop UI for Podman containers and Kubernetes workflows without a daemon VM.
+homepage: https://podman-desktop.io/
+categories:
+  - dev-tools
+tags:
+  - containers
+  - kubernetes
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: RedHat.Podman-Desktop
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: podman-desktop
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: podman-desktop
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: io.podman_desktop.PodmanDesktop
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - docker-desktop
+  - orbstack
+  - rancher-desktop

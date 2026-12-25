@@ -1,0 +1,32 @@
+id: iterm2
+name: iTerm2
+summary: Feature-rich terminal emulator for macOS with split panes and tmux integration.
+homepage: https://iterm2.com/
+categories:
+  - terminals
+tags:
+  - terminal
+  - macos
+  - open-source
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: iterm2
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - ghostty
+  - kitty
+  - tabby
+  - warp
+  - wezterm
+presets:
+  - developer
+  - developer-no-ai
+  - devops
+  - minimal

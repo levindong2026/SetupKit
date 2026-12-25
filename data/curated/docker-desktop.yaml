@@ -1,0 +1,41 @@
+id: docker-desktop
+name: Docker Desktop
+summary: Container runtime and GUI for building and running containerized applications.
+homepage: https://www.docker.com/products/docker-desktop/
+categories:
+  - dev-tools
+tags:
+  - containers
+  - docker
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Docker.DockerDesktop
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: docker-desktop
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: docker-desktop
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - orbstack
+  - podman-desktop
+  - rancher-desktop
+  - utm
+  - virtualbox
+presets:
+  - developer
+  - developer-no-ai
+  - devops
+  - java
+  - web

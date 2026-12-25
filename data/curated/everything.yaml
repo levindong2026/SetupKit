@@ -1,0 +1,29 @@
+id: everything
+name: Everything
+summary: Instant Windows filename search that indexes NTFS volumes in seconds.
+homepage: https://www.voidtools.com/
+categories:
+  - utilities
+  - launchers
+tags:
+  - search
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: voidtools.Everything
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: everything
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: everything
+      tier: A
+      unverified: true
+status: active

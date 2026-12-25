@@ -1,0 +1,38 @@
+id: virtualbox
+name: VirtualBox
+summary: Free cross-platform virtualization for running guest operating systems.
+homepage: https://www.virtualbox.org/
+categories:
+  - dev-tools
+  - utilities
+tags:
+  - vm
+  - virtualization
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Oracle.VirtualBox
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: virtualbox
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: virtualbox
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: virtualbox
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - docker-desktop
+  - utm

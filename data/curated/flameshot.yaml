@@ -1,0 +1,34 @@
+id: flameshot
+name: Flameshot
+summary: Powerful open-source screenshot tool with annotation and upload helpers.
+homepage: https://flameshot.org/
+categories:
+  - utilities
+tags:
+  - screenshot
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: scoop
+      package_id: flameshot
+      bucket: extras
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: flameshot
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: org.flameshot.Flameshot
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - sharex

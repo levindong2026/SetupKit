@@ -1,0 +1,37 @@
+id: syncthing
+name: Syncthing
+summary: Peer-to-peer continuous file synchronization without a central cloud account.
+homepage: https://syncthing.net/
+categories:
+  - utilities
+tags:
+  - sync
+  - open-source
+  - p2p
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Syncthing.Syncthing
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: syncthing
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: syncthing
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: syncthing
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - localsend

@@ -1,0 +1,37 @@
+id: unity-hub
+name: Unity Hub
+summary: Installer and project manager for Unity Editor versions and templates.
+homepage: https://unity.com/download
+categories:
+  - dev-tools
+  - media
+tags:
+  - gamedev
+  - engine
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Unity.UnityHub
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: unityhub
+      bucket: games
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: unity-hub
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: unity-hub
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - godot

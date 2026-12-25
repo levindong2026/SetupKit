@@ -1,0 +1,52 @@
+id: intellij-idea
+name: IntelliJ IDEA Community
+summary: JetBrains Java and Kotlin IDE with smart refactoring, debugging, and Maven/Gradle support.
+homepage: https://www.jetbrains.com/idea/
+categories:
+  - editors
+  - dev-tools
+tags:
+  - ide
+  - java
+  - kotlin
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: JetBrains.IntelliJIDEA.Community
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: idea
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: intellijidea-community
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: intellij-idea-ce
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - android-studio
+  - clion
+  - cursor
+  - eclipse-ide
+  - gradle
+  - jetbrains-toolbox
+  - maven
+  - pycharm
+  - rider
+  - temurin-jdk
+  - visual-studio
+  - vscode
+  - webstorm
+presets:
+  - java

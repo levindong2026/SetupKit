@@ -1,0 +1,40 @@
+id: appflowy
+name: AppFlowy
+summary: Open-source Notion alternative for notes, wikis, and project boards you can self-host.
+homepage: https://www.appflowy.io/
+categories:
+  - notes
+tags:
+  - notes
+  - open-source
+  - github
+  - notion-alternative
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: AppFlowy.AppFlowy
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: appflowy
+      tier: A
+      unverified: true
+manual:
+  type: direct
+  url: https://appflowy.io/download
+  reason: Cross-platform desktop downloads on the official site.
+status: active
+compareWith:
+  - affine
+  - evernote
+  - joplin
+  - logseq
+  - notion
+  - obsidian
+presets:
+  - student

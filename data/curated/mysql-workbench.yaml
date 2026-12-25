@@ -1,0 +1,39 @@
+id: mysql-workbench
+name: MySQL Workbench
+summary: Official visual tool for MySQL design, SQL development, and administration.
+homepage: https://www.mysql.com/products/workbench/
+categories:
+  - dev-tools
+tags:
+  - database
+  - mysql
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Oracle.MySQLWorkbench
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: mysql-workbench
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: mysql.workbench
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: mysqlworkbench
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - dbeaver
+  - mongodb-compass
+  - pgadmin
+  - tableplus

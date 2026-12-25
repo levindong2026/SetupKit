@@ -1,0 +1,25 @@
+id: utm
+name: UTM
+summary: Run Windows, Linux, and other VMs on Apple silicon and Intel Macs with a native UI.
+homepage: https://mac.getutm.app/
+categories:
+  - utilities
+  - dev-tools
+tags:
+  - vm
+  - open-source
+  - github
+  - macos
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: utm
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - docker-desktop
+  - virtualbox

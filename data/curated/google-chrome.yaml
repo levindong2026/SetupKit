@@ -1,0 +1,51 @@
+id: google-chrome
+name: Google Chrome
+summary: Widely used Chromium-based web browser with DevTools.
+homepage: https://www.google.com/chrome/
+categories:
+  - browsers
+tags:
+  - browser
+  - chromium
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Google.Chrome
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: googlechrome
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: googlechrome
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: google-chrome
+      tier: A
+      unverified: true
+  linux:
+    - manager: flatpak
+      package_id: com.google.Chrome
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - arc
+  - brave
+  - dia
+  - firefox
+  - floorp
+  - microsoft-edge
+  - zen-browser
+presets:
+  - student
+  - web

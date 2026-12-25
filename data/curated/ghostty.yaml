@@ -1,0 +1,41 @@
+id: ghostty
+name: Ghostty
+summary: Fast, native, GPU-accelerated terminal emulator with zero-config defaults.
+homepage: https://ghostty.org/
+categories:
+  - terminals
+  - dev-tools
+tags:
+  - terminal
+  - gpu
+  - open-source
+tier: A
+platforms:
+  - macos
+  - linux
+install:
+  macos:
+    - manager: brew-cask
+      package_id: ghostty
+      tier: A
+      unverified: true
+  linux:
+    - manager: pacman
+      package_id: ghostty
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - iterm2
+  - kitty
+  - tabby
+  - warp
+  - wezterm
+presets:
+  - developer
+  - developer-no-ai
+  - devops
+  - java
+  - minimal
+  - web

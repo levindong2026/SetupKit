@@ -1,0 +1,46 @@
+id: tabby
+name: Tabby
+summary: Highly configurable, cross-platform terminal with themes, SSH, and serial connections.
+homepage: https://tabby.sh/
+categories:
+  - terminals
+tags:
+  - terminal
+  - open-source
+  - github
+  - ssh
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Eugeny.Tabby
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: tabby
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: tabby
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: tabby
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alacritty
+  - ghostty
+  - iterm2
+  - kitty
+  - powershell
+  - putty
+  - warp
+  - wezterm
+  - windows-terminal

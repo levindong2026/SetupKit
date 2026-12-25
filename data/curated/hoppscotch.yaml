@@ -1,0 +1,31 @@
+id: hoppscotch
+name: Hoppscotch
+summary: Lightweight open-source API client — a fast Postman alternative for the web and desktop.
+homepage: https://hoppscotch.com/
+categories:
+  - dev-tools
+tags:
+  - api
+  - open-source
+  - github
+  - postman-alternative
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: hoppscotch
+      tier: A
+      unverified: true
+manual:
+  type: web-app
+  url: https://hoppscotch.io/
+  reason: Desktop cask on macOS; use the web/PWA client elsewhere at hoppscotch.io.
+status: active
+compareWith:
+  - bruno
+  - insomnia
+  - postman
+presets:
+  - web

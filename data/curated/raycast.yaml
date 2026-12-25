@@ -1,0 +1,28 @@
+id: raycast
+name: Raycast
+summary: Extensible keyboard launcher with clipboard history, snippets, and scripts.
+homepage: https://www.raycast.com/
+categories:
+  - launchers
+  - utilities
+tags:
+  - launcher
+  - productivity
+  - macos
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: raycast
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - alfred
+  - flow-launcher
+  - powertoys
+presets:
+  - designer
+  - developer

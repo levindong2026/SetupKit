@@ -1,0 +1,52 @@
+id: cmake
+name: CMake
+summary: Cross-platform build system generator for C, C++, and native toolchains.
+homepage: https://cmake.org/
+categories:
+  - dev-tools
+tags:
+  - build
+  - cli
+  - cpp
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Kitware.CMake
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: cmake
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: cmake
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: cmake
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: cmake
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: cmake
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: cmake
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - clion
+  - visual-studio

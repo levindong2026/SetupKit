@@ -1,0 +1,32 @@
+id: dia
+name: Dia
+summary: AI-ready Chromium browser from The Browser Company, built as Arc’s successor.
+homepage: https://www.diabrowser.com/
+categories:
+  - browsers
+tags:
+  - browser
+  - ai
+  - chromium
+tier: A
+platforms:
+  - macos
+install:
+  macos:
+    - manager: brew-cask
+      package_id: thebrowsercompany-dia
+      tier: A
+      unverified: true
+manual:
+  type: direct
+  url: https://www.diabrowser.com/download
+  reason: Windows and macOS downloaders — winget package not merged yet.
+status: active
+compareWith:
+  - arc
+  - brave
+  - firefox
+  - floorp
+  - google-chrome
+  - microsoft-edge
+  - zen-browser

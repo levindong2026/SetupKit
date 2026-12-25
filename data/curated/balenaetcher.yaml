@@ -1,0 +1,36 @@
+id: balenaetcher
+name: balenaEtcher
+summary: Flash OS images to USB drives and SD cards with validation built in.
+homepage: https://etcher.balena.io/
+categories:
+  - utilities
+tags:
+  - usb
+  - imaging
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Balena.Etcher
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: etcher
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: etcher
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: balenaetcher
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - rufus

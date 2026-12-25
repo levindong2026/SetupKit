@@ -1,0 +1,51 @@
+id: php
+name: PHP
+summary: Server-side scripting language powering WordPress, Laravel, and much of the web.
+homepage: https://www.php.net/
+categories:
+  - dev-tools
+tags:
+  - language
+  - web
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: PHP.PHP.8.4
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: php
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: php
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: php
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: php
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: php
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: php
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - node
+  - ruby

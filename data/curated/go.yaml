@@ -1,0 +1,50 @@
+id: go
+name: Go
+summary: Open-source programming language for building simple, reliable networked software.
+homepage: https://go.dev/
+categories:
+  - dev-tools
+tags:
+  - language
+  - cli
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: GoLang.Go
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: go
+      bucket: main
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: golang
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-formula
+      package_id: go
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: golang-go
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: golang
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: go
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - rust

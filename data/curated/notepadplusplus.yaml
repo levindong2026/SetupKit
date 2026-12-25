@@ -1,0 +1,36 @@
+id: notepadplusplus
+name: Notepad++
+summary: Lightweight Windows text editor with plugins and multi-document editing.
+homepage: https://notepad-plus-plus.org/
+categories:
+  - editors
+  - utilities
+tags:
+  - editor
+  - windows
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: Notepad++.Notepad++
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: notepadplusplus
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: notepadplusplus
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - cursor
+  - helix
+  - neovim
+  - sublime-text
+  - vscode
+  - zed

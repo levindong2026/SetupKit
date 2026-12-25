@@ -1,0 +1,29 @@
+id: ticktick
+name: TickTick
+summary: Task manager and calendar with habits, pomodoro, and shared lists.
+homepage: https://ticktick.com/
+categories:
+  - utilities
+  - notes
+tags:
+  - tasks
+  - calendar
+tier: A
+platforms:
+  - windows
+  - macos
+install:
+  windows:
+    - manager: winget
+      package_id: Appest.TickTick
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: ticktick
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - notion-calendar
+  - todoist

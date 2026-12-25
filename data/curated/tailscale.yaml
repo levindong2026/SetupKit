@@ -1,0 +1,38 @@
+id: tailscale
+name: Tailscale
+summary: Zero-config mesh VPN built on WireGuard for secure private networking.
+homepage: https://tailscale.com/
+categories:
+  - security
+  - utilities
+tags:
+  - vpn
+  - networking
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: Tailscale.Tailscale
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: tailscale
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: tailscale-app
+      tier: A
+      unverified: true
+  linux:
+    - manager: pacman
+      package_id: tailscale
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - wireguard

@@ -1,0 +1,61 @@
+id: vlc
+name: VLC media player
+summary: Free, open-source cross-platform multimedia player that plays almost anything.
+homepage: https://www.videolan.org/vlc/
+categories:
+  - media
+tags:
+  - video
+  - audio
+  - open-source
+tier: A
+platforms:
+  - windows
+  - macos
+  - linux
+install:
+  windows:
+    - manager: winget
+      package_id: VideoLAN.VLC
+      tier: A
+      unverified: true
+    - manager: scoop
+      package_id: vlc
+      bucket: extras
+      tier: A
+      unverified: true
+    - manager: choco
+      package_id: vlc
+      tier: A
+      unverified: true
+  macos:
+    - manager: brew-cask
+      package_id: vlc
+      tier: A
+      unverified: true
+  linux:
+    - manager: apt
+      package_id: vlc
+      tier: A
+      unverified: true
+    - manager: dnf
+      package_id: vlc
+      tier: A
+      unverified: true
+    - manager: pacman
+      package_id: vlc
+      tier: A
+      unverified: true
+    - manager: flatpak
+      package_id: org.videolan.VLC
+      tier: A
+      unverified: true
+status: active
+compareWith:
+  - iina
+  - mpv
+  - spotify
+presets:
+  - gamer
+  - minimal
+  - student
