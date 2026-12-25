@@ -42,15 +42,22 @@ const THEME_INIT_SCRIPT = `(function(){try{var t=localStorage.getItem('setupkit-
 export default function RootLayout({ children }: { children: ReactNode }) {
   const apps = loadCatalog();
   const counts = deriveCatalogCounts(apps);
+  const discovery = loadDiscovery();
   const searchItems = apps.map((app) => ({
     id: app.id,
     name: app.name,
     summary: app.summary,
     tier: app.tier,
   }));
+  const discoverySearchItems = discovery.apps.map((app) => ({
+    id: app.id,
+    name: app.name,
+    summary: app.summary,
+    repo: app.repo,
+  }));
   const validIds = [
     ...apps.map((app) => app.id),
-    ...loadDiscovery().apps.map((app) => `gh:${app.id}`),
+    ...discovery.apps.map((app) => `gh:${app.id}`),
   ];
 
   return (
@@ -71,7 +78,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           Skip to main content
         </a>
         <KitProvider validIds={validIds}>
-          <Header searchItems={searchItems} />
+          <Header
+            searchItems={searchItems}
+            discoveryItems={discoverySearchItems}
+          />
           <main id="main-content" className="flex-1 pb-16 md:pb-0">
             {children}
           </main>

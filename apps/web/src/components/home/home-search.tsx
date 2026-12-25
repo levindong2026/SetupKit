@@ -21,7 +21,10 @@ export function HomeSearch() {
   }
 
   return (
-    <search aria-label="Search SetupKit catalog" className="w-full max-w-xl">
+    <search
+      aria-label="Search SetupKit catalog and Discover"
+      className="w-full max-w-xl"
+    >
       <form onSubmit={onSubmit} className="flex flex-col gap-2 sm:flex-row">
         <div className="relative flex-1">
           <Search
@@ -32,8 +35,8 @@ export function HomeSearch() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search apps (vscode, firefox, git...)"
-            aria-label="Search apps"
+            placeholder="Search apps and GitHub releases (vscode, rustyfiles...)"
+            aria-label="Search apps and GitHub releases"
             className="h-11 pl-9"
           />
         </div>

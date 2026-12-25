@@ -10,10 +10,16 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AppCard } from "@/components/catalog/app-card";
 import { DiscoveryControls } from "@/components/discovery/discovery-controls";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { loadCatalog } from "@/lib/catalog";
+import {
+  filterCatalogApps,
+  getLocalIconMap,
+  loadCatalog,
+  parseCatalogFilterParams,
+} from "@/lib/catalog";
 import {
   deriveDiscoveryCounts,
   filterDiscoveryApps,
@@ -36,6 +42,7 @@ const PLATFORM_LABELS: Record<Platform, string> = {
 };
 
 const PAGE_SIZE = 36;
+const CATALOG_PREVIEW_LIMIT = 12;
 
 function buildDiscoverHref(
   params: { q: string; platform: string; category: string },
@@ -48,6 +55,19 @@ function buildDiscoverHref(
   if (page > 1) sp.set("page", String(page));
   const qs = sp.toString();
   return qs ? `/discover?${qs}` : "/discover";
+}
+
+function buildCatalogHref(params: {
+  q: string;
+  platform: string;
+  category: string;
+}): string {
+  const sp = new URLSearchParams();
+  if (params.q) sp.set("q", params.q);
+  if (params.platform !== "all") sp.set("platform", params.platform);
+  if (params.category !== "all") sp.set("category", params.category);
+  const qs = sp.toString();
+  return qs ? `/apps?${qs}` : "/apps";
 }
 
 export default async function DiscoverPage({
@@ -77,6 +97,18 @@ export default async function DiscoverPage({
     platform: platformParam,
     category: categoryParam,
   });
+  const catalogMatches =
+    filtered.length === 0
+      ? filterCatalogApps(
+          catalog,
+          parseCatalogFilterParams({
+            q,
+            platform: platformParam,
+            category: categoryParam,
+          }),
+        )
+      : [];
+  const iconMap = getLocalIconMap();
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const rawPage =
@@ -145,17 +177,64 @@ export default async function DiscoverPage({
         totalFiltered={filtered.length}
       />
 
-      {filtered.length === 0 ? (
-        <section className="flex flex-col items-center justify-center gap-3 rounded-lg border border-border bg-surface p-10 text-center">
-          <p className="text-base font-semibold">No matching releases</p>
-          <p className="max-w-md text-sm text-muted-foreground">
-            Try clearing your search or switching platform/category filters.
+      {filtered.length === 0 && catalogMatches.length > 0 && (
+        <section
+          aria-labelledby="catalog-results-heading"
+          className="flex flex-col gap-4"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-3">
+            <h2
+              id="catalog-results-heading"
+              className="text-lg font-semibold tracking-tight"
+            >
+              Found in Catalog
+            </h2>
+            <Link
+              href={buildCatalogHref(filterState)}
+              className="text-xs font-medium text-primary hover:underline"
+            >
+              View all {catalogMatches.length} in Catalog
+            </Link>
+          </div>
+          <p className="text-sm text-muted-foreground">
+            No Tier C GitHub releases matched, but these curated catalog apps
+            did.
           </p>
-          <Button asChild variant="outline">
-            <Link href="/discover">Reset filters</Link>
-          </Button>
+          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+            {catalogMatches.slice(0, CATALOG_PREVIEW_LIMIT).map((app) => (
+              <AppCard
+                key={app.id}
+                app={app}
+                iconSrc={iconMap.get(app.id)}
+                platform={platformParam}
+              />
+            ))}
+          </div>
         </section>
-      ) : (
+      )}
+
+      {filtered.length === 0 && catalogMatches.length === 0 && (
+        <section className="flex flex-col items-center justify-center gap-3 rounded-lg border border-border bg-surface p-10 text-center">
+          <p className="text-base font-semibold">No matching apps found</p>
+          <p className="max-w-md text-sm text-muted-foreground">
+            No Tier C GitHub releases or curated catalog apps matched. Try
+            clearing filters, or ask us to add the app.
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
+            <Button asChild>
+              <Link href="/request">Request an app</Link>
+            </Button>
+            <Button asChild variant="outline">
+              <Link href="/submit">Submit an app</Link>
+            </Button>
+            <Button asChild variant="ghost">
+              <Link href="/discover">Reset filters</Link>
+            </Button>
+          </div>
+        </section>
+      )}
+
+      {filtered.length > 0 && (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {visibleApps.map((app) => {
             const matched = matchDiscoveryToCatalog(app, catalog);

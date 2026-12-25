@@ -32,6 +32,7 @@ interface CommandDialogProps {
   onOpenChange?: (open: boolean) => void;
   title?: string;
   description?: string;
+  shouldFilter?: boolean;
   children: React.ReactNode;
 }
 
@@ -40,6 +41,7 @@ function CommandDialog({
   onOpenChange,
   title = "Search commands",
   description = "Search apps, presets, or actions.",
+  shouldFilter,
   children,
 }: CommandDialogProps) {
   return (
@@ -49,7 +51,9 @@ function CommandDialog({
           <DialogTitle>{title}</DialogTitle>
           <DialogDescription>{description}</DialogDescription>
         </DialogHeader>
-        <Command className="border-0">{children}</Command>
+        <Command className="border-0" shouldFilter={shouldFilter}>
+          {children}
+        </Command>
       </DialogContent>
     </Dialog>
   );

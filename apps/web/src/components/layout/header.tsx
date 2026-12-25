@@ -16,7 +16,11 @@ import {
 } from "@/components/ui/sheet";
 import { BrandMark } from "./brand-mark";
 import { GitHubIcon } from "./github-icon";
-import { type SearchCatalogItem, SearchPalette } from "./search-palette";
+import {
+  type SearchCatalogItem,
+  type SearchDiscoveryItem,
+  SearchPalette,
+} from "./search-palette";
 import { ThemeToggle } from "./theme-toggle";
 
 const NAV_LINKS = [
@@ -32,8 +36,10 @@ const NAV_LINKS = [
 
 export function Header({
   searchItems,
+  discoveryItems,
 }: {
   searchItems: readonly SearchCatalogItem[];
+  discoveryItems: readonly SearchDiscoveryItem[];
 }) {
   const [searchOpen, setSearchOpen] = useState(false);
 
@@ -134,6 +140,7 @@ export function Header({
 
       <SearchPalette
         items={searchItems}
+        discoveryItems={discoveryItems}
         open={searchOpen}
         onOpenChange={setSearchOpen}
       />
