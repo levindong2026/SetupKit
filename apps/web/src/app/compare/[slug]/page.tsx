@@ -138,8 +138,16 @@ export default async function ComparePage({
             <dl className="grid grid-cols-2 gap-3 rounded-md border border-border bg-surface-muted p-3 text-xs">
               <div>
                 <dt className="text-muted-foreground">Platforms</dt>
-                <dd className="mt-0.5 font-medium capitalize text-foreground">
-                  {app.platforms.join(", ") || "—"}
+                <dd className="mt-0.5 font-medium text-foreground">
+                  {app.platforms
+                    .map((p) =>
+                      p === "macos"
+                        ? "macOS"
+                        : p === "windows"
+                          ? "Windows"
+                          : "Linux",
+                    )
+                    .join(", ") || "—"}
                 </dd>
               </div>
               <div>

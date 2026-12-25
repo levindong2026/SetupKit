@@ -34,6 +34,7 @@ export function DiscoveryControls({
 
   function updateParams(patch: Record<string, string | undefined>) {
     const next = new URLSearchParams(searchParams.toString());
+    next.delete("page");
     for (const [k, v] of Object.entries(patch)) {
       if (!v || v === "all") next.delete(k);
       else next.set(k, v);

@@ -35,6 +35,21 @@ const PLATFORM_LABELS: Record<Platform, string> = {
   linux: "Linux",
 };
 
+const PAGE_SIZE = 36;
+
+function buildDiscoverHref(
+  params: { q: string; platform: string; category: string },
+  page: number,
+): string {
+  const sp = new URLSearchParams();
+  if (params.q) sp.set("q", params.q);
+  if (params.platform !== "all") sp.set("platform", params.platform);
+  if (params.category !== "all") sp.set("category", params.category);
+  if (page > 1) sp.set("page", String(page));
+  const qs = sp.toString();
+  return qs ? `/discover?${qs}` : "/discover";
+}
+
 export default async function DiscoverPage({
   searchParams,
 }: {
@@ -62,6 +77,20 @@ export default async function DiscoverPage({
     platform: platformParam,
     category: categoryParam,
   });
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const rawPage =
+    typeof raw.page === "string" ? Number.parseInt(raw.page, 10) : 1;
+  const page = Number.isFinite(rawPage)
+    ? Math.min(Math.max(1, rawPage), totalPages)
+    : 1;
+  const startIdx = (page - 1) * PAGE_SIZE;
+  const visibleApps = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+  const filterState = {
+    q,
+    platform: platformParam,
+    category: categoryParam,
+  };
 
   return (
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-8 sm:px-6">
@@ -128,7 +157,7 @@ export default async function DiscoverPage({
         </section>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((app) => {
+          {visibleApps.map((app) => {
             const matched = matchDiscoveryToCatalog(app, catalog);
             return (
               <article
@@ -224,6 +253,43 @@ export default async function DiscoverPage({
             );
           })}
         </div>
+      )}
+
+      {totalPages > 1 && (
+        <nav
+          aria-label="Discovery pagination"
+          className="flex flex-wrap items-center justify-between gap-3 border-t border-border pt-6 text-sm"
+        >
+          <span className="text-muted-foreground tabular-nums">
+            Showing {startIdx + 1}–
+            {Math.min(startIdx + PAGE_SIZE, filtered.length)} of{" "}
+            {filtered.length} · Page {page} of {totalPages}
+          </span>
+          <div className="flex items-center gap-2">
+            {page > 1 ? (
+              <Button asChild variant="outline" size="sm">
+                <Link href={buildDiscoverHref(filterState, page - 1)}>
+                  Previous
+                </Link>
+              </Button>
+            ) : (
+              <Button variant="outline" size="sm" disabled>
+                Previous
+              </Button>
+            )}
+            {page < totalPages ? (
+              <Button asChild variant="outline" size="sm">
+                <Link href={buildDiscoverHref(filterState, page + 1)}>
+                  Next
+                </Link>
+              </Button>
+            ) : (
+              <Button variant="outline" size="sm" disabled>
+                Next
+              </Button>
+            )}
+          </div>
+        </nav>
       )}
     </div>
   );
