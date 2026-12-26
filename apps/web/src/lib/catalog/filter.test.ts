@@ -10,13 +10,13 @@ describe("filterCatalogApps & search ranking", () => {
   const apps = loadCatalog();
   const counts = deriveCatalogCounts(apps);
 
-  it("filters by platform matching exact verified counts (153/153/72)", () => {
+  it("filters by platform matching exact verified counts (154/153/72)", () => {
     expect(
       filterCatalogApps(
         apps,
         parseCatalogFilterParams({ platform: "windows" }),
       ),
-    ).toHaveLength(153);
+    ).toHaveLength(154);
     expect(
       filterCatalogApps(apps, parseCatalogFilterParams({ platform: "macos" })),
     ).toHaveLength(153);
@@ -91,7 +91,7 @@ describe("filterCatalogApps & search ranking", () => {
       apps,
       parseCatalogFilterParams({ sort: "managers" }),
     );
-    expect(res.length).toBe(176);
+    expect(res.length).toBe(177);
     const first = res[0];
     const count =
       (first?.install.windows?.length ?? 0) +

@@ -6,7 +6,7 @@ test("rustyfiles finds Tier C discovery without mixing into catalog count", asyn
 }) => {
   await page.goto("/apps?q=rustyfiles");
 
-  await expect(page.getByText("Showing 0 of 176 curated apps")).toBeVisible();
+  await expect(page.getByText("Showing 0 of 177 curated apps")).toBeVisible();
   const section = page.getByRole("region", {
     name: "Found in Discover (Tier C)",
   });

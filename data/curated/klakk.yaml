@@ -1,0 +1,28 @@
+id: klakk
+name: Klakk
+summary: >-
+  Play mechanical keyboard sounds as you type in Windows apps. Three-day trial from first launch,
+  then US$6.99 once for Windows plus applicable tax. Unsigned installer.
+homepage: https://tryklakk.com/en/windows/
+categories:
+  - utilities
+tags:
+  - keyboard
+  - audio
+  - windows
+licence:
+  type: proprietary
+price: paid
+tier: A
+platforms:
+  - windows
+install:
+  windows:
+    - manager: winget
+      package_id: Klakk.Klakk
+      tier: A
+      verified_at: 2026-12-26
+      arch:
+        - x64
+        - arm64
+      source: https://github.com/microsoft/winget-pkgs/tree/master/manifests/k/Klakk/Klakk/1.4.5

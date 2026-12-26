@@ -13,16 +13,17 @@ describe("lib/catalog", () => {
   const counts = deriveCatalogCounts(apps);
 
   it("derives exact verified post-T4.1 counts from data/curated", () => {
+    // Klakk adds one Windows app and one verified Tier A WinGet option after T4.1.
     // T4.1 cleanup removed 25 confirmed-gone/deprecated install options (0 apps deleted/demoted).
     // Deltas vs T0 baseline: macOS 154->153 (terraform), Linux 75->72, Tier A options 687->662.
-    expect(counts.total).toBe(176);
+    expect(counts.total).toBe(177);
     expect(counts.byPlatform).toEqual({
       macos: 153,
-      windows: 153,
+      windows: 154,
       linux: 72,
     });
     expect(counts.byManager).toEqual({
-      winget: 150,
+      winget: 151,
       scoop: 116,
       choco: 117,
       "brew-cask": 125,
@@ -32,9 +33,9 @@ describe("lib/catalog", () => {
       pacman: 26,
       flatpak: 51,
     });
-    expect(counts.byTier).toEqual({ A: 172, B: 4, C: 0, D: 0 });
-    expect(counts.tierAInstallOptions).toBe(662);
-    expect(counts.verifiedInstallOptions).toBe(662);
+    expect(counts.byTier).toEqual({ A: 173, B: 4, C: 0, D: 0 });
+    expect(counts.tierAInstallOptions).toBe(663);
+    expect(counts.verifiedInstallOptions).toBe(663);
     expect(counts.unverifiedInstallOptions).toBe(0);
     expect(counts.manual).toBe(12);
     expect(counts.manualOnly).toBe(4);
